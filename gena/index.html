@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secret Santa Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="background-animation">
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❄</div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Secret Santa <span class="highlight">Generator</span> 🎁</h1>
+            <p id="sub-heading">Add participants and let the magic happen!</p>
+        </header>
+
+        <!-- ADMIN VIEW: Add Participants -->
+        <div id="admin-view">
+            <section class="card input-section">
+                <div class="input-group">
+                    <input type="text" id="participant-name" placeholder="Enter name..." autocomplete="off">
+                    <button id="add-btn" class="btn primary-btn">
+                        <i class="fas fa-plus"></i> Add
+                    </button>
+                </div>
+                <div id="error-msg" class="error-msg hidden">Please enter a valid name!</div>
+            </section>
+
+            <section class="card list-section">
+                <div class="list-header">
+                    <h2>Participants <span id="count-badge" class="badge">0</span></h2>
+                    <button id="clear-btn" class="btn text-btn">Clear All</button>
+                </div>
+                <ul id="participant-list" class="participant-list">
+                    <li class="empty-state">No participants yet. Add some friends!</li>
+                </ul>
+            </section>
+
+            <div class="action-area">
+                <button id="generate-btn" class="btn action-btn" disabled>
+                    <i class="fas fa-magic"></i> Generate & Get Link
+                </button>
+            </div>
+        </div>
+
+        <!-- SHARE VIEW: Show Link to Admin -->
+        <div id="share-view" class="hidden">
+            <section class="card share-section">
+                <h2>🎉 Pairs Generated!</h2>
+                <p>Share this unique link with your group. When they open it and enter their name, they will see who
+                    they got!</p>
+                <div class="link-box">
+                    <input type="text" id="share-link-input" readonly>
+                    <button id="copy-btn" class="btn primary-btn"><i class="fas fa-copy"></i></button>
+                </div>
+                <button id="start-over-btn" class="btn secondary-btn" style="margin-top: 1rem; width: 100%;">Create New
+                    Group</button>
+            </section>
+        </div>
+
+        <!-- REVEAL VIEW: For Participants -->
+        <div id="reveal-view" class="hidden">
+            <section class="card reveal-section">
+                <h2>Who are you?</h2>
+                <div class="input-group">
+                    <select id="name-selector">
+                        <option value="" disabled selected>Select your name...</option>
+                        <!-- Options injected here -->
+                    </select>
+                </div>
+                <button id="reveal-btn" class="btn action-btn" style="margin-top: 1rem;">
+                    <i class="fas fa-gift"></i> Reveal My Match
+                </button>
+            </section>
+
+            <!-- The Result Card (Initially Hidden) -->
+            <div id="my-result" class="card result-card hidden">
+                <h3>You are the Secret Santa for:</h3>
+                <div class="huge-result" id="result-name">???</div>
+                <p>🤫 Shhh! It's a secret.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
