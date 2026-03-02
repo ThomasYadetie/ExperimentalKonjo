@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${title}">AI Options Analysis</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="/webjars/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <style>
+        .navbar-brand {
+            font-weight: bold;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 0;
+            margin-bottom: 40px;
+        }
+        
+        .btn-analyze {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            border: none;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-analyze:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);
+            color: white;
+        }
+        
+        .analysis-card {
+            transition: transform 0.3s ease;
+            border: none;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        
+        .analysis-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .loading-spinner {
+            display: none;
+        }
+        
+        .recommendation-badge {
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        
+        .call-badge {
+            background: linear-gradient(45deg, #28a745, #20c997);
+            color: white;
+        }
+        
+        .put-badge {
+            background: linear-gradient(45deg, #dc3545, #c82333);
+            color: white;
+        }
+        
+        .risk-warning {
+            background: linear-gradient(45deg, #ffc107, #e0a800);
+            color: #212529;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .profit-highlight {
+            background: linear-gradient(45deg, #28a745, #20c997);
+            color: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .input-group-custom {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .form-control-custom {
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            padding: 12px 15px;
+            font-size: 1.1rem;
+        }
+        
+        .form-control-custom:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+        }
+        
+        .ai-powered {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">📈 Stock Analyzer</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/stock-analysis">Stock Analysis</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/top-gainers">Top Gainers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/options-analysis">🎯 Options Analysis</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4 mb-4">🎯 AI-Powered Options Analysis</h1>
+            <p class="lead mb-4">Get <span class="ai-powered">Google Gemini Pro</span> recommendations for high-return options trades</p>
+            <p class="mb-0">Wall Street Bets style analysis with AI intelligence</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Input Section -->
+        <div class="row mb-5">
+            <div class="col-lg-8 mx-auto">
+                <div class="input-group-custom">
+                    <h4 class="mb-4 text-center">💰 Configure Your Options Trade</h4>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="budget" class="form-label fw-bold">Investment Budget ($)</label>
+                            <input type="number" class="form-control form-control-custom" id="budget" 
+                                   value="1000" min="100" max="10000" step="100">
+                            <div class="form-text">Amount you're willing to risk (minimum $100)</div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="timeHorizon" class="form-label fw-bold">Time Horizon (months)</label>
+                            <select class="form-control form-control-custom" id="timeHorizon">
+                                <option value="2">2 months</option>
+                                <option value="3" selected>3 months</option>
+                                <option value="4">4 months</option>
+                            </select>
+                            <div class="form-text">Preferred expiration timeframe</div>
+                        </div>
+                    </div>
+                    <div class="text-center mt-4">
+                        <button type="button" class="btn btn-analyze" id="analyzeBtn">
+                            🤖 Analyze Options with AI
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div class="text-center my-4 loading-spinner" id="loadingSpinner">
+            <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <p class="mt-3 fs-5">🤖 AI is analyzing market conditions and generating recommendations...</p>
+        </div>
+
+        <!-- Results Section -->
+        <div id="resultsSection" style="display: none;">
+            <!-- Stock Recommendations Table -->
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="card analysis-card">
+                        <div class="card-header bg-primary text-white">
+                            <h3 class="mb-0">🎯 AI Stock Recommendations</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table class="table table-striped table-hover">
+                                    <thead>
+                                        <tr>
+                                            <th>Symbol</th>
+                                            <th>Company Name</th>
+                                            <th>Robinhood Link</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="stocksTableBody">
+                                        <!-- Populated by JavaScript -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Help Section -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0">ℹ️ How AI Options Analysis Works</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h6>🤖 AI Analysis Process:</h6>
+                                <ol>
+                                    <li>Google Gemini Pro analyzes current market conditions</li>
+                                    <li>Identifies high-potential options opportunities</li>
+                                    <li>Calculates risk-reward ratios and potential returns</li>
+                                    <li>Provides detailed reasoning and market catalysts</li>
+                                </ol>
+                            </div>
+                            <div class="col-md-6">
+                                <h6>💰 Wall Street Bets Style:</h6>
+                                <ol>
+                                    <li>High-risk, high-reward options strategies</li>
+                                    <li>Focus on maximum potential returns</li>
+                                    <li>Aggressive time horizons (2-4 months)</li>
+                                    <li>Comprehensive risk assessment included</li>
+                                </ol>
+                            </div>
+                        </div>
+                        <div class="alert alert-danger mt-3">
+                            <strong>⚠️ HIGH RISK WARNING:</strong> Options trading involves significant risk of loss. Only invest money you can afford to lose completely. This AI analysis is for educational purposes only and not financial advice.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>&copy; 2024 Stock Analyzer. AI-powered options analysis for educational purposes only.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="/webjars/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="/webjars/jquery/3.7.1/jquery.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        $(document).ready(function() {
+            // Analyze options button click
+            $('#analyzeBtn').click(function() {
+                const budget = parseFloat($('#budget').val());
+                const timeHorizon = parseInt($('#timeHorizon').val());
+                
+                if (budget < 100) {
+                    alert('Minimum budget is $100');
+                    return;
+                }
+                
+                analyzeOptions(budget, timeHorizon);
+            });
+            
+            function analyzeOptions(budget, timeHorizon) {
+                showLoading(true);
+                $('#resultsSection').hide();
+                
+                $.post('/api/analyze-options', {
+                    budget: budget,
+                    timeHorizonMonths: timeHorizon
+                })
+                .done(function(data) {
+                    displayAnalysisResult(data);
+                    showLoading(false);
+                })
+                .fail(function(xhr) {
+                    const error = xhr.responseJSON ? xhr.responseJSON.error : 'Unknown error occurred';
+                    alert('Error: ' + error);
+                    showLoading(false);
+                });
+            }
+            
+            function displayAnalysisResult(stocks) {
+                // Clear previous results
+                $('#stocksTableBody').empty();
+                
+                // Check if stocks is an array
+                if (!Array.isArray(stocks)) {
+                    stocks = [stocks];
+                }
+                
+                // Display each stock in the table
+                if (stocks && stocks.length > 0) {
+                    stocks.forEach(function(stock) {
+                        const row = $('<tr>');
+                        row.append($('<td>').text(stock.symbol || 'N/A'));
+                        row.append($('<td>').text(stock.companyName || 'N/A'));
+                        
+                        // Create Robinhood link
+                        const link = $('<a>')
+                            .attr('href', stock.robinhoodLink || `https://robinhood.com/stocks/${stock.symbol}`)
+                            .attr('target', '_blank')
+                            .attr('rel', 'noopener noreferrer')
+                            .addClass('btn btn-sm btn-primary')
+                            .text('View on Robinhood');
+                        row.append($('<td>').append(link));
+                        
+                        $('#stocksTableBody').append(row);
+                    });
+                } else {
+                    // Show message if no stocks found
+                    const row = $('<tr>');
+                    row.append($('<td colspan="3">').text('No stock recommendations found.').addClass('text-center'));
+                    $('#stocksTableBody').append(row);
+                }
+                
+                $('#resultsSection').show();
+            }
+            
+            function showLoading(show) {
+                if (show) {
+                    $('#loadingSpinner').show();
+                } else {
+                    $('#loadingSpinner').hide();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+

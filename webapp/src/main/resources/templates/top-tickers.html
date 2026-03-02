@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${title}">Top Tickers</title>
+    <!-- Bootstrap CSS -->
+    <link href="/webjars/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS from home.html -->
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --success-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --warning-gradient: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --shadow-light: 0 8px 32px rgba(0, 0, 0, 0.1);
+            --shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--primary-gradient);
+            min-height: 100vh;
+            line-height: 1.6;
+            color: #333;
+        }
+        .navbar {
+            background: var(--glass-bg) !important;
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--glass-border);
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+        }
+        .navbar-brand {
+            font-weight: 700;
+            color: white !important;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .navbar-brand i {
+            font-size: 1.8rem;
+        }
+        .nav-link {
+            color: rgba(255, 255, 255, 0.9) !important;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 0.5rem 1rem !important;
+            border-radius: 8px;
+            margin: 0 0.2rem;
+        }
+        .nav-link:hover {
+            color: white !important;
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-1px);
+        }
+        .nav-link.active {
+            background: rgba(255, 255, 255, 0.2);
+            color: white !important;
+        }
+        .container-content {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            margin-top: 30px;
+            margin-bottom: 30px;
+        }
+        .footer {
+            background: rgba(0, 0, 0, 0.2);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 4rem;
+            backdrop-filter: blur(10px);
+        }
+        .footer a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .footer a:hover {
+            color: white;
+        }
+        .loading-spinner {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+        .loading-spinner i {
+            font-size: 2.5rem;
+            color: #667eea;
+        }
+        .stock-table th {
+            cursor: pointer;
+            user-select: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                <i class="fas fa-chart-line"></i>
+                StockAnalyzer Pro
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">
+                            <i class="fas fa-home"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/stock-analysis">
+                            <i class="fas fa-search"></i> Analysis
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/top-gainers">
+                            <i class="fas fa-rocket"></i> Top Gainers
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/realtime-gainers">
+                            <i class="fas fa-bolt"></i> Real-Time
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/detailed-analysis">
+                            <i class="fas fa-robot"></i> AI Analysis
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/top-tickers">
+                            <i class="fas fa-chart-pie"></i> Top Tickers
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/options-analysis">
+                            <i class="fas fa-bullseye"></i> Options Analysis
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about">
+                            <i class="fas fa-info-circle"></i> About
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container container-content">
+        <h2 class="mb-4 text-center" th:text="${title}">Top Tickers</h2>
+        <p class="text-center lead mb-4" th:text="${message}">Real-time top trending tickers from ceowatcher.com</p>
+
+        <div id="loadingSpinner" class="loading-spinner">
+            <i class="fas fa-spinner fa-spin"></i> Loading Top Tickers...
+        </div>
+
+        <div id="errorMessage" class="alert alert-danger d-none" role="alert">
+            Failed to load top tickers. Please try again later.
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-hover table-striped stock-table">
+                <thead class="table-dark">
+                    <tr>
+                        <th data-sort="symbol">Symbol <i class="fas fa-sort"></i></th>
+                        <th data-sort="company">Company <i class="fas fa-sort"></i></th>
+                        <th data-sort="price">Price <i class="fas fa-sort"></i></th>
+                        <th data-sort="percentChange">% Change <i class="fas fa-sort"></i></th>
+                        <th data-sort="volume">Volume <i class="fas fa-sort"></i></th>
+                        <th>Source</th>
+                    </tr>
+                </thead>
+                <tbody id="topTickersTableBody">
+                    <!-- Top tickers will be loaded here by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 StockAnalyzer Pro. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="/webjars/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="/webjars/jquery/3.7.1/jquery.min.js"></script>
+
+    <script>
+        $(document).ready(function() {
+            fetchTopTickers();
+
+            // Sorting functionality
+            $('.stock-table th').on('click', function() {
+                const sortBy = $(this).data('sort');
+                let sortOrder = $(this).data('order') === 'asc' ? 'desc' : 'asc';
+                
+                // Remove existing sort icons and reset order
+                $('.stock-table th i').removeClass('fa-sort-up fa-sort-down').addClass('fa-sort');
+                $('.stock-table th').data('order', '');
+
+                // Set new sort icon and order
+                $(this).find('i').removeClass('fa-sort').addClass(sortOrder === 'asc' ? 'fa-sort-up' : 'fa-sort-down');
+                $(this).data('order', sortOrder);
+
+                sortTopTickers(sortBy, sortOrder);
+            });
+        });
+
+        let currentTopTickers = []; // Store fetched data for sorting
+
+        function fetchTopTickers() {
+            $('#loadingSpinner').show();
+            $('#errorMessage').addClass('d-none');
+            
+            $.ajax({
+                url: '/top-tickers/api',
+                method: 'GET',
+                success: function(data) {
+                    currentTopTickers = data; // Store data
+                    renderTable(currentTopTickers);
+                    $('#loadingSpinner').hide();
+                },
+                error: function(jqXHR, textStatus, errorThrown) {
+                    console.error("Error fetching top tickers: ", textStatus, errorThrown);
+                    $('#loadingSpinner').hide();
+                    $('#errorMessage').removeClass('d-none');
+                }
+            });
+        }
+
+        function renderTable(tickers) {
+            const tbody = $('#topTickersTableBody');
+            tbody.empty(); // Clear existing rows
+
+            if (tickers.length === 0) {
+                tbody.append('<tr><td colspan="6" class="text-center">No top tickers found.</td></tr>');
+                return;
+            }
+
+            tickers.forEach(function(ticker) {
+                const changeClass = ticker.percentChange > 0 ? 'text-success' : (ticker.percentChange < 0 ? 'text-danger' : '');
+                const changeIcon = ticker.percentChange > 0 ? 'fas fa-caret-up' : (ticker.percentChange < 0 ? 'fas fa-caret-down' : '');
+
+                const row = `
+                    <tr>
+                        <td>${ticker.symbol}</td>
+                        <td>${ticker.company}</td>
+                        <td>${ticker.price ? `$${ticker.price.toFixed(2)}` : 'N/A'}</td>
+                        <td class="${changeClass}">${ticker.percentChange ? `<i class="${changeIcon}"></i> ${ticker.percentChange.toFixed(2)}%` : 'N/A'}</td>
+                        <td>${ticker.volume ? ticker.volume.toLocaleString() : 'N/A'}</td>
+                        <td>${ticker.source || 'N/A'}</td>
+                    </tr>
+                `;
+                tbody.append(row);
+            });
+        }
+
+        function sortTopTickers(sortBy, sortOrder) {
+            currentTopTickers.sort((a, b) => {
+                let valA = a[sortBy];
+                let valB = b[sortBy];
+
+                if (typeof valA === 'string') {
+                    valA = valA.toLowerCase();
+                    valB = valB.toLowerCase();
+                }
+
+                if (valA < valB) {
+                    return sortOrder === 'asc' ? -1 : 1;
+                } else if (valA > valB) {
+                    return sortOrder === 'asc' ? 1 : -1;
+                } else {
+                    return 0;
+                }
+            });
+            renderTable(currentTopTickers);
+        }
+    </script>
+</body>
+</html>

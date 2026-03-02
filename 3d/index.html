@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sketch to 3D Converter</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Libraries -->
+    <!-- OpenCV.js -->
+    <script async src="https://docs.opencv.org/4.8.0/opencv.js" onload="onOpenCvReady();"
+        type="text/javascript"></script>
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Three.js Orbit Controls -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- PDF.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script>
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    </script>
+    <!-- Tesseract.js -->
+    <script src='https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js'></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar / Controls -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>Sketch.3D</h1>
+                <p>2D Plan &rarr; 3D Model</p>
+            </div>
+
+            <div class="upload-section">
+                <label for="file-input" class="custom-file-upload">
+                    <span>Click to Upload Plan</span>
+                    <small>Supports JPG, PNG, PDF</small>
+                </label>
+                <input id="file-input" type="file" accept="image/*,application/pdf" />
+                <div id="status-msg" class="status">Waiting for input...</div>
+            </div>
+
+            <div class="controls">
+                <h3>Settings</h3>
+                <div class="control-group">
+                    <label>Wall Height (cm)</label>
+                    <input type="range" id="wall-height" min="100" max="400" value="250">
+                    <small id="wall-height-val">250 cm</small>
+                </div>
+
+                <!-- OCR Results -->
+                <div class="control-group">
+                    <label>Detected Scale</label>
+                    <div id="scale-info" class="info-box">
+                        No measurements found.
+                        <br>
+                        <small>Default: 10px = 1m</small>
+                    </div>
+                </div>
+
+                <!-- Debug View Toggle -->
+                <div class="control-group">
+                    <label>Show Processing View</label>
+                    <input type="checkbox" id="toggle-debug" checked>
+                </div>
+            </div>
+
+            <div class="debug-container" id="debug-container">
+                <h3>2D Processing View</h3>
+                <canvas id="canvas-2d"></canvas>
+            </div>
+        </aside>
+
+        <!-- Main 3D View -->
+        <main class="viewer-3d">
+            <div id="canvas-3d-container"></div>
+            <div class="overlay-info">
+                <p>Left Click: Rotate | Right Click: Pan | Scroll: Zoom</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

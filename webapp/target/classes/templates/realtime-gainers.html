@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${title}">Real-Time Top Gainers</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="/webjars/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Chart.js for price charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Custom CSS -->
+    <style>
+        .navbar-brand {
+            font-weight: bold;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            color: white;
+            padding: 60px 0;
+        }
+        
+        .btn-custom {
+            background: linear-gradient(45deg, #28a745, #20c997);
+            border: none;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-custom:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            color: white;
+        }
+        
+        .stock-card {
+            transition: transform 0.3s ease;
+            border: none;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .stock-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .stock-card.positive {
+            border-left: 4px solid #28a745;
+        }
+        
+        .stock-card.negative {
+            border-left: 4px solid #dc3545;
+        }
+        
+        .loading-spinner {
+            display: none;
+        }
+        
+        .gainer-badge {
+            background: linear-gradient(45deg, #28a745, #20c997);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+        
+        .loser-badge {
+            background: linear-gradient(45deg, #dc3545, #fd7e14);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+        
+        .filters-panel {
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .stats-panel {
+            background-color: #e9ecef;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .real-time-indicator {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #28a745;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        
+        .chart-container {
+            position: relative;
+            height: 200px;
+            margin-top: 15px;
+        }
+        
+        .refresh-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                <i class="fas fa-chart-line"></i>
+                StockAnalyzer Pro
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">
+                            <i class="fas fa-home"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/stock-analysis">
+                            <i class="fas fa-search"></i> Analysis
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/top-gainers">
+                            <i class="fas fa-rocket"></i> Top Gainers
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/realtime-gainers">
+                            <i class="fas fa-bolt"></i> Real-Time
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/detailed-analysis">
+                            <i class="fas fa-robot"></i> AI Analysis
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about">
+                            <i class="fas fa-info-circle"></i> About
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-5 mb-3">⚡ Real-Time Stock Gainers</h1>
+            <p class="lead mb-4">Live stock data with advanced filtering and sorting</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container my-5">
+        <!-- Statistics Panel -->
+        <div class="stats-panel" id="statsPanel" style="display: none;">
+            <div class="row text-center">
+                <div class="col-md-3">
+                    <h5 class="text-success" id="gainersCount">0</h5>
+                    <small class="text-muted">Gainers</small>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="text-danger" id="losersCount">0</h5>
+                    <small class="text-muted">Losers</small>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="text-info" id="avgGain">0%</h5>
+                    <small class="text-muted">Avg Change</small>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="text-warning" id="lastUpdate">Never</h5>
+                    <small class="text-muted">Last Update</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Advanced Filters Panel -->
+        <div class="filters-panel">
+            <h4 class="mb-3">🔍 Advanced Filters & Search</h4>
+            <form id="filtersForm">
+                <div class="row">
+                    <div class="col-md-3 mb-3">
+                        <label for="searchQuery" class="form-label">Search Stocks:</label>
+                        <input type="text" class="form-control" id="searchQuery" 
+                               placeholder="Symbol or company name...">
+                    </div>
+                    <div class="col-md-2 mb-3">
+                        <label for="minGain" class="form-label">Min Gain (%):</label>
+                        <select class="form-select" id="minGain">
+                            <option value="">Any</option>
+                            <option value="0">0%+</option>
+                            <option value="1">1%+</option>
+                            <option value="2">2%+</option>
+                            <option value="5">5%+</option>
+                            <option value="10">10%+</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2 mb-3">
+                        <label for="maxGain" class="form-label">Max Gain (%):</label>
+                        <select class="form-select" id="maxGain">
+                            <option value="">Any</option>
+                            <option value="1">1%</option>
+                            <option value="5">5%</option>
+                            <option value="10">10%</option>
+                            <option value="20">20%</option>
+                            <option value="50">50%</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2 mb-3">
+                        <label for="minVolume" class="form-label">Min Volume:</label>
+                        <select class="form-select" id="minVolume">
+                            <option value="">Any</option>
+                            <option value="1000000">1M+</option>
+                            <option value="5000000">5M+</option>
+                            <option value="10000000">10M+</option>
+                            <option value="50000000">50M+</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2 mb-3">
+                        <label for="sortBy" class="form-label">Sort By:</label>
+                        <select class="form-select" id="sortBy">
+                            <option value="gain">% Change</option>
+                            <option value="price">Price</option>
+                            <option value="volume">Volume</option>
+                            <option value="symbol">Symbol</option>
+                        </select>
+                    </div>
+                    <div class="col-md-1 mb-3">
+                        <label for="ascending" class="form-label">Order:</label>
+                        <select class="form-select" id="ascending">
+                            <option value="false">↓ Desc</option>
+                            <option value="true">↑ Asc</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="d-flex gap-2 flex-wrap">
+                    <button type="button" class="btn btn-custom" id="applyFiltersBtn">
+                        🔍 Apply Filters
+                    </button>
+                    <button type="button" class="btn btn-outline-success" id="loadTrendingBtn">
+                        📈 All Stocks
+                    </button>
+                    <button type="button" class="btn btn-outline-info" id="clearFiltersBtn">
+                        🚀 Top Gainers
+                    </button>
+                    <button type="button" class="btn btn-outline-warning" id="autoRefreshBtn">
+                        ⏱️ Auto Refresh: OFF
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div class="text-center my-4 loading-spinner" id="loadingSpinner">
+            <div class="spinner-border text-success" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <p class="mt-2">Fetching real-time stock data...</p>
+        </div>
+
+        <!-- Results Section -->
+        <div id="resultsSection">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3>🚀 Top Daily Gainers</h3>
+                <span class="badge bg-success" id="resultsCount">Loading top gainers...</span>
+            </div>
+            
+            <div class="row" id="stocksContainer">
+                <!-- Stock cards will be dynamically inserted here -->
+            </div>
+        </div>
+
+        <!-- Help Section -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0">⚡ Real-Time Features</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h6>🔍 Advanced Filtering:</h6>
+                                <ul>
+                                    <li><strong>Search:</strong> Find stocks by symbol or company name</li>
+                                    <li><strong>Gain Range:</strong> Filter by minimum/maximum percentage gains</li>
+                                    <li><strong>Volume Filter:</strong> Find high-volume stocks</li>
+                                    <li><strong>Smart Sorting:</strong> Sort by any column, ascending or descending</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <h6>⚡ Real-Time Data:</h6>
+                                <ul>
+                                    <li><strong>Live Updates:</strong> Data refreshes automatically</li>
+                                    <li><strong>Price Charts:</strong> Mini charts for each stock</li>
+                                    <li><strong>Auto Refresh:</strong> Toggle automatic data updates</li>
+                                    <li><strong>Cache Management:</strong> Smart caching for better performance</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="alert alert-info mt-3">
+                            <strong>💡 Pro Tips:</strong> Use the search box for quick stock lookup, combine filters for precise results, 
+                            and enable auto-refresh for live monitoring. Click on any stock card for detailed analysis!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Refresh Button -->
+    <button type="button" class="btn btn-success btn-lg refresh-button" id="refreshBtn" title="Refresh Data">
+        🔄
+    </button>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>&copy; 2024 Stock Analyzer. Real-time data for informed trading decisions.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="/webjars/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="/webjars/jquery/3.7.1/jquery.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        $(document).ready(function() {
+            let autoRefreshInterval;
+            let isAutoRefresh = false;
+            let lastUpdateTime;
+            
+            // Initialize page - Load top gainers by default
+            loadTopGainersOfDay();
+            
+            // Event handlers
+            $('#applyFiltersBtn').click(applyFilters);
+            $('#loadTrendingBtn').click(loadTrendingStocks);
+            $('#clearFiltersBtn').click(clearFilters);
+            $('#autoRefreshBtn').click(toggleAutoRefresh);
+            $('#refreshBtn').click(refreshData);
+            
+            // Search on type (with debounce)
+            let searchTimeout;
+            $('#searchQuery').on('input', function() {
+                clearTimeout(searchTimeout);
+                searchTimeout = setTimeout(() => {
+                    if ($(this).val().length >= 2) {
+                        searchStocks($(this).val());
+                    } else if ($(this).val().length === 0) {
+                        applyFilters();
+                    }
+                }, 500);
+            });
+            
+            function loadTopGainersOfDay() {
+                showLoading(true);
+                
+                // Load stocks with positive gains, sorted by percentage change (descending)
+                const params = {
+                    minGain: 0.01, // Only positive gains (0.01% or higher)
+                    sortBy: 'gain',
+                    ascending: false, // Highest gains first
+                    limit: 50
+                };
+                
+                $.get('/api/realtime/stocks', params)
+                    .done(function(data) {
+                        displayStocks(data, '🚀 Top Gainers of the Day');
+                        updateStats(data);
+                        showLoading(false);
+                    })
+                    .fail(function() {
+                        showError('Failed to load top gainers');
+                        showLoading(false);
+                    });
+            }
+            
+            function loadTrendingStocks() {
+                showLoading(true);
+                
+                // Load all stocks (gainers and losers), sorted by percentage change (descending)
+                const params = {
+                    sortBy: 'gain',
+                    ascending: false,
+                    limit: 50
+                };
+                
+                $.get('/api/realtime/stocks', params)
+                    .done(function(data) {
+                        displayStocks(data, '📈 All Stocks (Gainers & Losers)');
+                        updateStats(data);
+                        showLoading(false);
+                    })
+                    .fail(function() {
+                        showError('Failed to load all stocks');
+                        showLoading(false);
+                    });
+            }
+            
+            function applyFilters() {
+                showLoading(true);
+                
+                const params = {
+                    minGain: $('#minGain').val() || null,
+                    maxGain: $('#maxGain').val() || null,
+                    minVolume: $('#minVolume').val() || null,
+                    sortBy: $('#sortBy').val() || 'gain',
+                    ascending: $('#ascending').val() === 'true',
+                    limit: 50
+                };
+                
+                // Remove null values
+                Object.keys(params).forEach(key => 
+                    params[key] === null && delete params[key]
+                );
+                
+                $.get('/api/realtime/stocks', params)
+                    .done(function(data) {
+                        displayStocks(data, 'Filtered Results');
+                        updateStats(data);
+                        showLoading(false);
+                    })
+                    .fail(function() {
+                        showError('Failed to apply filters');
+                        showLoading(false);
+                    });
+            }
+            
+            function searchStocks(query) {
+                showLoading(true);
+                
+                $.get('/api/realtime/search', { query: query })
+                    .done(function(data) {
+                        displayStocks(data, `Search Results for "${query}"`);
+                        updateStats(data);
+                        showLoading(false);
+                    })
+                    .fail(function() {
+                        showError('Failed to search stocks');
+                        showLoading(false);
+                    });
+            }
+            
+            function displayStocks(stocks, title) {
+                const container = $('#stocksContainer');
+                container.empty();
+                
+                if (stocks.length === 0) {
+                    container.html(`
+                        <div class="col-12">
+                            <div class="alert alert-info">
+                                No stocks found matching your criteria. Try adjusting your filters.
+                            </div>
+                        </div>
+                    `);
+                } else {
+                    stocks.forEach(function(stock, index) {
+                        const card = createStockCard(stock, index + 1);
+                        container.append(card);
+                    });
+                }
+                
+                $('#resultsCount').text(`${stocks.length} top gainers found`);
+                lastUpdateTime = new Date();
+            }
+            
+            function createStockCard(stock, rank) {
+                const isPositive = stock.percentChange >= 0;
+                const changeColor = isPositive ? 'text-success' : 'text-danger';
+                const changeIcon = isPositive ? '📈' : '📉';
+                const cardClass = isPositive ? 'positive' : 'negative';
+                const badgeClass = isPositive ? 'gainer-badge' : 'loser-badge';
+                
+                return `
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card stock-card h-100 ${cardClass}">
+                            <div class="real-time-indicator">LIVE</div>
+                            <div class="card-header d-flex justify-content-between align-items-center">
+                                <h6 class="mb-0">#${rank} ${stock.symbol}</h6>
+                                <span class="${badgeClass}">${changeIcon} ${stock.formattedPercentChange}</span>
+                            </div>
+                            <div class="card-body">
+                                <h6 class="card-title">${stock.company}</h6>
+                                <p class="card-text">
+                                    <strong>Price:</strong> ${stock.formattedPrice}<br>
+                                    <strong>Change:</strong> <span class="${changeColor}">${stock.formattedPercentChange}</span><br>
+                                    <strong>Volume:</strong> ${stock.formattedVolume}<br>
+                                    <small class="text-muted">Source: ${stock.source}</small>
+                                </p>
+                                
+                                <!-- Mini Chart Container -->
+                                <div class="chart-container">
+                                    <canvas id="chart-${stock.symbol}"></canvas>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <div class="d-grid gap-2">
+                                    <a href="${stock.robinhoodUrl}" target="_blank" class="btn btn-sm btn-outline-success">
+                                        🏦 Trade on Robinhood
+                                    </a>
+                                    <a href="${stock.schwabUrl}" target="_blank" class="btn btn-sm btn-outline-primary">
+                                        🏛️ Trade on Schwab
+                                    </a>
+                                    <button class="btn btn-sm btn-outline-info" onclick="getStockDetails('${stock.symbol}')">
+                                        📊 More Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+            
+            function updateStats(stocks) {
+                const gainers = stocks.filter(s => s.percentChange > 0).length;
+                const losers = stocks.filter(s => s.percentChange < 0).length;
+                const avgChange = stocks.length > 0 ? 
+                    stocks.reduce((sum, s) => sum + s.percentChange, 0) / stocks.length : 0;
+                
+                $('#gainersCount').text(gainers);
+                $('#losersCount').text(losers);
+                $('#avgGain').text((avgChange >= 0 ? '+' : '') + avgChange.toFixed(2) + '%');
+                $('#lastUpdate').text(new Date().toLocaleTimeString());
+                $('#statsPanel').show();
+            }
+            
+            function clearFilters() {
+                $('#searchQuery').val('');
+                $('#minGain').val('');
+                $('#maxGain').val('');
+                $('#minVolume').val('');
+                $('#sortBy').val('gain');
+                $('#ascending').val('false');
+                loadTopGainersOfDay(); // Load top gainers instead of trending
+            }
+            
+            function toggleAutoRefresh() {
+                isAutoRefresh = !isAutoRefresh;
+                const btn = $('#autoRefreshBtn');
+                
+                if (isAutoRefresh) {
+                    btn.text('⏱️ Auto Refresh: ON').removeClass('btn-outline-warning').addClass('btn-warning');
+                    autoRefreshInterval = setInterval(refreshData, 30000); // 30 seconds
+                } else {
+                    btn.text('⏱️ Auto Refresh: OFF').removeClass('btn-warning').addClass('btn-outline-warning');
+                    clearInterval(autoRefreshInterval);
+                }
+            }
+            
+            function refreshData() {
+                // Force cache refresh
+                $.post('/api/realtime/refresh')
+                    .done(function() {
+                        // Reload current view
+                        if ($('#searchQuery').val().length >= 2) {
+                            searchStocks($('#searchQuery').val());
+                        } else if (hasActiveFilters()) {
+                            applyFilters();
+                        } else {
+                            loadTopGainersOfDay(); // Load top gainers by default
+                        }
+                    })
+                    .fail(function() {
+                        console.log('Refresh failed, continuing with cached data');
+                    });
+            }
+            
+            function hasActiveFilters() {
+                return $('#minGain').val() || $('#maxGain').val() || $('#minVolume').val() ||
+                       $('#sortBy').val() !== 'gain' || $('#ascending').val() === 'true';
+            }
+            
+            function showLoading(show) {
+                if (show) {
+                    $('#loadingSpinner').show();
+                    $('#resultsCount').text('Loading top gainers...');
+                } else {
+                    $('#loadingSpinner').hide();
+                }
+            }
+            
+            function showError(message) {
+                $('#stocksContainer').html(`
+                    <div class="col-12">
+                        <div class="alert alert-danger">
+                            ${message}
+                        </div>
+                    </div>
+                `);
+                $('#resultsCount').text('Error loading data');
+            }
+            
+            // Global function for stock details
+            window.getStockDetails = function(symbol) {
+                $.get(`/api/realtime/${symbol}`)
+                    .done(function(stock) {
+                        alert(`${stock.symbol} (${stock.company})\nPrice: ${stock.formattedPrice}\nChange: ${stock.formattedPercentChange}\nVolume: ${stock.formattedVolume}\nSource: ${stock.source}`);
+                    })
+                    .fail(function() {
+                        alert('Failed to load stock details');
+                    });
+            };
+        });
+    </script>
+</body>
+</html>

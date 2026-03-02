@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${title}">Stock Analysis - Web Application</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="/webjars/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <style>
+        .analysis-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 80px 0;
+        }
+        
+        .analysis-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .form-control {
+            border-radius: 10px;
+            border: 2px solid #e9ecef;
+            padding: 12px 15px;
+            transition: all 0.3s ease;
+        }
+        
+        .form-control:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+        }
+        
+        .btn-analyze {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            border: none;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+        
+        .btn-analyze:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        
+        .example-url {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 10px;
+            margin: 10px 0;
+            font-family: monospace;
+            font-size: 0.9rem;
+        }
+        
+        .stock-symbols {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+        }
+        
+        .symbol-badge {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .symbol-badge:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">📈 StockAnalyzer</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/stock-analysis">Stock Analysis</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/stock-dashboard">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Stock Analysis Section -->
+    <section class="analysis-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="analysis-card">
+                        <div class="text-center mb-4">
+                            <div class="feature-icon">📊</div>
+                            <h1 class="display-5 mb-3" th:text="${title}">Stock Analysis</h1>
+                            <p class="lead" th:text="${message}">Analyze stocks from website content</p>
+                        </div>
+
+                        <!-- Error Alert -->
+                        <div th:if="${error}" class="alert alert-danger" role="alert">
+                            <span th:text="${error}"></span>
+                        </div>
+
+                        <!-- Analysis Options -->
+                        <div class="row">
+                            <!-- Single Stock Analysis -->
+                            <div class="col-md-6 mb-4">
+                                <div class="card h-100">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">🔍 Single Stock Analysis</h5>
+                                        <p class="card-text">Analyze a specific stock from website content</p>
+                                        
+                                        <form action="/analyze-stock" method="post">
+                                            <div class="mb-3">
+                                                <label for="url1" class="form-label">Website URL:</label>
+                                                <input type="url" class="form-control" id="url1" name="url" 
+                                                       placeholder="https://example.com" required>
+                                            </div>
+                                            <div class="mb-3">
+                                                <label for="symbol" class="form-label">Stock Symbol:</label>
+                                                <input type="text" class="form-control" id="symbol" name="symbol" 
+                                                       placeholder="AAPL" required maxlength="5">
+                                            </div>
+                                            <button type="submit" class="btn btn-analyze w-100">
+                                                🔍 Analyze Stock
+                                            </button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Multiple Stock Analysis -->
+                            <div class="col-md-6 mb-4">
+                                <div class="card h-100">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">📈 Multiple Stock Analysis</h5>
+                                        <p class="card-text">Automatically detect and analyze all stocks mentioned</p>
+                                        
+                                        <form action="/analyze-multiple-stocks" method="post">
+                                            <div class="mb-3">
+                                                <label for="url2" class="form-label">Website URL:</label>
+                                                <input type="url" class="form-control" id="url2" name="url" 
+                                                       placeholder="https://example.com" required>
+                                            </div>
+                                            <button type="submit" class="btn btn-analyze w-100">
+                                                📊 Analyze All Stocks
+                                            </button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Examples and Help -->
+                        <div class="row mt-4">
+                            <div class="col-md-6">
+                                <h5>📝 Example URLs:</h5>
+                                <div class="example-url">https://finance.yahoo.com/news/</div>
+                                <div class="example-url">https://www.marketwatch.com/</div>
+                                <div class="example-url">https://seekingalpha.com/</div>
+                                <div class="example-url">https://www.cnbc.com/markets/</div>
+                            </div>
+                            <div class="col-md-6">
+                                <h5>💡 Supported Stock Symbols:</h5>
+                                <div class="stock-symbols">
+                                    <span class="symbol-badge" onclick="setSymbol('AAPL')">AAPL</span>
+                                    <span class="symbol-badge" onclick="setSymbol('GOOGL')">GOOGL</span>
+                                    <span class="symbol-badge" onclick="setSymbol('MSFT')">MSFT</span>
+                                    <span class="symbol-badge" onclick="setSymbol('AMZN')">AMZN</span>
+                                    <span class="symbol-badge" onclick="setSymbol('TSLA')">TSLA</span>
+                                    <span class="symbol-badge" onclick="setSymbol('META')">META</span>
+                                    <span class="symbol-badge" onclick="setSymbol('NVDA')">NVDA</span>
+                                    <span class="symbol-badge" onclick="setSymbol('NFLX')">NFLX</span>
+                                    <span class="symbol-badge" onclick="setSymbol('AMD')">AMD</span>
+                                    <span class="symbol-badge" onclick="setSymbol('INTC')">INTC</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- How It Works -->
+                        <div class="mt-4">
+                            <h5>⚙️ How It Works:</h5>
+                            <div class="row">
+                                <div class="col-md-4 text-center">
+                                    <div class="feature-icon">🌐</div>
+                                    <h6>1. Web Scraping</h6>
+                                    <p class="small">Extract content from financial websites and news articles</p>
+                                </div>
+                                <div class="col-md-4 text-center">
+                                    <div class="feature-icon">🧠</div>
+                                    <h6>2. Sentiment Analysis</h6>
+                                    <p class="small">Analyze text for positive and negative sentiment indicators</p>
+                                </div>
+                                <div class="col-md-4 text-center">
+                                    <div class="feature-icon">📊</div>
+                                    <h6>3. Generate Recommendations</h6>
+                                    <p class="small">Provide BUY, SELL, or HOLD recommendations with confidence scores</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="/webjars/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="/webjars/jquery/3.7.1/jquery.min.js"></script>
+    
+    <script>
+        function setSymbol(symbol) {
+            document.getElementById('symbol').value = symbol;
+        }
+        
+        // Auto-capitalize stock symbols
+        document.getElementById('symbol').addEventListener('input', function() {
+            this.value = this.value.toUpperCase();
+        });
+    </script>
+</body>
+</html>

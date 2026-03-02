@@ -1,0 +1,51 @@
+2025-10-09 12:24:52.726 [main] WARN  c.verizon.bot.config.VerizonConfig - Could not load verizon-config.properties, using default values
+org.apache.commons.configuration2.ex.ConfigurationException: Could not locate: FileLocator [basePath=null, encoding=ISO-8859-1, fileName=verizon-config.properties, fileSystem=null, locationStrategy=null, sourceURL=null, urlConnectionOptions=null]
+	at org.apache.commons.configuration2.io.FileLocatorUtils.locateOrThrow(FileLocatorUtils.java:508)
+	at org.apache.commons.configuration2.io.FileHandler.load(FileHandler.java:596)
+	at org.apache.commons.configuration2.io.FileHandler.load(FileHandler.java:569)
+	at org.apache.commons.configuration2.builder.FileBasedConfigurationBuilder.initFileHandler(FileBasedConfigurationBuilder.java:248)
+	at org.apache.commons.configuration2.builder.FileBasedConfigurationBuilder.initResultInstance(FileBasedConfigurationBuilder.java:232)
+	at org.apache.commons.configuration2.builder.FileBasedConfigurationBuilder.initResultInstance(FileBasedConfigurationBuilder.java:53)
+	at org.apache.commons.configuration2.builder.BasicConfigurationBuilder.createResult(BasicConfigurationBuilder.java:340)
+	at org.apache.commons.configuration2.builder.BasicConfigurationBuilder.getConfiguration(BasicConfigurationBuilder.java:233)
+	at org.apache.commons.configuration2.builder.fluent.Configurations.properties(Configurations.java:248)
+	at com.verizon.bot.config.VerizonConfig.loadFromProperties(VerizonConfig.java:80)
+	at com.verizon.bot.VerizonSuperTicketBot.main(VerizonSuperTicketBot.java:39)
+2025-10-09 12:24:52.735 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - Starting Verizon SuperTicket Bot...
+2025-10-09 12:24:52.735 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - Target URL: https://www.verizon.com/digital/nsa/secure/ui/vzup/#/superTicketDetails/
+2025-10-09 12:24:52.736 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - Max wait time: 600 seconds
+2025-10-09 12:24:52.737 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - Claim check interval: 100 ms
+2025-10-09 12:24:52.737 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - Initializing Verizon SuperTicket automation...
+2025-10-09 12:24:52.737 [main] INFO  c.v.bot.service.WebDriverService - Initializing WebDriver for browser: chrome
+2025-10-09 12:24:55.757 [main] INFO  c.v.bot.service.WebDriverService - WebDriver initialized successfully
+2025-10-09 12:24:55.758 [main] INFO  c.v.bot.service.WebDriverService - Navigating to: https://www.verizon.com/digital/nsa/secure/ui/vzup/#/superTicketDetails/
+2025-10-09 12:24:58.403 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - Waiting 40 seconds for manual login (if required)...
+2025-10-09 12:25:38.409 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - Starting integrated timer monitoring and claim attempts...
+2025-10-09 12:25:38.468 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:25:38] CURRENT_TIMER=Available in 01:34:21
+2025-10-09 12:25:53.567 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:25:53] CURRENT_TIMER=Available in 01:34:06
+2025-10-09 12:26:08.653 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:26:08] CURRENT_TIMER=Available in 01:33:51
+2025-10-09 12:26:08.653 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - === 3 TASKS COMPLETED - Timer check #0 ===
+2025-10-09 12:26:23.775 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:26:23] CURRENT_TIMER=Available in 01:33:36
+2025-10-09 12:26:38.872 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:26:38] CURRENT_TIMER=Available in 01:33:21
+2025-10-09 12:26:53.967 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:26:53] CURRENT_TIMER=Available in 01:33:06
+2025-10-09 12:26:53.967 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - === 6 TASKS COMPLETED - Timer check #3 ===
+2025-10-09 12:27:09.054 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:27:09] CURRENT_TIMER=Available in 01:32:51
+2025-10-09 12:27:24.141 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:27:24] CURRENT_TIMER=Available in 01:32:36
+2025-10-09 12:27:39.226 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:27:39] CURRENT_TIMER=Available in 01:32:21
+2025-10-09 12:27:39.226 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - === 9 TASKS COMPLETED - Timer check #6 ===
+2025-10-09 12:27:54.312 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:27:54] CURRENT_TIMER=Available in 01:32:06
+2025-10-09 12:28:09.403 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:28:09] CURRENT_TIMER=Available in 01:31:51
+2025-10-09 12:28:24.494 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:28:24] CURRENT_TIMER=Available in 01:31:36
+2025-10-09 12:28:24.494 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - === 12 TASKS COMPLETED - Timer check #9 ===
+2025-10-09 12:28:39.589 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:28:39] CURRENT_TIMER=Available in 01:31:21
+2025-10-09 12:28:54.687 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:28:54] CURRENT_TIMER=Available in 01:31:06
+2025-10-09 12:29:09.802 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:29:09] CURRENT_TIMER=Available in 01:30:51
+2025-10-09 12:29:09.802 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - === 15 TASKS COMPLETED - Timer check #12 ===
+2025-10-09 12:29:24.895 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:29:24] CURRENT_TIMER=Available in 01:30:35
+2025-10-09 12:29:39.978 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:29:39] CURRENT_TIMER=Available in 01:30:20
+2025-10-09 12:29:55.067 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:29:55] CURRENT_TIMER=Available in 01:30:05
+2025-10-09 12:29:55.067 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - === 18 TASKS COMPLETED - Timer check #15 ===
+2025-10-09 12:30:10.269 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:30:10] CURRENT_TIMER=Available in 01:29:49
+2025-10-09 12:30:25.487 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:30:25] CURRENT_TIMER=Available in 01:29:34
+2025-10-09 12:30:40.650 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - [2025-10-09 12:30:40] CURRENT_TIMER=Available in 01:29:19
+2025-10-09 12:30:40.651 [main] INFO  c.verizon.bot.VerizonSuperTicketBot - === 21 TASKS COMPLETED - Timer check #18 ===

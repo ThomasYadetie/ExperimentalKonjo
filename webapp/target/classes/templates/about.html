@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${title}">About - Web Application</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="/webjars/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <style>
+        .about-section {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 80px 0;
+        }
+        
+        .tech-stack {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin: 20px 0;
+        }
+        
+        .tech-item {
+            display: flex;
+            align-items: center;
+            margin: 15px 0;
+            padding: 10px;
+            border-radius: 5px;
+            background: #f8f9fa;
+        }
+        
+        .tech-icon {
+            width: 40px;
+            height: 40px;
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">🚀 WebApp</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 mb-4" th:text="${title}">About Us</h1>
+                    <p class="lead mb-5" th:text="${message}">Learn more about our application.</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="tech-stack">
+                        <h3>🛠️ Technology Stack</h3>
+                        <div class="tech-item">
+                            <div class="tech-icon">S</div>
+                            <div>
+                                <h6 class="mb-0">Spring Boot</h6>
+                                <small class="text-muted">Java framework for building web applications</small>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">T</div>
+                            <div>
+                                <h6 class="mb-0">Thymeleaf</h6>
+                                <small class="text-muted">Server-side template engine</small>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">B</div>
+                            <div>
+                                <h6 class="mb-0">Bootstrap</h6>
+                                <small class="text-muted">CSS framework for responsive design</small>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">M</div>
+                            <div>
+                                <h6 class="mb-0">Maven</h6>
+                                <small class="text-muted">Build automation and dependency management</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="tech-stack">
+                        <h3>✨ Features</h3>
+                        <ul class="list-unstyled">
+                            <li class="mb-3">✅ Modern Spring Boot 3.2.0</li>
+                            <li class="mb-3">✅ Responsive Bootstrap 5 design</li>
+                            <li class="mb-3">✅ Thymeleaf templating engine</li>
+                            <li class="mb-3">✅ RESTful API endpoints</li>
+                            <li class="mb-3">✅ Form handling and validation</li>
+                            <li class="mb-3">✅ Development tools integration</li>
+                            <li class="mb-3">✅ Clean and maintainable code</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <h3>🚀 Getting Started</h3>
+                    <p class="lead">This is a fully functional Spring Boot web application that demonstrates:</p>
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title">📝 MVC Pattern</h5>
+                                    <p class="card-text">Model-View-Controller architecture for clean separation of concerns.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title">🎨 Modern UI</h5>
+                                    <p class="card-text">Beautiful, responsive design using Bootstrap and custom CSS.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title">⚡ Fast Development</h5>
+                                    <p class="card-text">Hot reload and development tools for rapid iteration.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p>&copy; 2024 Web Application. Built with Spring Boot and Bootstrap.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="/webjars/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="/webjars/jquery/3.7.1/jquery.min.js"></script>
+</body>
+</html>

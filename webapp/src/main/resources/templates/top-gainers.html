@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${title}">Top Gainers</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="/webjars/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <style>
+        .navbar-brand {
+            font-weight: bold;
+        }
+        
+        
+        
+        .btn-custom {
+            background: linear-gradient(45deg, #28a745, #20c997);
+            border: none;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-custom:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            color: white;
+        }
+        
+        .stock-card {
+            transition: transform 0.3s ease;
+            border: none;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        
+        .stock-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .loading-spinner {
+            display: none;
+        }
+        
+        .gainer-badge {
+            background: linear-gradient(45deg, #28a745, #20c997);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+        
+        .source-info {
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .export-section {
+            background-color: #e9ecef;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">📈 Stock Analyzer</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/stock-analysis">Stock Analysis</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/top-gainers">📈 Top Gainers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/options-analysis">🎯 Options Analysis</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+
+    <!-- Main Content -->
+    <div class="container my-5">
+        <!-- Data Source Selection -->
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="source-info">
+                    <h4 class="mb-3">📰 Top Gainers & Losers from Yahoo Finance</h4>
+                    <div class="alert alert-info">
+                        <i class="fas fa-info-circle"></i>
+                        <strong>Data Source:</strong> Yahoo Finance Gainers & Losers + WSJ U.S. Stock Movers
+                    </div>
+                    <div class="d-flex gap-2 flex-wrap">
+                        <button type="button" class="btn btn-custom" id="fetchGainersBtn">
+                            🔄 Fetch Top Gainers
+                        </button>
+                        <button type="button" class="btn btn-danger" id="fetchLosersBtn">
+                            📉 Fetch Top Losers
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Export Section -->
+            <div class="col-lg-4">
+                <div class="export-section">
+                    <h5 class="mb-3">📁 Export Options</h5>
+                    <p class="text-muted small mb-3">Export your research data with Yahoo Finance links and trading guidance.</p>
+                    <div class="d-grid gap-2">
+                        <button type="button" class="btn btn-warning" id="exportAllBtn" disabled>
+                            📄 Export All to CSV
+                        </button>
+                        <button type="button" class="btn btn-primary" id="exportTop3Btn" disabled>
+                            🏆 Export Top 3 to CSV
+                        </button>
+                    </div>
+                    <div class="mt-3">
+                        <small class="text-muted">
+                            ⚠️ <strong>Trading Reminder:</strong> Always do your own research before making investment decisions.
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div class="text-center my-4 loading-spinner" id="loadingSpinner">
+            <div class="spinner-border text-success" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <p class="mt-2">Fetching top gainers...</p>
+        </div>
+
+        <!-- Results Section -->
+        <div id="resultsSection" style="display: none;">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3>📊 Top Gainers Results</h3>
+                <span class="badge bg-success" id="resultsCount">0 stocks found</span>
+            </div>
+            
+            <div class="row" id="gainersContainer">
+                <!-- Stock cards will be dynamically inserted here -->
+            </div>
+        </div>
+
+        <!-- Losers Results Section -->
+        <div id="losersSection" style="display: none;">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3>📉 Top Losers Results</h3>
+                <span class="badge bg-danger" id="losersCount">0 stocks found</span>
+            </div>
+            
+            <div class="row" id="losersContainer">
+                <!-- Stock cards will be dynamically inserted here -->
+            </div>
+        </div>
+
+        <!-- Help Section -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0">ℹ️ How to Use This Tool</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h6>📈 Finding Top Gainers & Losers:</h6>
+                                <ol>
+                                    <li>Click "Fetch Top Gainers" to get data from Yahoo Finance</li>
+                                    <li>Click "Fetch Top Losers" to get data from Yahoo Finance Losers page</li>
+                                    <li>View the results with stock symbols, prices, and percentage changes</li>
+                                    <li>Click on Yahoo Finance links to research stocks directly</li>
+                                    
+                                </ol>
+                            </div>
+                            <div class="col-md-6">
+                                <h6>💾 Exporting for Trading:</h6>
+                                <ol>
+                                    <li>After fetching gainers, export buttons will be enabled</li>
+                                    <li>Choose "Export All" or "Export Top 3" based on your needs</li>
+                                    <li>The CSV file includes Yahoo Finance URLs and trading instructions</li>
+                                    <li>Use the data for research - never trade without due diligence!</li>
+                                </ol>
+                            </div>
+                        </div>
+                        <div class="alert alert-warning mt-3">
+                            <strong>⚠️ Important:</strong> This tool is for research purposes only. Always verify data independently and consider your risk tolerance before making any investment decisions.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>&copy; 2024 Stock Analyzer. Built for trading research and education.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="/webjars/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="/webjars/jquery/3.7.1/jquery.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        $(document).ready(function() {
+            let currentGainers = [];
+            let currentLosers = [];
+            let currentUrl = '';
+            
+
+            
+            // Fetch all gainers
+            $('#fetchGainersBtn').click(function() {
+                fetchCombinedGainers();
+            });
+            
+            // Fetch all losers
+            $('#fetchLosersBtn').click(function() {
+                fetchLosers();
+            });
+            
+            
+            
+
+            
+            // Export all to CSV
+            $('#exportAllBtn').click(function() {
+                if (currentUrl) {
+                    exportToCSV(currentUrl, false);
+                }
+            });
+            
+            // Export top 3 to CSV
+            $('#exportTop3Btn').click(function() {
+                if (currentUrl) {
+                    exportToCSV(currentUrl, true);
+                }
+            });
+            
+
+            
+            function fetchGainers(url, top3Only = false) {
+                showLoading(true);
+                $('#resultsSection').hide();
+                
+                const endpoint = top3Only ? '/api/top-3-gainers' : '/api/fetch-gainers';
+                
+                $.post(endpoint, { url: url })
+                    .done(function(data) {
+                        currentGainers = data;
+                        currentUrl = url;
+                        displayGainers(data);
+                        enableExportButtons();
+                        showLoading(false);
+                    })
+                    .fail(function(xhr) {
+                        const error = xhr.responseJSON ? xhr.responseJSON.error : 'Unknown error occurred';
+                        alert('Error: ' + error);
+                        showLoading(false);
+                    });
+            }
+
+            function fetchCombinedGainers() {
+                showLoading(true);
+                $('#resultsSection').hide();
+                const yahooUrl = 'https://finance.yahoo.com/gainers';
+                const wsjUrl = 'https://www.wsj.com/market-data/stocks/us/movers?mod=md_usstk_movers_full';
+
+                $.when(
+                    $.post('/api/fetch-gainers', { url: yahooUrl }),
+                    $.post('/api/fetch-gainers', { url: wsjUrl })
+                ).done(function(yahooResp, wsjResp) {
+                    // jQuery returns [data, statusText, jqXHR] for each when used with $.when
+                    const yahooData = Array.isArray(yahooResp) ? yahooResp[0] : yahooResp;
+                    const wsjData = Array.isArray(wsjResp) ? wsjResp[0] : wsjResp;
+
+                    const symbolToGainer = {};
+                    function addAll(list) {
+                        if (!Array.isArray(list)) return;
+                        list.forEach(function(g) {
+                            if (!g || !g.symbol) return;
+                            const key = g.symbol.toUpperCase();
+                            if (!symbolToGainer[key]) {
+                                symbolToGainer[key] = g;
+                            } else {
+                                // Prefer the one with higher percentChange
+                                if ((g.percentChange || 0) > (symbolToGainer[key].percentChange || 0)) {
+                                    symbolToGainer[key] = g;
+                                }
+                            }
+                        });
+                    }
+                    addAll(yahooData);
+                    addAll(wsjData);
+
+                    const combined = Object.values(symbolToGainer).sort(function(a, b) {
+                        return (b.percentChange || 0) - (a.percentChange || 0);
+                    });
+
+                    currentGainers = combined;
+                    // Keep export defaulting to Yahoo URL
+                    currentUrl = yahooUrl;
+                    displayGainers(combined);
+                    enableExportButtons();
+                    showLoading(false);
+                }).fail(function() {
+                    alert('Error fetching data from sources.');
+                    showLoading(false);
+                });
+            }
+            
+            function fetchLosers() {
+                showLoading(true);
+                $('#losersSection').hide();
+                const yahooLosersUrl = 'https://finance.yahoo.com/markets/stocks/losers/';
+                
+                $.post('/api/fetch-losers', { url: yahooLosersUrl })
+                    .done(function(data) {
+                        currentLosers = data;
+                        currentUrl = yahooLosersUrl;
+                        displayLosers(data);
+                        enableExportButtons();
+                        showLoading(false);
+                    })
+                    .fail(function(xhr) {
+                        const error = xhr.responseJSON ? xhr.responseJSON.error : 'Unknown error occurred';
+                        alert('Error: ' + error);
+                        showLoading(false);
+                    });
+            }
+            
+
+            
+            function displayGainers(gainers) {
+                const container = $('#gainersContainer');
+                container.empty();
+                
+                if (gainers.length === 0) {
+                    container.html('<div class="col-12"><div class="alert alert-info">No gainers found. Try a different data source.</div></div>');
+                } else {
+                    gainers.forEach(function(gainer, index) {
+                        const card = createStockCard(gainer, index + 1, 'gainer');
+                        container.append(card);
+                    });
+                }
+                
+                $('#resultsCount').text(gainers.length + ' stocks found');
+                $('#resultsSection').show();
+            }
+            
+            function displayLosers(losers) {
+                const container = $('#losersContainer');
+                container.empty();
+                
+                if (losers.length === 0) {
+                    container.html('<div class="col-12"><div class="alert alert-info">No losers found. Try a different data source.</div></div>');
+                } else {
+                    losers.forEach(function(loser, index) {
+                        const card = createStockCard(loser, index + 1, 'loser');
+                        container.append(card);
+                    });
+                }
+                
+                $('#losersCount').text(losers.length + ' stocks found');
+                $('#losersSection').show();
+            }
+            
+            function createStockCard(stock, rank, type) {
+                const changeColor = stock.percentChange >= 0 ? 'text-success' : 'text-danger';
+                const changeIcon = stock.percentChange >= 0 ? '📈' : '📉';
+                const badgeClass = type === 'gainer' ? 'gainer-badge' : 'badge bg-danger';
+                
+                return `
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card stock-card h-100">
+                            <div class="card-header d-flex justify-content-between align-items-center">
+                                <h6 class="mb-0">#${rank} ${stock.symbol}</h6>
+                                <span class="${badgeClass}">${changeIcon} ${stock.formattedPercentChange}</span>
+                            </div>
+                            <div class="card-body">
+                                <h6 class="card-title">${stock.company}</h6>
+                                <p class="card-text">
+                                    <strong>Price:</strong> ${stock.formattedPrice}<br>
+                                    <strong>Change:</strong> <span class="${changeColor}">${stock.formattedPercentChange}</span><br>
+                                    <strong>Volume:</strong> ${stock.formattedVolume}
+                                </p>
+                            </div>
+                            <div class="card-footer">
+                                <div class="d-grid gap-2">
+                                    <a href="${stock.robinhoodUrl}" target="_blank" class="btn btn-sm btn-outline-success">
+                                        🏦 View on Robinhood
+                                    </a>
+                                    <a href="${stock.schwabUrl}" target="_blank" class="btn btn-sm btn-outline-primary">
+                                        🏛️ View on Schwab
+                                    </a>
+                                </div>
+                                <small class="text-muted">Source: ${stock.source}</small>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+            
+            function showLoading(show) {
+                if (show) {
+                    $('#loadingSpinner').show();
+                } else {
+                    $('#loadingSpinner').hide();
+                }
+            }
+            
+            function enableExportButtons() {
+                $('#exportAllBtn, #exportTop3Btn').prop('disabled', false);
+            }
+            
+            function exportToCSV(url, top3Only = false) {
+                const form = $('<form>', {
+                    method: 'POST',
+                    action: '/api/export-gainers-csv'
+                });
+                
+                form.append($('<input>', {
+                    type: 'hidden',
+                    name: 'url',
+                    value: url
+                }));
+                
+                form.append($('<input>', {
+                    type: 'hidden',
+                    name: 'top3Only',
+                    value: top3Only
+                }));
+                
+                $('body').append(form);
+                form.submit();
+                form.remove();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+# Ticketing Bot Configuration Example
+# Copy this file to config.properties and customize the values
+
+# Website Configuration
+# Replace with your target ticketing website URLs
+bot.website.baseUrl=https://example-ticketing.com
+bot.website.loginUrl=https://example-ticketing.com/login
+bot.website.searchUrl=https://example-ticketing.com/search
+bot.website.checkoutUrl=https://example-ticketing.com/checkout
+
+# Browser Configuration
+# Supported browsers: chrome, firefox
+bot.browser.type=chrome
+bot.browser.headless=false
+bot.browser.pageLoadTimeout=30
+bot.browser.implicitWait=10
+bot.browser.explicitWait=20
+
+# User Credentials
+# Replace with your actual login credentials
+bot.user.username=your-email@example.com
+bot.user.password=your-password
+
+# Ticket Selection Criteria
+# Customize these based on your preferences
+bot.tickets.eventName=Concert Name
+bot.tickets.preferredDate=2024-12-25
+bot.tickets.maxPrice=500
+bot.tickets.minPrice=50
+bot.tickets.quantity=2
+bot.tickets.preferredSection=Orchestra
+
+# Automation Settings
+bot.automation.maxRetries=3
+bot.automation.retryDelay=2
+bot.automation.enableScreenshots=true
+bot.automation.screenshotPath=./screenshots
+
+# XPath Selectors
+# Customize these based on your target website's HTML structure
+# These are example selectors - you'll need to inspect your target website
+# and update these XPath expressions accordingly
+
+# Login button selector
+bot.selectors.loginButton=//button[contains(@class, 'login') or contains(text(), 'Login') or contains(text(), 'Sign In')]
+
+# Search button selector
+bot.selectors.searchButton=//button[contains(@class, 'search') or contains(text(), 'Search') or contains(text(), 'Find Tickets')]
+
+# Ticket list container selector
+bot.selectors.ticketList=//div[contains(@class, 'ticket-item') or contains(@class, 'ticket') or contains(@class, 'seat')]
+
+# Add to cart button selector
+bot.selectors.addToCart=//button[contains(@class, 'add-to-cart') or contains(text(), 'Add to Cart') or contains(text(), 'Select')]
+
+# Checkout button selector
+bot.selectors.checkout=//button[contains(@class, 'checkout') or contains(text(), 'Checkout') or contains(text(), 'Continue')]
+
+# Additional selectors for common elements
+# You may need to add more selectors based on your target website
+
+# Event name input field
+bot.selectors.eventInput=//input[@name='event' or @id='event' or contains(@placeholder, 'event')]
+
+# Date input field
+bot.selectors.dateInput=//input[@name='date' or @id='date' or contains(@placeholder, 'date')]
+
+# Quantity input field
+bot.selectors.quantityInput=//input[@name='quantity' or @id='quantity' or contains(@placeholder, 'quantity')]
+
+# Email input field (for checkout)
+bot.selectors.emailInput=//input[@name='email' or @id='email' or @type='email']
+
+# First name input field (for checkout)
+bot.selectors.firstNameInput=//input[@name='firstName' or @id='firstName' or @name='first_name']
+
+# Last name input field (for checkout)
+bot.selectors.lastNameInput=//input[@name='lastName' or @id='lastName' or @name='last_name']
+
+# Phone input field (for checkout)
+bot.selectors.phoneInput=//input[@name='phone' or @id='phone' or @type='tel']
+
+# Address input field (for checkout)
+bot.selectors.addressInput=//input[@name='address' or @id='address' or @name='street']
+
+# City input field (for checkout)
+bot.selectors.cityInput=//input[@name='city' or @id='city']
+
+# State input field (for checkout)
+bot.selectors.stateInput=//input[@name='state' or @id='state']
+
+# ZIP code input field (for checkout)
+bot.selectors.zipInput=//input[@name='zip' or @id='zip' or @name='postal_code']
