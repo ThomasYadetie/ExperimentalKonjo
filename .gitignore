@@ -1,0 +1,26 @@
+# Xcode
+#
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.playground
+
+# User settings
+xcuserdata/
+*.xcuserdatad
+*.xcuserstate
+
+# Project workspace settings
+project.xcworkspace/
+
+# macOS
+#
+.DS_Store
+*.swp
+*.lock
+profile
+
+# Misc
+*.csv
+*.log
