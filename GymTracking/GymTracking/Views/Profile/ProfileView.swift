@@ -43,6 +43,10 @@ struct ProfileView: View {
     @State private var showExportDialog = false
     @State private var exportDocument = CSVDocument(text: "")
 
+    private var lang: String {
+        profile?.preferredLanguage ?? "en"
+    }
+
     var body: some View {
         NavigationStack {
             ZStack {
@@ -57,7 +61,7 @@ struct ProfileView: View {
                     .padding()
                 }
             }
-            .navigationTitle("Profile")
+            .navigationTitle("dashboard_tab".localized(lang))
             .onAppear {
                 ensureProfileExists()
                 loadProfile()
@@ -114,15 +118,15 @@ struct ProfileView: View {
                 }
             } else {
                 VStack(spacing: 4) {
-                    Text(profile.map { $0.name.isEmpty ? "Athlete" : $0.name } ?? "Athlete")
+                    Text(profile.map { $0.name.isEmpty ? "athlete_name".localized(lang) : $0.name } ?? "athlete_name".localized(lang))
                         .font(.title2.bold()).foregroundStyle(AppTheme.textPrimary)
                     if let p = profile, p.age > 0 {
-                        Text("Age \(p.age) • \(Int(p.weight)) lbs")
+                        Text("\("age_placeholder".localized(lang)) \(p.age) • \(Int(p.weight)) lbs")
                             .font(.subheadline).foregroundStyle(AppTheme.textSecondary)
                     }
                 }
                 Button(action: { isEditing = true }) {
-                    Label("Edit Profile", systemImage: "pencil")
+                    Label("edit_workout_btn".localized(lang), systemImage: "pencil")
                         .font(.caption).foregroundStyle(AppTheme.electricBlue)
                 }
             }

@@ -2,12 +2,17 @@ import SwiftUI
 import SwiftData
 
 struct DietListView: View {
+    @Query private var profiles: [UserProfile]
     @Environment(\.modelContext) private var modelContext
     @State private var selectedDate = Date()
     @State private var showAddEntry = false
     @State private var filteredEntries: [DietEntry] = []
     @State private var showLogWeight = false
     @State private var newWeight: String = ""
+
+    private var lang: String {
+        profiles.first?.preferredLanguage ?? "en"
+    }
 
     private var totalCalories: Int { filteredEntries.reduce(0) { $0 + $1.calories } }
     private var totalProtein: Double { filteredEntries.reduce(0) { $0 + $1.protein } }
@@ -24,23 +29,23 @@ struct DietListView: View {
                 AppTheme.background.ignoresSafeArea()
                 ScrollView {
                     VStack(spacing: 20) {
-                        datePicker
-                        dailySummary
+                        datePicker(lang: lang)
+                        dailySummary(lang: lang)
                         
                         GradientButton(title: "Log Body Weight", icon: "scalemass.fill", gradient: AppTheme.blueGradient) {
                             showLogWeight = true
                         }
                         
                         if filteredEntries.isEmpty {
-                            EmptyStateView(icon: "fork.knife", title: "No Meals Logged", subtitle: "Import a diet CSV or add meals manually.")
+                            EmptyStateView(icon: "fork.knife", title: "no_workouts_found".localized(lang), subtitle: "try_different_filter".localized(lang))
                         } else {
-                            mealsList
+                            mealsList(lang: lang)
                         }
                     }
                     .padding()
                 }
             }
-            .navigationTitle("Diet")
+            .navigationTitle("diet_tab".localized(lang))
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button(action: { showAddEntry = true }) {
@@ -73,24 +78,24 @@ struct DietListView: View {
         filteredEntries = (try? modelContext.fetch(descriptor)) ?? []
     }
 
-    private var datePicker: some View {
-        DatePicker("Date", selection: $selectedDate, displayedComponents: .date)
+    private func datePicker(lang: String) -> some View {
+        DatePicker("date_picker_label".localized(lang), selection: $selectedDate, displayedComponents: .date)
             .datePickerStyle(.compact)
             .tint(AppTheme.electricBlue)
             .foregroundStyle(AppTheme.textPrimary)
             .padding(12).glassCard()
     }
 
-    private var dailySummary: some View {
+    private func dailySummary(lang: String) -> some View {
         VStack(spacing: 12) {
-            SectionHeader(title: "Daily Summary", icon: "chart.pie.fill", color: AppTheme.neonGreen)
+            SectionHeader(title: "today_macros_title".localized(lang), icon: "chart.pie.fill", color: AppTheme.neonGreen)
             HStack(spacing: 16) {
                 MacroRingView(protein: totalProtein, carbs: totalCarbs, fat: totalFat, size: 70)
                 VStack(alignment: .leading, spacing: 6) {
-                    summaryRow("Calories", value: "\(totalCalories) kcal", color: AppTheme.hotPink)
-                    summaryRow("Protein", value: "\(Int(totalProtein))g", color: AppTheme.neonGreen)
-                    summaryRow("Carbs", value: "\(Int(totalCarbs))g", color: AppTheme.electricBlue)
-                    summaryRow("Fat", value: "\(Int(totalFat))g", color: AppTheme.amber)
+                    summaryRow("calories_label".localized(lang), value: "\(totalCalories) kcal", color: AppTheme.hotPink)
+                    summaryRow("protein_label".localized(lang), value: "\(Int(totalProtein))g", color: AppTheme.neonGreen)
+                    summaryRow("carbs_label".localized(lang), value: "\(Int(totalCarbs))g", color: AppTheme.electricBlue)
+                    summaryRow("fat_label".localized(lang), value: "\(Int(totalFat))g", color: AppTheme.amber)
                 }
                 Spacer()
             }
@@ -107,7 +112,7 @@ struct DietListView: View {
         }
     }
 
-    private var mealsList: some View {
+    private func mealsList(lang: String) -> some View {
         VStack(spacing: 16) {
             ForEach(MealType.allCases, id: \.self) { meal in
                 if let entries = groupedByMeal[meal.rawValue], !entries.isEmpty {

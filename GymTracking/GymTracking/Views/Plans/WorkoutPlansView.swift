@@ -3,10 +3,15 @@ import SwiftData
 
 struct WorkoutPlansView: View {
     @Environment(\.modelContext) private var modelContext
+    @Query private var profiles: [UserProfile]
     @Binding var selectedTab: Int
     @State private var selectedPlan: WorkoutPlan? = nil
     @State private var expandedDayId: UUID? = nil
     @State private var showSavedAlert = false
+    
+    private var lang: String {
+        profiles.first?.preferredLanguage ?? "en"
+    }
     
     var body: some View {
         NavigationStack {
@@ -25,13 +30,14 @@ struct WorkoutPlansView: View {
                 }
             }
             .toolbar(.hidden, for: .navigationBar)
-            .alert("Plan Saved!", isPresented: $showSavedAlert) {
+            .toolbar(.hidden, for: .navigationBar)
+            .alert("plan_saved_title".localized(lang), isPresented: $showSavedAlert) {
                 Button("OK", role: .cancel) { 
                     selectedPlan = nil
                     selectedTab = 1 // Switch to Workouts tab
                 }
             } message: {
-                Text("Your workouts have been added. Check the Workouts tab to see them.")
+                Text("plan_saved_msg".localized(lang))
             }
         }
     }
@@ -42,10 +48,10 @@ struct WorkoutPlansView: View {
         VStack(spacing: 24) {
             // Header
             VStack(alignment: .leading, spacing: 6) {
-                Text("Workout Plans")
+                Text("plans_header".localized(lang))
                     .font(.largeTitle.bold())
                     .foregroundStyle(AppTheme.textPrimary)
-                Text("Choose a split that fits your schedule")
+                Text("plans_subtitle".localized(lang))
                     .font(.subheadline)
                     .foregroundStyle(AppTheme.textSecondary)
             }
@@ -123,7 +129,7 @@ struct WorkoutPlansView: View {
                 } label: {
                     HStack(spacing: 4) {
                         Image(systemName: "chevron.left")
-                        Text("Back")
+                        Text("back_btn".localized(lang))
                     }
                     .font(.subheadline.weight(.medium))
                     .foregroundStyle(AppTheme.electricBlue)
@@ -152,7 +158,7 @@ struct WorkoutPlansView: View {
             
             // Start Plan button
             GradientButton(
-                title: "Start This Plan",
+                title: "start_plan_btn".localized(lang),
                 icon: "bolt.fill",
                 gradient: LinearGradient(
                     colors: [gradientColor(for: plan.daysPerWeek), gradientColor(for: plan.daysPerWeek).opacity(0.6)],
@@ -186,7 +192,7 @@ struct WorkoutPlansView: View {
                             .foregroundStyle(color)
                     }
                     VStack(alignment: .leading, spacing: 3) {
-                        Text("Day \(day.dayNumber): \(day.title)")
+                        Text("\("day_label".localized(lang)) \(day.dayNumber): \(day.title)")
                             .font(.headline)
                             .foregroundStyle(AppTheme.textPrimary)
                         Text(day.focusMuscles)
@@ -243,8 +249,8 @@ struct WorkoutPlansView: View {
                     .font(.subheadline.weight(.medium))
                     .foregroundStyle(AppTheme.textPrimary)
                 HStack(spacing: 12) {
-                    Label("\(exercise.sets) sets", systemImage: "square.stack.fill")
-                    Label("\(exercise.reps) reps", systemImage: "repeat")
+                    Label("\(exercise.sets) \("sets_label".localized(lang))", systemImage: "square.stack.fill")
+                    Label("\(exercise.reps) \("reps_label".localized(lang))", systemImage: "repeat")
                     Label("\(exercise.restSeconds)s rest", systemImage: "timer")
                 }
                 .font(.caption2)

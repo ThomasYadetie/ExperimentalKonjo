@@ -4,6 +4,7 @@ import SwiftData
 struct WorkoutEditorView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.dismiss) private var dismiss
+    @Query private var profiles: [UserProfile]
     
     @Query(sort: \Exercise.date, order: .reverse) private var exerciseHistory: [Exercise]
     
@@ -75,28 +76,28 @@ struct WorkoutEditorView: View {
         var weight = ""
         var difficulty = "5"
     }
-    
     var body: some View {
-        NavigationStack {
+        let lang = profiles.first?.preferredLanguage ?? "en"
+        return NavigationStack {
             ZStack {
                 AppTheme.background.ignoresSafeArea()
                 ScrollView {
                     VStack(spacing: 20) {
-                        workoutInfoSection
-                        exercisesSection
+                        workoutInfoSection(lang: lang)
+                        exercisesSection(lang: lang)
                     }
                     .padding()
                 }
             }
-            .navigationTitle(workout == nil ? "New Workout" : "Edit Workout")
+            .navigationTitle(workout == nil ? "add_workout_btn".localized(lang) : "edit_workout_btn".localized(lang))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
-                    Button("Cancel") { dismiss() }.foregroundStyle(AppTheme.textSecondary)
+                    Button("cancel_btn".localized(lang)) { dismiss() }.foregroundStyle(AppTheme.textSecondary)
                 }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button(action: { saveWorkout() }) {
-                        Text(workout == nil ? "Save" : "Update")
+                        Text(workout == nil ? "save_btn".localized(lang) : "update_workout_btn".localized(lang))
                             .fontWeight(.semibold)
                             .foregroundStyle(AppTheme.electricBlue)
                     }
@@ -105,30 +106,30 @@ struct WorkoutEditorView: View {
         }
     }
     
-    private var workoutInfoSection: some View {
+    private func workoutInfoSection(lang: String) -> some View {
         VStack(spacing: 14) {
-            SectionHeader(title: "Workout Info", icon: "info.circle.fill", color: AppTheme.electricBlue)
+            SectionHeader(title: "workout_info_header".localized(lang), icon: "info.circle.fill", color: AppTheme.electricBlue)
             VStack(spacing: 12) {
-                DatePicker("Date", selection: $date, displayedComponents: .date)
+                DatePicker("date_picker_label".localized(lang), selection: $date, displayedComponents: .date)
                     .tint(AppTheme.electricBlue).foregroundStyle(AppTheme.textPrimary)
                 HStack {
-                    Text("Type").foregroundStyle(AppTheme.textPrimary)
+                    Text("type_picker_label".localized(lang)).foregroundStyle(AppTheme.textPrimary)
                     Spacer()
-                    Picker("Type", selection: $type) {
+                    Picker("type_picker_label".localized(lang), selection: $type) {
                         ForEach(WorkoutType.allCases, id: \.self) { t in Text(t.rawValue).tag(t) }
                     }.tint(AppTheme.electricBlue)
                 }
                 HStack {
-                    Text("Split").foregroundStyle(AppTheme.textPrimary)
+                    Text("split_picker_label".localized(lang)).foregroundStyle(AppTheme.textPrimary)
                     Spacer()
-                    Picker("Split", selection: $splitType) {
+                    Picker("split_picker_label".localized(lang), selection: $splitType) {
                         ForEach([SplitType.push, .pull, .legs, .other], id: \.self) { s in Text(s.rawValue).tag(s) }
                     }.tint(AppTheme.neonGreen)
                 }
                 HStack(spacing: 12) {
-                    inputField("Duration (min)", text: $duration, icon: "clock")
+                    inputField("duration_placeholder".localized(lang), text: $duration, icon: "clock")
                 }
-                TextField("Notes", text: $notes, axis: .vertical)
+                TextField("notes_placeholder".localized(lang), text: $notes, axis: .vertical)
                     .textFieldStyle(.plain).foregroundStyle(AppTheme.textPrimary)
                     .padding(12).background(AppTheme.cardBackgroundLight)
                     .clipShape(RoundedRectangle(cornerRadius: 10)).lineLimit(2...4)
@@ -137,25 +138,25 @@ struct WorkoutEditorView: View {
         }
     }
     
-    private var exercisesSection: some View {
+    private func exercisesSection(lang: String) -> some View {
         VStack(spacing: 14) {
             HStack {
-                SectionHeader(title: "Exercises", icon: "list.bullet", color: AppTheme.neonGreen)
+                SectionHeader(title: "exercises_title".localized(lang), icon: "list.bullet", color: AppTheme.neonGreen)
                 Spacer()
                 Button(action: { exercises.insert(ExerciseInput(), at: 0) }) {
                     Image(systemName: "plus.circle.fill").foregroundStyle(AppTheme.neonGreen).font(.title3)
                 }
             }
             ForEach($exercises) { $exercise in
-                exerciseRow(exercise: $exercise)
+                exerciseRow(exercise: $exercise, lang: lang)
             }
         }
     }
     
-    private func exerciseRow(exercise: Binding<ExerciseInput>) -> some View {
+    private func exerciseRow(exercise: Binding<ExerciseInput>, lang: String) -> some View {
         VStack(spacing: 10) {
             HStack {
-                TextField("Exercise Name", text: exercise.name)
+                TextField("name_placeholder".localized(lang), text: exercise.name)
                     .focused($focusedExerciseId, equals: exercise.wrappedValue.id)
                     .textFieldStyle(.plain)
                     .foregroundStyle(AppTheme.textPrimary)
@@ -217,12 +218,12 @@ struct WorkoutEditorView: View {
                 }
             }
             HStack(spacing: 8) {
-                miniInput("Sets", text: exercise.sets)
-                miniInput("Reps", text: exercise.reps)
-                miniInput("Weight", text: exercise.weight)
+                miniInput("sets_label".localized(lang), text: exercise.sets)
+                miniInput("reps_label".localized(lang), text: exercise.reps)
+                miniInput("weight_label".localized(lang), text: exercise.weight)
             }
             HStack {
-                Text("Difficulty").font(.caption).foregroundStyle(AppTheme.textSecondary)
+                Text("difficulty_label".localized(lang)).font(.caption).foregroundStyle(AppTheme.textSecondary)
                 Spacer()
                 miniInput("1-10", text: exercise.difficulty)
                     .frame(width: 60)

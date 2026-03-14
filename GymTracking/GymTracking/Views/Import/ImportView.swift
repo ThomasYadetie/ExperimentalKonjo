@@ -4,11 +4,16 @@ import SwiftData
 struct ImportView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.dismiss) private var dismiss
+    @Query private var profiles: [UserProfile]
     @State private var importType: CSVImporter.ImportType = .workout
     @State private var showFilePicker = false
     @State private var importResult: CSVImporter.ImportResult?
     @State private var isImporting = false
     @State private var showResult = false
+    
+    private var lang: String {
+        profiles.first?.preferredLanguage ?? "en"
+    }
     
     var body: some View {
         NavigationStack {
@@ -21,10 +26,10 @@ struct ImportView: View {
                         Image(systemName: "doc.text.fill")
                             .font(.system(size: 48))
                             .foregroundStyle(AppTheme.electricBlue)
-                        Text("Import CSV from Gemini")
+                        Text("import_csv_btn".localized(lang))
                             .font(.title2.bold())
                             .foregroundStyle(AppTheme.textPrimary)
-                        Text("Select a CSV file exported from Gemini to import your workout or diet data.")
+                        Text("import_instruction".localized(lang))
                             .font(.subheadline)
                             .foregroundStyle(AppTheme.textSecondary)
                             .multilineTextAlignment(.center)
@@ -33,10 +38,10 @@ struct ImportView: View {
                     
                     // Type Selector
                     VStack(spacing: 12) {
-                        SectionHeader(title: "Import Type", icon: "arrow.down.doc.fill", color: AppTheme.electricBlue)
-                        Picker("Import Type", selection: $importType) {
-                            Text("Workouts").tag(CSVImporter.ImportType.workout)
-                            Text("Diet").tag(CSVImporter.ImportType.diet)
+                        SectionHeader(title: "type_picker_label".localized(lang), icon: "arrow.down.doc.fill", color: AppTheme.electricBlue)
+                        Picker("type_picker_label".localized(lang), selection: $importType) {
+                            Text("workouts_title".localized(lang)).tag(CSVImporter.ImportType.workout)
+                            Text("meals_title".localized(lang)).tag(CSVImporter.ImportType.diet)
                         }
                         .pickerStyle(.segmented)
                     }
@@ -44,14 +49,14 @@ struct ImportView: View {
                     
                     // Expected Format
                     VStack(alignment: .leading, spacing: 8) {
-                        SectionHeader(title: "Expected Columns", icon: "tablecells", color: AppTheme.neonGreen)
+                        SectionHeader(title: "expected_columns_header".localized(lang), icon: "tablecells", color: AppTheme.neonGreen)
                         
                         if case .workout = importType {
-                            ForEach(["Date", "Exercise Type", "Sets", "Reps", "Weight (lbs)", "Difficulty (1-10)"], id: \.self) { col in
+                            ForEach(["date_format_hint".localized(lang), "type_picker_label".localized(lang), "sets_label".localized(lang), "reps_label".localized(lang), "weight_label".localized(lang), "difficulty_label".localized(lang)], id: \.self) { col in
                                 columnRow(col)
                             }
                         } else {
-                            ForEach(["Date", "Food / Item", "Meal Type", "Calories", "Protein", "Carbs", "Fat"], id: \.self) { col in
+                            ForEach(["date_format_hint".localized(lang), "food_label".localized(lang), "type_picker_label".localized(lang), "calories_label".localized(lang), "protein_label".localized(lang), "carbs_label".localized(lang), "fat_label".localized(lang)], id: \.self) { col in
                                 columnRow(col)
                             }
                         }
@@ -64,7 +69,7 @@ struct ImportView: View {
                     
                     // Import Button
                     GradientButton(
-                        title: "Select CSV File",
+                        title: "import_csv_btn".localized(lang),
                         icon: "folder.fill",
                         gradient: AppTheme.blueGradient
                     ) {
@@ -81,11 +86,11 @@ struct ImportView: View {
                 }
                 .allowsHitTesting(!isImporting)
             }
-            .navigationTitle("Import")
+            .navigationTitle("import_csv_btn".localized(lang))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
-                    Button("Cancel") { dismiss() }
+                    Button("cancel_btn".localized(lang)) { dismiss() }
                         .foregroundStyle(AppTheme.textSecondary)
                 }
             }
@@ -100,7 +105,11 @@ struct ImportView: View {
                 Button("OK") { dismiss() }
             } message: {
                 if let r = importResult {
-                    Text("\(r.successCount) items imported successfully.\(r.errorCount > 0 ? " \(r.errorCount) errors." : "")")
+                    if importType == .workout {
+                        Text("\(r.successCount) \("success_import_msg".localized(lang)) \(r.workoutCount) \("success_workouts_msg".localized(lang)).\(r.errorCount > 0 ? " \(r.errorCount) errors." : "")")
+                    } else {
+                        Text("\(r.successCount) \("success_diet_msg".localized(lang)).\(r.errorCount > 0 ? " \(r.errorCount) errors." : "")")
+                    }
                 }
             }
         }
@@ -136,7 +145,7 @@ struct ImportView: View {
                             importResult = CSVImporter.importDiet(from: content, context: modelContext)
                         }
                     } else {
-                        importResult = CSVImporter.ImportResult(successCount: 0, errorCount: 1, errors: ["Could not read file"])
+                        importResult = CSVImporter.ImportResult(successCount: 0, workoutCount: 0, errorCount: 1, errors: ["Could not read file"])
                     }
                     showResult = true
                 }

@@ -6,7 +6,8 @@ class CSVImporter {
     enum ImportType { case workout, diet }
     
     struct ImportResult {
-        let successCount: Int
+        let successCount: Int // Total rows/exercises
+        let workoutCount: Int
         let errorCount: Int
         let errors: [String]
     }
@@ -30,7 +31,11 @@ class CSVImporter {
             }
             
             let dateStr = row["date"] ?? ""
-            let date = parseDate(dateStr) ?? Date()
+            guard let date = parseDate(dateStr) else {
+                errors.append("Row \(rowNum): Invalid date format '\(dateStr)'")
+                errorCount += 1
+                continue
+            }
             let dateKey = formatDateKey(date)
             let sets = Int(row["sets"] ?? "0") ?? 0
             let reps = Int(row["reps"] ?? "0") ?? 0
@@ -61,7 +66,7 @@ class CSVImporter {
         }
         
         try? context.save()
-        return ImportResult(successCount: successCount, errorCount: errorCount, errors: errors)
+        return ImportResult(successCount: successCount, workoutCount: workoutsByDate.count, errorCount: errorCount, errors: errors)
     }
     
     // MARK: - Diet Import
@@ -78,7 +83,12 @@ class CSVImporter {
                 continue
             }
             
-            let date = parseDate(row["date"] ?? "") ?? Date()
+            let dateStr = row["date"] ?? ""
+            guard let date = parseDate(dateStr) else {
+                errors.append("Row \(rowNum): Invalid date format '\(dateStr)'")
+                errorCount += 1
+                continue
+            }
             let mealType = normalizeMealType(row["meal"] ?? row["meal type"] ?? row["type"] ?? "Lunch")
             let calories = Int(row["calories"] ?? row["cals"] ?? row["kcal"] ?? "0") ?? 0
             let protein = Double(row["protein"] ?? row["protein (g)"] ?? "0") ?? 0
@@ -91,17 +101,24 @@ class CSVImporter {
             successCount += 1
         }
         try? context.save()
-        return ImportResult(successCount: successCount, errorCount: errorCount, errors: errors)
+        return ImportResult(successCount: successCount, workoutCount: 0, errorCount: errorCount, errors: errors)
     }
     
     // MARK: - Helpers (reuse formatters; creating DateFormatter is expensive)
     private static let dateFormatters: [DateFormatter] = {
-        ["yyyy-MM-dd", "MM/dd/yyyy", "M/d/yyyy", "MM-dd-yyyy", "dd/MM/yyyy", "yyyy/MM/dd"].map { format in
+        ["MM/dd/yyyy", "yyyy-MM-dd", "dd/MM/yyyy", "M/d/yyyy", "MM-dd-yyyy", "yyyy/MM/dd", "MM/dd/yy", "yyyy-MM-dd'T'HH:mm:ssZ", "yyyy-MM-dd'T'HH:mm:ss.SSSZ"].map { format in
             let f = DateFormatter()
             f.dateFormat = format
+            f.locale = Locale(identifier: "en_US_POSIX")
+            // Ensure 2-digit years are parsed into the current century (e.g., 26 -> 2026)
+            if format.contains("yy") && !format.contains("yyyy") {
+                f.twoDigitStartDate = Calendar.current.date(from: DateComponents(year: 2000))
+            }
             return f
         }
     }()
+    
+    private static let isoFormatter = ISO8601DateFormatter()
     private static let dateKeyFormatter: DateFormatter = {
         let f = DateFormatter()
         f.dateFormat = "yyyy-MM-dd"
@@ -109,8 +126,10 @@ class CSVImporter {
     }()
 
     private static func parseDate(_ string: String) -> Date? {
+        let trimmed = string.trimmingCharacters(in: .whitespaces)
+        if let d = isoFormatter.date(from: trimmed) { return d }
         for formatter in dateFormatters {
-            if let date = formatter.date(from: string) { return date }
+            if let date = formatter.date(from: trimmed) { return date }
         }
         return nil
     }
@@ -144,7 +163,8 @@ enum WorkoutCSVExporter {
         
         var csv = "Date,Workout Type,Split,Duration,Notes,Exercise Name,Sets,Reps,Weight,Difficulty\n"
         let df = DateFormatter()
-        df.dateStyle = .short
+        df.dateFormat = "MM/dd/yyyy"
+        df.locale = Locale(identifier: "en_US_POSIX")
         
         for w in allWorkouts {
             let dateStr = df.string(from: w.date)

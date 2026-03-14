@@ -405,6 +405,43 @@ enum WorkoutPlanCatalog {
             ])
         ]
     )
+/*
+    static let pushPullSplitDaily = WorkoutPlan(
+        name: "Push/Pull Split Daily",
+        daysPerWeek: 4,
+        description: "Specialized program to build chest volume and upper body pressing power.",
+        days: [
+            PlanDay(dayNumber: 1, title: "Push", focusMuscles: "Chest, Cardio", icon: "arrow.up.circle.fill", color: "blue", exercises: [
+                PlannedExercise(name: "Barbell Bench Press", sets: 3, reps: "10-12", restSeconds: 60),
+                PlannedExercise(name: "Dumbbell Seated Shoulder Press", sets: 3, reps: "10-12", restSeconds: 60),
+                PlannedExercise(name: "Suspended Push Up", sets: 3, reps: "10-12", restSeconds: 60),
+                PlannedExercise(name: "Triceps Pushdown With Rope", sets: 3, reps: "10-12", restSeconds: 60),
+                PlannedExercise(name: "Dumbbell Incline Bench Press", sets: 3, reps: "10-12", restSeconds: 60)
+            ]),
+            PlanDay(dayNumber: 2, title: "Concentration", focusMuscles: "Chest, Legs", icon: "arrow.up.circle.fill", color: "purple", exercises: [
+                PlannedExercise(name: "Dumbbell Incline Rear Fly", sets: 3, reps: "12-15", restSeconds: 60),
+                PlannedExercise(name: "Ez-bar Close Grip Bench Press", sets: 3, reps: "10-12", restSeconds: 90),
+                PlannedExercise(name: "Barbell Reverse Grip Incline Bench Press", sets: 3, reps: "10-12", restSeconds: 90),
+                PlannedExercise(name: "Barbell One Leg Squat", sets: 3, reps: "8-10", restSeconds: 90),
+                PlannedExercise(name: "Leg Extension Plank", sets: 3, reps: "Hold", restSeconds: 60)
+            ]),
+            PlanDay(dayNumber: 3, title: "Isolation", focusMuscles: "Chest, Lower Back", icon: "arrow.up.circle.fill", color: "green", exercises: [
+                PlannedExercise(name: "Scapula Dips", sets: 3, reps: "12-15", restSeconds: 60),
+                PlannedExercise(name: "Barbell Floor Chest Press", sets: 3, reps: "8-10", restSeconds: 90),
+                PlannedExercise(name: "Barbell Pullover to Press", sets: 3, reps: "10-12", restSeconds: 90),
+                PlannedExercise(name: "Safety Bar Good Morning", sets: 3, reps: "10-12", restSeconds: 60),
+                PlannedExercise(name: "Wrist Roller", sets: 3, reps: "2-3", restSeconds: 60)
+            ]),
+            PlanDay(dayNumber: 4, title: "Sculpt", focusMuscles: "Chest, Arms", icon: "arrow.up.circle.fill", color: "amber", exercises: [
+                PlannedExercise(name: "Ring Reverse Fly", sets: 3, reps: "12-15", restSeconds: 60),
+                PlannedExercise(name: "Cable Middle Fly", sets: 3, reps: "12-15", restSeconds: 60),
+                PlannedExercise(name: "Cable Standing Fly", sets: 3, reps: "12-15", restSeconds: 60),
+                PlannedExercise(name: "Finger Curls", sets: 3, reps: "20", restSeconds: 60),
+                PlannedExercise(name: "Cable Bent Over Row", sets: 3, reps: "12", restSeconds: 60)
+            ])
+        ]
+    )
+    */
     
     static let allPlans: [WorkoutPlan] = [
         threeDaySplit, fourDaySplit, fiveDaySplit,

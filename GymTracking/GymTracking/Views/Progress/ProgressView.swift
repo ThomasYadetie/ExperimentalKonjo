@@ -4,6 +4,7 @@ import Charts
 
 struct ProgressView: View {
     @Environment(\.modelContext) private var modelContext
+    @Query private var profiles: [UserProfile]
     @State private var selectedSplit: SplitType = .push
     @State private var workouts: [Workout] = []
     @Query(sort: \WeightEntry.date, order: .forward) private var weightEntries: [WeightEntry]
@@ -31,6 +32,10 @@ struct ProgressView: View {
         return names
     }
     
+    private var lang: String {
+        profiles.first?.preferredLanguage ?? "en"
+    }
+    
     var body: some View {
         NavigationStack {
             ZStack {
@@ -44,8 +49,8 @@ struct ProgressView: View {
                         if workouts.isEmpty {
                             EmptyStateView(
                                 icon: "chart.line.uptrend.xyaxis",
-                                title: "No \(selectedSplit.rawValue) Workouts",
-                                subtitle: "Import a CSV with \(selectedSplit.rawValue.lowercased()) exercises to see your progress trends."
+                                title: "\("no_workouts_found".localized(lang)) (\(selectedSplit.rawValue))",
+                                subtitle: "keep_working_tip".localized(lang)
                             )
                         } else {
                             summaryCards
@@ -55,7 +60,7 @@ struct ProgressView: View {
                     .padding()
                 }
             }
-            .navigationTitle("Progress")
+            .navigationTitle("progress_title".localized(lang))
             .task(id: selectedSplit) { fetchWorkoutsForSplit() }
         }
     }
@@ -63,10 +68,10 @@ struct ProgressView: View {
     // MARK: - Weight Trend
     private var weightTrendSection: some View {
         VStack(spacing: 12) {
-            SectionHeader(title: "Weight Trend", icon: "scalemass.fill", color: AppTheme.electricBlue)
+            SectionHeader(title: "weight_trend".localized(lang), icon: "scalemass.fill", color: AppTheme.electricBlue)
             
             if weightEntries.isEmpty {
-                Text("Log your body weight on the Dashboard to see trends here.")
+                Text("log_weight_tip".localized(lang))
                     .font(.subheadline)
                     .foregroundStyle(AppTheme.textMuted)
                     .frame(maxWidth: .infinity)
@@ -123,7 +128,7 @@ struct ProgressView: View {
     private var chartHeader: some View {
         HStack(alignment: .firstTextBaseline) {
             VStack(alignment: .leading, spacing: 4) {
-                Text("Current").font(.caption).foregroundStyle(AppTheme.textMuted)
+                Text("current_label".localized(lang)).font(.caption).foregroundStyle(AppTheme.textMuted)
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
                     Text(String(format: "%.1f", weightEntries.last?.weight ?? 0))
                         .font(.title2.bold())
@@ -135,7 +140,7 @@ struct ProgressView: View {
             if weightEntries.count >= 2 {
                 let diff = (weightEntries.last?.weight ?? 0) - (weightEntries.first?.weight ?? 0)
                 VStack(alignment: .trailing, spacing: 4) {
-                    Text("Total Change").font(.caption).foregroundStyle(AppTheme.textMuted)
+                    Text("total_change".localized(lang)).font(.caption).foregroundStyle(AppTheme.textMuted)
                     Text("\(diff >= 0 ? "+" : "")\(String(format: "%.1f", diff)) lbs")
                         .font(.headline)
                         .foregroundStyle(diff <= 0 ? AppTheme.neonGreen : AppTheme.hotPink)
@@ -177,11 +182,11 @@ struct ProgressView: View {
     // MARK: - Summary Cards
     private var summaryCards: some View {
         VStack(spacing: 12) {
-            SectionHeader(title: "\(selectedSplit.rawValue) Overview", icon: "chart.bar.fill", color: splitColor(selectedSplit))
+            SectionHeader(title: "\(selectedSplit.rawValue) \("overview_label".localized(lang))", icon: "chart.bar.fill", color: splitColor(selectedSplit))
             
             LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 12) {
-                StatCard(icon: "calendar", value: "\(workouts.count)", label: "Sessions", color: splitColor(selectedSplit))
-                StatCard(icon: "arrow.up.right", value: volumeTrend, label: "Volume Trend", color: volumeTrendPositive ? AppTheme.neonGreen : AppTheme.hotPink)
+                StatCard(icon: "calendar", value: "\(workouts.count)", label: "sessions_label".localized(lang), color: splitColor(selectedSplit))
+                StatCard(icon: "arrow.up.right", value: volumeTrend, label: "volume_trend".localized(lang), color: volumeTrendPositive ? AppTheme.neonGreen : AppTheme.hotPink)
             }
         }
     }
@@ -207,10 +212,10 @@ struct ProgressView: View {
     // MARK: - Session Comparison (Compare based on individual exercise history)
     private var sessionComparison: some View {
         VStack(spacing: 12) {
-            SectionHeader(title: "Performance Trends", icon: "arrow.left.arrow.right", color: AppTheme.electricBlue)
+            SectionHeader(title: "perf_trends".localized(lang), icon: "arrow.left.arrow.right", color: AppTheme.electricBlue)
             
             if workouts.count < 2 {
-                Text("Keep working out to see exercise-specific progress trends.")
+                Text("keep_working_tip".localized(lang))
                     .font(.subheadline)
                     .foregroundStyle(AppTheme.textMuted)
                     .frame(maxWidth: .infinity)
@@ -219,15 +224,15 @@ struct ProgressView: View {
             } else {
                 // Header row
                 HStack {
-                    Text("Exercise")
+                    Text("exercises_title".localized(lang))
                         .font(.caption.bold())
                         .foregroundStyle(AppTheme.textMuted)
                         .frame(maxWidth: .infinity, alignment: .leading)
-                    Text("Previous")
+                    Text("prev_label".localized(lang))
                         .font(.caption.bold())
                         .foregroundStyle(AppTheme.textSecondary)
                         .frame(width: 80)
-                    Text("Latest")
+                    Text("latest_label".localized(lang))
                         .font(.caption.bold())
                         .foregroundStyle(splitColor(selectedSplit))
                         .frame(width: 80)
@@ -300,7 +305,7 @@ struct ProgressView: View {
             
             // Reps row
             HStack {
-                Text("Total reps")
+                Text("total_reps".localized(lang))
                     .font(.caption2)
                     .foregroundStyle(AppTheme.textMuted)
                     .frame(maxWidth: .infinity, alignment: .leading)

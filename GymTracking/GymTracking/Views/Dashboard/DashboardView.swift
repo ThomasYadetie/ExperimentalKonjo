@@ -52,6 +52,10 @@ struct DashboardView: View {
 
     private var profile: UserProfile? { profiles.first }
 
+    private var lang: String {
+        profile?.preferredLanguage ?? "en"
+    }
+
     private func computeDerivedData() {
         let calendar = Calendar.current
         todaysWorkouts = recentWorkouts.filter { calendar.isDateInToday($0.date) }
@@ -81,6 +85,7 @@ struct DashboardView: View {
                     macroSection
                     goalsSection
                     weeklyActivity
+                    dataSection
                     quickActions
                 }
                 .padding()
@@ -96,6 +101,14 @@ struct DashboardView: View {
                 if !isShowing { fetchCounts(); refreshBoundedData() }
             }
             .sheet(isPresented: $showImport) { ImportView() }
+            .fullScreenCover(isPresented: Binding(
+                get: { profile != nil && !profile!.hasCompletedOnboarding },
+                set: { _ in }
+            )) {
+                if let p = profile {
+                    OnboardingView(profile: p)
+                }
+            }
             .fileExporter(isPresented: $showExportDialog, document: exportDocument, contentType: .commaSeparatedText, defaultFilename: "GymTracking_Workouts.csv") { _ in }
         }
     }
@@ -155,6 +168,7 @@ struct DashboardView: View {
         p.height = Double(editHeight) ?? 0
         p.dailyCalorieGoal = Int(editCalorieGoal) ?? 2000
         p.dailyProteinGoal = Double(editProteinGoal) ?? 150
+        try? modelContext.save()
         isEditingProfile = false
     }
 
@@ -173,18 +187,19 @@ struct DashboardView: View {
                 }
                 
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(greeting)
+                    Text(greeting(lang: lang))
                         .font(.subheadline)
                         .foregroundStyle(AppTheme.textSecondary)
-                    Text(profile.map { $0.name.isEmpty ? "Athlete" : $0.name } ?? "Athlete")
+                    Text(profile.map { $0.name.isEmpty ? "athlete_name".localized(lang) : $0.name } ?? "athlete_name".localized(lang))
                         .font(.title2.bold())
                         .foregroundStyle(AppTheme.textPrimary)
                     if let p = profile, p.age > 0 {
-                        Text("Age \(p.age) • \(Int(p.weight)) lbs")
+                        Text("\("age_placeholder".localized(lang)) \(p.age) • \(Int(p.weight)) \("weight_label".localized(lang))")
                             .font(.caption).foregroundStyle(AppTheme.textMuted)
                     }
                 }
                 Spacer()
+                
                 Button(action: {
                     isEditingProfile.toggle()
                     if isEditingProfile { loadProfile() }
@@ -197,17 +212,45 @@ struct DashboardView: View {
             
             if isEditingProfile {
                 VStack(spacing: 10) {
-                    profileField("Name", text: $editName)
+                    profileField("name_placeholder".localized(lang), text: $editName)
                     HStack(spacing: 10) {
-                        profileField("Age", text: $editAge)
-                        profileField("Weight (lbs)", text: $editWeight)
+                        profileField("age_placeholder".localized(lang), text: $editAge)
+                        profileField("weight_placeholder".localized(lang), text: $editWeight)
                     }
-                    profileField("Height (in)", text: $editHeight)
+                    profileField("height_placeholder".localized(lang), text: $editHeight)
                     HStack(spacing: 10) {
-                        profileField("Cal Goal", text: $editCalorieGoal)
-                        profileField("Protein Goal (g)", text: $editProteinGoal)
+                        profileField("cal_goal_placeholder".localized(lang), text: $editCalorieGoal)
+                        profileField("pro_goal_placeholder".localized(lang), text: $editProteinGoal)
                     }
-                    GradientButton(title: "Save Profile", icon: "checkmark", gradient: AppTheme.greenGradient) {
+                    
+                    // Moved Language Toggle
+                    if let p = profile {
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text("Language")
+                                .font(.caption).foregroundStyle(AppTheme.textMuted)
+                            HStack(spacing: 12) {
+                                ForEach(Language.allCases, id: \.self) { l in
+                                    Button(action: { 
+                                        p.preferredLanguage = l.rawValue
+                                        try? modelContext.save()
+                                        refreshBoundedData()
+                                    }) {
+                                        Text(l.displayName)
+                                            .font(.subheadline.bold())
+                                            .padding(.horizontal, 16)
+                                            .padding(.vertical, 8)
+                                            .background(p.preferredLanguage == l.rawValue ? AppTheme.electricBlue : AppTheme.cardBackgroundLight)
+                                            .foregroundStyle(p.preferredLanguage == l.rawValue ? .white : AppTheme.textSecondary)
+                                            .clipShape(Capsule())
+                                    }
+                                }
+                            }
+                        }
+                        .padding(.vertical, 4)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                    }
+
+                    GradientButton(title: "save_profile_btn".localized(lang), icon: "checkmark", gradient: AppTheme.greenGradient) {
                         saveProfile()
                     }
                 }
@@ -224,13 +267,22 @@ struct DashboardView: View {
             .clipShape(RoundedRectangle(cornerRadius: 8))
     }
 
-    private var greeting: String {
+    private func greeting(lang: String) -> String {
         let hour = Calendar.current.component(.hour, from: Date())
-        switch hour {
-        case 5..<12: return "Good morning,"
-        case 12..<17: return "Good afternoon,"
-        case 17..<21: return "Good evening,"
-        default: return "Hey there,"
+        if lang == "am" {
+            switch hour {
+            case 5..<12: return "እንደምን አደሩ"
+            case 12..<17: return "እንደምን ዋሉ"
+            case 17..<21: return "እንደምን አመሹ"
+            default: return "ሰላም"
+            }
+        } else {
+            switch hour {
+            case 5..<12: return "Good morning,"
+            case 12..<17: return "Good afternoon,"
+            case 17..<21: return "Good evening,"
+            default: return "Hey there,"
+            }
         }
     }
 
@@ -238,10 +290,10 @@ struct DashboardView: View {
 
     private var statsGrid: some View {
         HStack(spacing: 8) {
-            miniStatCard(icon: "fork.knife", value: "\(todaysCaloriesConsumed)", label: "Consumed", color: AppTheme.neonGreen)
-            miniStatCard(icon: "scalemass.fill", value: latestWeight != nil ? String(format: "%.1f", latestWeight!) : "—", label: "Weight", color: AppTheme.electricBlue)
-            miniStatCard(icon: "dumbbell.fill", value: "\(todaysWorkouts.count)", label: "Workouts", color: AppTheme.purple)
-            miniStatCard(icon: "calendar", value: "\(weekWorkouts.count)", label: "This Week", color: AppTheme.amber)
+            miniStatCard(icon: "fork.knife", value: "\(todaysCaloriesConsumed)", label: "consumed_title".localized(lang), color: AppTheme.neonGreen)
+            miniStatCard(icon: "scalemass.fill", value: latestWeight != nil ? String(format: "%.1f", latestWeight!) : "—", label: "weight_title".localized(lang), color: AppTheme.electricBlue)
+            miniStatCard(icon: "dumbbell.fill", value: "\(todaysWorkouts.count)", label: "workouts_title".localized(lang), color: AppTheme.purple)
+            miniStatCard(icon: "calendar", value: "\(weekWorkouts.count)", label: "this_week_title".localized(lang), color: AppTheme.amber)
         }
     }
 
@@ -268,13 +320,13 @@ struct DashboardView: View {
 
     private var macroSection: some View {
         VStack(spacing: 12) {
-            SectionHeader(title: "Today's Macros", icon: "chart.pie.fill", color: AppTheme.neonGreen)
+            SectionHeader(title: "today_macros_title".localized(lang), icon: "chart.pie.fill", color: AppTheme.neonGreen)
             HStack(spacing: 20) {
                 MacroRingView(protein: todaysProtein, carbs: todaysCarbs, fat: todaysFat, size: 80)
                 VStack(alignment: .leading, spacing: 8) {
-                    macroRow(label: "Protein", value: todaysProtein, color: AppTheme.neonGreen)
-                    macroRow(label: "Carbs", value: todaysCarbs, color: AppTheme.electricBlue)
-                    macroRow(label: "Fat", value: todaysFat, color: AppTheme.amber)
+                    macroRow(label: "protein_label".localized(lang), value: todaysProtein, color: AppTheme.neonGreen)
+                    macroRow(label: "carbs_label".localized(lang), value: todaysCarbs, color: AppTheme.electricBlue)
+                    macroRow(label: "fat_label".localized(lang), value: todaysFat, color: AppTheme.amber)
                 }
                 Spacer()
             }
@@ -296,8 +348,8 @@ struct DashboardView: View {
 
     private var goalsSection: some View {
         HStack(spacing: 8) {
-            miniStatCard(icon: "target", value: "\(profile?.dailyCalorieGoal ?? 2000)", label: "Cal Goal", color: AppTheme.hotPink)
-            miniStatCard(icon: "target", value: "\(Int(profile?.dailyProteinGoal ?? 150))g", label: "Pro Goal", color: AppTheme.neonGreen)
+            miniStatCard(icon: "target", value: "\(profile?.dailyCalorieGoal ?? 2000)", label: "cal_goal_title".localized(lang), color: AppTheme.hotPink)
+            miniStatCard(icon: "target", value: "\(Int(profile?.dailyProteinGoal ?? 150))g", label: "pro_goal_title".localized(lang), color: AppTheme.neonGreen)
         }
     }
 
@@ -307,7 +359,7 @@ struct DashboardView: View {
 
     private var weeklyActivity: some View {
         VStack(spacing: 12) {
-            SectionHeader(title: "Weekly Activity", icon: "chart.bar.fill", color: AppTheme.electricBlue)
+            SectionHeader(title: "weekly_activity_title".localized(lang), icon: "chart.bar.fill", color: AppTheme.electricBlue)
             HStack(alignment: .bottom, spacing: 8) {
                 ForEach(0..<7, id: \.self) { dayOffset in
                     let date = Calendar.current.date(byAdding: .day, value: -(6 - dayOffset), to: Date()) ?? Date()
@@ -333,11 +385,11 @@ struct DashboardView: View {
 
     private var quickActions: some View {
         VStack(spacing: 12) {
-            SectionHeader(title: "Quick Actions", icon: "bolt.fill", color: AppTheme.amber)
-            GradientButton(title: "Import CSV", icon: "doc.badge.plus", gradient: AppTheme.purpleGradient) {
+            SectionHeader(title: "quick_actions_title".localized(lang), icon: "bolt.fill", color: AppTheme.amber)
+            GradientButton(title: "import_csv_btn".localized(lang), icon: "doc.badge.plus", gradient: AppTheme.purpleGradient) {
                 showImport = true
             }
-            GradientButton(title: "Export Workouts (CSV)", icon: "square.and.arrow.up", gradient: AppTheme.greenGradient) {
+            GradientButton(title: "export_workouts_btn".localized(lang), icon: "square.and.arrow.up", gradient: AppTheme.greenGradient) {
                 prepareExport()
             }
         }
@@ -347,17 +399,11 @@ struct DashboardView: View {
 
     private var dataSection: some View {
         VStack(spacing: 12) {
-            SectionHeader(title: "Data", icon: "square.and.arrow.down", color: AppTheme.electricBlue)
+            SectionHeader(title: "all_time_stats".localized(lang), icon: "square.and.arrow.down", color: AppTheme.electricBlue)
             LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible()), GridItem(.flexible())], spacing: 12) {
-                miniStat(icon: "dumbbell.fill", value: "\(totalWorkoutCount)", label: "Workouts", color: AppTheme.electricBlue)
-                miniStat(icon: "fork.knife", value: "\(totalDietCount)", label: "Meals", color: AppTheme.neonGreen)
-                miniStat(icon: "figure.run", value: "\(totalExerciseCount)", label: "Exercises", color: AppTheme.amber)
-            }
-            GradientButton(title: "Import CSV", icon: "doc.badge.plus", gradient: AppTheme.purpleGradient) {
-                showImport = true
-            }
-            GradientButton(title: "Export Workouts (CSV)", icon: "square.and.arrow.up", gradient: AppTheme.greenGradient) {
-                prepareExport()
+                miniStat(icon: "dumbbell.fill", value: "\(totalWorkoutCount)", label: "workouts_title".localized(lang), color: AppTheme.electricBlue)
+                miniStat(icon: "fork.knife", value: "\(totalDietCount)", label: "meals_title".localized(lang), color: AppTheme.neonGreen)
+                miniStat(icon: "figure.run", value: "\(totalExerciseCount)", label: "exercises_title".localized(lang), color: AppTheme.amber)
             }
         }
     }
@@ -379,5 +425,113 @@ struct DashboardView: View {
         let csvText = WorkoutCSVExporter.makeCSVText(in: modelContext)
         exportDocument = CSVDocument(text: csvText)
         showExportDialog = true
+    }
+}
+
+struct OnboardingView: View {
+    @Environment(\.modelContext) private var modelContext
+    let profile: UserProfile
+    
+    @State private var selectedLanguage: String = "en"
+    @State private var showingTip = false
+    
+    var body: some View {
+        ZStack {
+            AppTheme.background.ignoresSafeArea()
+            
+            VStack(spacing: 40) {
+                Spacer()
+                
+                // Icon & Title
+                VStack(spacing: 16) {
+                    ZStack {
+                        Circle()
+                            .fill(AppTheme.electricBlue.opacity(0.2))
+                            .frame(width: 100, height: 100)
+                        Image(systemName: "globe")
+                            .font(.system(size: 50))
+                            .foregroundStyle(AppTheme.electricBlue)
+                    }
+                    
+                    Text(selectedLanguage == "am" ? "ቋንቋ ይምረጡ" : "Choose Your Language")
+                        .font(.largeTitle.bold())
+                        .foregroundStyle(AppTheme.textPrimary)
+                    
+                    Text(selectedLanguage == "am" ? "የጂም ትራኪንግ አፕሊኬሽንን ለመጠቀም የሚመርጡትን ቋንቋ ይምረጡ።" : "Select your preferred language to start using the GymTracking app.")
+                        .font(.subheadline)
+                        .foregroundStyle(AppTheme.textSecondary)
+                        .multilineTextAlignment(.center)
+                        .padding(.horizontal, 40)
+                }
+                
+                // Language Selection Buttons
+                VStack(spacing: 16) {
+                    languageButton(title: "English", code: "en")
+                    languageButton(title: "አማርኛ", code: "am")
+                }
+                .padding(.horizontal, 20)
+                
+                Spacer()
+                
+                // Tip & Continue
+                VStack(spacing: 20) {
+                    if showingTip {
+                        Text(selectedLanguage == "am" ? "ጠቃሚ ምክር: ቋንቋውን በኋላ ላይ በዳሽቦርድ ፕሮፋይል ክፍል ውስጥ መቀየር ይችላሉ።" : "Tip: You can change the language later in the Dashboard profile section.")
+                            .font(.caption)
+                            .foregroundStyle(AppTheme.textMuted)
+                            .transition(.opacity)
+                    }
+                    
+                    GradientButton(
+                        title: selectedLanguage == "am" ? "ቀጥል" : "Continue",
+                        icon: "arrow.right",
+                        gradient: AppTheme.blueGradient
+                    ) {
+                        finishOnboarding()
+                    }
+                }
+            }
+            .padding()
+        }
+        .onAppear {
+            selectedLanguage = profile.preferredLanguage
+            withAnimation(.easeIn.delay(1.0)) {
+                showingTip = true
+            }
+        }
+    }
+    
+    private func languageButton(title: String, code: String) -> some View {
+        Button {
+            withAnimation(.spring()) {
+                selectedLanguage = code
+                profile.preferredLanguage = code
+            }
+        } label: {
+            HStack {
+                Text(title)
+                    .font(.headline)
+                Spacer()
+                if selectedLanguage == code {
+                    Image(systemName: "checkmark.circle.fill")
+                        .foregroundStyle(AppTheme.electricBlue)
+                }
+            }
+            .padding(20)
+            .background(selectedLanguage == code ? AppTheme.electricBlue.opacity(0.15) : AppTheme.cardBackground)
+            .clipShape(RoundedRectangle(cornerRadius: 15))
+            .overlay(
+                RoundedRectangle(cornerRadius: 15)
+                    .stroke(selectedLanguage == code ? AppTheme.electricBlue : Color.white.opacity(0.1), lineWidth: 2)
+            )
+        }
+        .buttonStyle(.plain)
+    }
+    
+    private func finishOnboarding() {
+        withAnimation {
+            profile.hasCompletedOnboarding = true
+            try? modelContext.save()
+        }
     }
 }
