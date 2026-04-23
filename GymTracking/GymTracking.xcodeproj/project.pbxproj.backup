@@ -1,0 +1,512 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10001010000000000000001 /* GymTrackingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000001 /* GymTrackingApp.swift */; };
+		A10001010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000002 /* ContentView.swift */; };
+		A10001010000000000000003 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000003 /* Theme.swift */; };
+		A10001010000000000000004 /* WorkoutModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000004 /* WorkoutModels.swift */; };
+		A10001010000000000000005 /* DietModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000005 /* DietModels.swift */; };
+		A10001010000000000000006 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000006 /* UserProfile.swift */; };
+		A10001010000000000000007 /* CSVParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000007 /* CSVParser.swift */; };
+		A10001010000000000000008 /* CSVImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000008 /* CSVImporter.swift */; };
+		A10001010000000000000009 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000009 /* DashboardView.swift */; };
+		A1000101000000000000000A /* WorkoutListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000101000000000000000A /* WorkoutListView.swift */; };
+		A1000101000000000000000B /* WorkoutEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000101000000000000000B /* WorkoutEditorView.swift */; };
+		A1000101000000000000000C /* WorkoutDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000101000000000000000C /* WorkoutDetailView.swift */; };
+		A1000101000000000000000D /* DietListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000101000000000000000D /* DietListView.swift */; };
+		A1000101000000000000000E /* AddDietEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000101000000000000000E /* AddDietEntryView.swift */; };
+		A1000101000000000000000F /* DietDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000101000000000000000F /* DietDetailView.swift */; };
+		A10001010000000000000010 /* ImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000010 /* ImportView.swift */; };
+		A10001010000000000000011 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000011 /* ProfileView.swift */; };
+		A10001010000000000000012 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000012 /* Components.swift */; };
+		A10001010000000000000013 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000013 /* Assets.xcassets */; };
+		A10001010000000000000014 /* ProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000014 /* ProgressView.swift */; };
+		A10001010000000000000015 /* WeightModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000015 /* WeightModels.swift */; };
+		A10001010000000000000016 /* WorkoutPlanData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000016 /* WorkoutPlanData.swift */; };
+		A10001010000000000000017 /* WorkoutPlansView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000017 /* WorkoutPlansView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20001010000000000000001 /* GymTrackingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymTrackingApp.swift; sourceTree = "<group>"; };
+		A20001010000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20001010000000000000003 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		A20001010000000000000004 /* WorkoutModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutModels.swift; sourceTree = "<group>"; };
+		A20001010000000000000005 /* DietModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DietModels.swift; sourceTree = "<group>"; };
+		A20001010000000000000006 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		A20001010000000000000007 /* CSVParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVParser.swift; sourceTree = "<group>"; };
+		A20001010000000000000008 /* CSVImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVImporter.swift; sourceTree = "<group>"; };
+		A20001010000000000000009 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		A2000101000000000000000A /* WorkoutListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutListView.swift; sourceTree = "<group>"; };
+		A2000101000000000000000B /* WorkoutEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutEditorView.swift; sourceTree = "<group>"; };
+		A2000101000000000000000C /* WorkoutDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailView.swift; sourceTree = "<group>"; };
+		A2000101000000000000000D /* DietListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DietListView.swift; sourceTree = "<group>"; };
+		A2000101000000000000000E /* AddDietEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddDietEntryView.swift; sourceTree = "<group>"; };
+		A2000101000000000000000F /* DietDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DietDetailView.swift; sourceTree = "<group>"; };
+		A20001010000000000000010 /* ImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportView.swift; sourceTree = "<group>"; };
+		A20001010000000000000011 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		A20001010000000000000012 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		A20001010000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20001010000000000000014 /* ProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressView.swift; sourceTree = "<group>"; };
+		A20001010000000000000015 /* WeightModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightModels.swift; sourceTree = "<group>"; };
+		A20001010000000000000016 /* WorkoutPlanData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutPlanData.swift; sourceTree = "<group>"; };
+		A20001010000000000000017 /* WorkoutPlansView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutPlansView.swift; sourceTree = "<group>"; };
+		A20001010000000000000099 /* GymTracking.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GymTracking.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30001010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40001010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40001010000000000000002 /* GymTracking */,
+				A40001010000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40001010000000000000002 /* GymTracking */ = {
+			isa = PBXGroup;
+			children = (
+				A20001010000000000000001 /* GymTrackingApp.swift */,
+				A20001010000000000000003 /* Theme.swift */,
+				A20001010000000000000013 /* Assets.xcassets */,
+				A40001010000000000000004 /* Models */,
+				A40001010000000000000005 /* Services */,
+				A40001010000000000000006 /* Views */,
+			);
+			path = GymTracking;
+			sourceTree = "<group>";
+		};
+		A40001010000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20001010000000000000099 /* GymTracking.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A40001010000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20001010000000000000004 /* WorkoutModels.swift */,
+				A20001010000000000000005 /* DietModels.swift */,
+				A20001010000000000000006 /* UserProfile.swift */,
+				A20001010000000000000015 /* WeightModels.swift */,
+				A20001010000000000000016 /* WorkoutPlanData.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A40001010000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A20001010000000000000007 /* CSVParser.swift */,
+				A20001010000000000000008 /* CSVImporter.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A40001010000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A20001010000000000000002 /* ContentView.swift */,
+				A40001010000000000000007 /* Dashboard */,
+				A40001010000000000000008 /* Workouts */,
+				A4000101000000000000000E /* Plans */,
+				A4000101000000000000000D /* Progress */,
+				A40001010000000000000009 /* Diet */,
+				A4000101000000000000000A /* Import */,
+				A4000101000000000000000B /* Profile */,
+				A4000101000000000000000C /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A40001010000000000000007 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				A20001010000000000000009 /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		A40001010000000000000008 /* Workouts */ = {
+			isa = PBXGroup;
+			children = (
+				A2000101000000000000000A /* WorkoutListView.swift */,
+				A2000101000000000000000B /* WorkoutEditorView.swift */,
+				A2000101000000000000000C /* WorkoutDetailView.swift */,
+			);
+			path = Workouts;
+			sourceTree = "<group>";
+		};
+		A40001010000000000000009 /* Diet */ = {
+			isa = PBXGroup;
+			children = (
+				A2000101000000000000000D /* DietListView.swift */,
+				A2000101000000000000000E /* AddDietEntryView.swift */,
+				A2000101000000000000000F /* DietDetailView.swift */,
+			);
+			path = Diet;
+			sourceTree = "<group>";
+		};
+		A4000101000000000000000A /* Import */ = {
+			isa = PBXGroup;
+			children = (
+				A20001010000000000000010 /* ImportView.swift */,
+			);
+			path = Import;
+			sourceTree = "<group>";
+		};
+		A4000101000000000000000B /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				A20001010000000000000011 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		A4000101000000000000000C /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A20001010000000000000012 /* Components.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A4000101000000000000000D /* Progress */ = {
+			isa = PBXGroup;
+			children = (
+				A20001010000000000000014 /* ProgressView.swift */,
+			);
+			path = Progress;
+			sourceTree = "<group>";
+		};
+		A4000101000000000000000E /* Plans */ = {
+			isa = PBXGroup;
+			children = (
+				A20001010000000000000017 /* WorkoutPlansView.swift */,
+			);
+			path = Plans;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50001010000000000000001 /* GymTracking */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A70001010000000000000001 /* Build configuration list for PBXNativeTarget "GymTracking" */;
+			buildPhases = (
+				A60001010000000000000001 /* Sources */,
+				A30001010000000000000001 /* Frameworks */,
+				A60001010000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GymTracking;
+			productName = GymTracking;
+			productReference = A20001010000000000000099 /* GymTracking.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A80001010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					A50001010000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A70001010000000000000003 /* Build configuration list for PBXProject "GymTracking" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40001010000000000000001;
+			productRefGroup = A40001010000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50001010000000000000001 /* GymTracking */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A60001010000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001010000000000000013 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A60001010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001010000000000000001 /* GymTrackingApp.swift in Sources */,
+				A10001010000000000000002 /* ContentView.swift in Sources */,
+				A10001010000000000000003 /* Theme.swift in Sources */,
+				A10001010000000000000004 /* WorkoutModels.swift in Sources */,
+				A10001010000000000000005 /* DietModels.swift in Sources */,
+				A10001010000000000000006 /* UserProfile.swift in Sources */,
+				A10001010000000000000007 /* CSVParser.swift in Sources */,
+				A10001010000000000000008 /* CSVImporter.swift in Sources */,
+				A10001010000000000000009 /* DashboardView.swift in Sources */,
+				A1000101000000000000000A /* WorkoutListView.swift in Sources */,
+				A1000101000000000000000B /* WorkoutEditorView.swift in Sources */,
+				A1000101000000000000000C /* WorkoutDetailView.swift in Sources */,
+				A1000101000000000000000D /* DietListView.swift in Sources */,
+				A1000101000000000000000E /* AddDietEntryView.swift in Sources */,
+				A1000101000000000000000F /* DietDetailView.swift in Sources */,
+				A10001010000000000000010 /* ImportView.swift in Sources */,
+				A10001010000000000000011 /* ProfileView.swift in Sources */,
+				A10001010000000000000012 /* Components.swift in Sources */,
+				A10001010000000000000014 /* ProgressView.swift in Sources */,
+				A10001010000000000000015 /* WeightModels.swift in Sources */,
+				A10001010000000000000016 /* WorkoutPlanData.swift in Sources */,
+				A10001010000000000000017 /* WorkoutPlansView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A90001010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 57852M3HJ6;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A90001010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 57852M3HJ6;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A90001010000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gymtracking.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A90001010000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 57852M3HJ6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thomasyadetie.gymtracking;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A70001010000000000000001 /* Build configuration list for PBXNativeTarget "GymTracking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A90001010000000000000003 /* Debug */,
+				A90001010000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A70001010000000000000003 /* Build configuration list for PBXProject "GymTracking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A90001010000000000000001 /* Debug */,
+				A90001010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A80001010000000000000001 /* Project object */;
+}

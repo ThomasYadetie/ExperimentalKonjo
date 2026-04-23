@@ -13,12 +13,15 @@ class CSVImporter {
     }
     
     // MARK: - Workout Import
-    // Matches Gemini format: Date | Exercise Type | Sets | Reps | Weight (lbs) | Difficulty (1-10)
+    // Supports both legacy format (one row per exercise) and per-set format (one row per set).
+    // When multiple rows share the same date + exercise name, they are grouped as sets of a single Exercise.
     static func importWorkouts(from content: String, context: ModelContext) -> ImportResult {
         let parsed = CSVParser.parse(content: content)
         var successCount = 0, errorCount = 0, errors: [String] = []
         var workoutsByDate: [String: Workout] = [:]
         var exerciseNamesByDate: [String: [String]] = [:]
+        // Track exercises by date+name so multiple rows merge as sets
+        var exercisesByKey: [String: Exercise] = [:]
         
         for (index, row) in parsed.rows.enumerated() {
             let rowNum = index + 2
@@ -37,24 +40,40 @@ class CSVImporter {
                 continue
             }
             let dateKey = formatDateKey(date)
-            let sets = Int(row["sets"] ?? "0") ?? 0
             let reps = Int(row["reps"] ?? "0") ?? 0
             let weight = Double(row["weight (lbs)"] ?? row["weight"] ?? "0") ?? 0
             let difficulty = row["difficulty"] ?? row["intensity"] ?? "5"
             
-            let exercise = Exercise(date: date, name: name, sets: sets, reps: reps, weight: weight, difficulty: difficulty)
+            // Key to group rows into the same Exercise (same date + same exercise name)
+            let exerciseKey = "\(dateKey)|\(name.lowercased())"
             
-            // Track exercise names for split auto-detection
-            exerciseNamesByDate[dateKey, default: []].append(name)
-            
-            if let workout = workoutsByDate[dateKey] {
-                workout.exercises.append(exercise)
-                exercise.workout = workout
+            if let existingExercise = exercisesByKey[exerciseKey] {
+                // Add another set to the existing exercise
+                let newSet = ExerciseSet(reps: reps, weight: weight, difficulty: difficulty, exercise: existingExercise)
+                existingExercise.exerciseSets.append(newSet)
+                existingExercise.sets = existingExercise.exerciseSets.count
             } else {
-                let workout = Workout(date: date, type: "Strength", splitType: SplitType.other.rawValue, duration: 0, exercises: [exercise])
-                exercise.workout = workout
-                workoutsByDate[dateKey] = workout
-                context.insert(workout)
+                // Create new exercise
+                let exercise = Exercise(date: date, name: name, sets: 1, reps: reps, weight: weight, difficulty: difficulty)
+                
+                // Create the first ExerciseSet
+                let firstSet = ExerciseSet(reps: reps, weight: weight, difficulty: difficulty, exercise: exercise)
+                exercise.exerciseSets.append(firstSet)
+                
+                // Track exercise names for split auto-detection
+                exerciseNamesByDate[dateKey, default: []].append(name)
+                
+                if let workout = workoutsByDate[dateKey] {
+                    workout.exercises.append(exercise)
+                    exercise.workout = workout
+                } else {
+                    let workout = Workout(date: date, type: "Strength", splitType: SplitType.other.rawValue, duration: 0, exercises: [exercise])
+                    exercise.workout = workout
+                    workoutsByDate[dateKey] = workout
+                    context.insert(workout)
+                }
+                
+                exercisesByKey[exerciseKey] = exercise
             }
             successCount += 1
         }
@@ -149,59 +168,58 @@ class CSVImporter {
     }
 }
 
-// MARK: - Export & Profile Helpers
+// MARK: - Export
 
 @MainActor
 enum WorkoutCSVExporter {
+    /// RFC 4180: if a field contains a comma, quote, or newline, wrap it in double-quotes
+    /// and escape any internal double-quotes by doubling them.
+    private static func csvEscape(_ field: String) -> String {
+        if field.contains(",") || field.contains("\"") || field.contains("\n") {
+            let escaped = field.replacingOccurrences(of: "\"", with: "\"\"")
+            return "\"\(escaped)\""
+        }
+        return field
+    }
+    
     static func makeCSVText(in context: ModelContext) -> String {
         let descriptor = FetchDescriptor<Workout>(
             sortBy: [SortDescriptor(\.date, order: .reverse)]
         )
         guard let allWorkouts = try? context.fetch(descriptor) else {
-            return "Date,Workout Type,Split,Duration,Notes,Exercise Name,Sets,Reps,Weight,Difficulty\n"
+            return "Date,Workout Type,Split,Duration,Notes,Exercise Name,Set#,Reps,Weight,Difficulty\n"
         }
         
-        var csv = "Date,Workout Type,Split,Duration,Notes,Exercise Name,Sets,Reps,Weight,Difficulty\n"
+        var csv = "Date,Workout Type,Split,Duration,Notes,Exercise Name,Set#,Reps,Weight,Difficulty\n"
         let df = DateFormatter()
         df.dateFormat = "MM/dd/yyyy"
         df.locale = Locale(identifier: "en_US_POSIX")
         
         for w in allWorkouts {
             let dateStr = df.string(from: w.date)
-            let wType = w.type.replacingOccurrences(of: ",", with: " ")
-            let wSplit = w.displaySplit.replacingOccurrences(of: ",", with: " ")
-            let wNotes = w.notes
-                .replacingOccurrences(of: ",", with: " ")
-                .replacingOccurrences(of: "\n", with: " ")
+            let wType = csvEscape(w.type)
+            let wSplit = csvEscape(w.displaySplit)
+            let wNotes = csvEscape(w.notes)
             
             if w.exercises.isEmpty {
-                csv += "\(dateStr),\(wType),\(wSplit),\(w.duration),\(wNotes),,,,,\n"
+                csv += "\(dateStr),\(wType),\(wSplit),\(w.duration),\(wNotes),,,,\n"
             } else {
                 for ex in w.exercises {
-                    let exName = ex.name.replacingOccurrences(of: ",", with: " ")
-                    csv += "\(dateStr),\(wType),\(wSplit),\(w.duration),\(wNotes),\(exName),\(ex.sets),\(ex.reps),\(ex.weight),\(ex.difficulty)\n"
+                    let exName = csvEscape(ex.name)
+                    let sets = ex.exerciseSets
+                    
+                    if sets.isEmpty {
+                        // Fallback: use summary fields for legacy exercises without per-set data
+                        csv += "\(dateStr),\(wType),\(wSplit),\(w.duration),\(wNotes),\(exName),1,\(ex.reps),\(ex.weight),\(ex.difficulty)\n"
+                    } else {
+                        for (setIndex, s) in sets.enumerated() {
+                            csv += "\(dateStr),\(wType),\(wSplit),\(w.duration),\(wNotes),\(exName),\(setIndex + 1),\(s.reps),\(s.weight),\(s.difficulty)\n"
+                        }
+                    }
                 }
             }
         }
         
         return csv
-    }
-}
-
-@MainActor
-enum ProfileService {
-    @discardableResult
-    static func ensureProfileExists(in context: ModelContext) -> UserProfile {
-        let descriptor = FetchDescriptor<UserProfile>()
-        if let count = try? context.fetchCount(descriptor),
-           count > 0,
-           let existing = try? context.fetch(descriptor).first {
-            return existing
-        }
-        
-        let profile = UserProfile()
-        context.insert(profile)
-        try? context.save()
-        return profile
     }
 }

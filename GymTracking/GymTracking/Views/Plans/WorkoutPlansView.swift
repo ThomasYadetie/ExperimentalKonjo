@@ -30,7 +30,6 @@ struct WorkoutPlansView: View {
                 }
             }
             .toolbar(.hidden, for: .navigationBar)
-            .toolbar(.hidden, for: .navigationBar)
             .alert("plan_saved_title".localized(lang), isPresented: $showSavedAlert) {
                 Button("OK", role: .cancel) { 
                     selectedPlan = nil
@@ -296,6 +295,16 @@ struct WorkoutPlansView: View {
                     difficulty: "5",
                     workout: workout
                 )
+                modelContext.insert(exercise)
+                
+                // Create individual ExerciseSet objects — one per set — to follow
+                // the per-set data standard used by WorkoutEditorView and CSV export/import.
+                for _ in 0..<planned.sets {
+                    let set = ExerciseSet(reps: repCount, weight: 0, difficulty: "5", exercise: exercise)
+                    modelContext.insert(set)
+                    exercise.exerciseSets.append(set)
+                }
+                
                 workout.exercises.append(exercise)
             }
         }

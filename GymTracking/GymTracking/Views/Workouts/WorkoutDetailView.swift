@@ -5,6 +5,7 @@ struct WorkoutDetailView: View {
     @Query private var profiles: [UserProfile]
     let workout: Workout
     @State private var showEdit = false
+    @State private var previewExerciseName: String?
     
     private var lang: String {
         profiles.first?.preferredLanguage ?? "en"
@@ -30,6 +31,17 @@ struct WorkoutDetailView: View {
         .sheet(isPresented: $showEdit) {
             WorkoutEditorView(workout: workout)
         }
+        .sheet(item: Binding(
+            get: { previewExerciseName.map { PreviewItem(name: $0) } },
+            set: { previewExerciseName = $0?.name }
+        )) { item in
+            ExercisePreviewSheet(name: item.name)
+        }
+    }
+    
+    struct PreviewItem: Identifiable {
+        let id = UUID()
+        let name: String
     }
     
     private func headerCard(lang: String) -> some View {
@@ -48,7 +60,7 @@ struct WorkoutDetailView: View {
             }
             HStack(spacing: 20) {
                 detailStat(icon: "clock", value: "\(workout.duration)", unit: "duration_placeholder".localized(lang))
-                let exerciseCount = (try? workout.exercises.count) ?? 0
+                let exerciseCount = workout.exercises.count
                 detailStat(icon: "list.bullet", value: "\(exerciseCount)", unit: "exercises_title".localized(lang))
             }
             if !workout.notes.isEmpty {
@@ -72,30 +84,64 @@ struct WorkoutDetailView: View {
         VStack(spacing: 12) {
             SectionHeader(title: "exercises_title".localized(lang), icon: "list.bullet", color: AppTheme.neonGreen)
             ForEach(workout.exercises) { exercise in
-                VStack(spacing: 10) {
-                    HStack {
-                        Text(exercise.name).font(.headline).foregroundStyle(AppTheme.textPrimary)
+                VStack(spacing: 12) {
+                    HStack(spacing: 12) {
+                        ExerciseMediaView(name: exercise.name, size: 44, contentMode: .fit)
                         
-                        if let url = exercise.infoURL {
-                            Link(destination: url) {
-                                Image(systemName: "info.circle")
-                                    .foregroundStyle(AppTheme.electricBlue)
-                                    .font(.subheadline)
-                            }
-                        }
+                        Text(exercise.name)
+                            .font(.headline)
+                            .foregroundStyle(AppTheme.textPrimary)
                         
                         Spacer()
-                        DifficultyBadge(difficulty: exercise.difficulty)
+                        
+                        if !exercise.name.isEmpty {
+                            Button(action: { previewExerciseName = exercise.name }) {
+                                Image(systemName: "info.circle")
+                                    .foregroundStyle(AppTheme.electricBlue)
+                            }
+                        }
                     }
-                    HStack(spacing: 16) {
-                        exerciseStat("sets_label".localized(lang), value: "\(exercise.sets)")
-                        exerciseStat("reps_label".localized(lang), value: "\(exercise.reps)")
-                        exerciseStat("weight_label".localized(lang), value: "\(Int(exercise.weight)) lbs")
+                    
+                    Divider().background(Color.white.opacity(0.05))
+                    
+                    VStack(spacing: 6) {
+                        if exercise.exerciseSets.isEmpty {
+                            // Fallback for old data
+                            setDetailRow(index: 1, reps: exercise.reps, weight: exercise.weight, difficulty: exercise.difficulty, lang: lang)
+                        } else {
+                            ForEach(Array(exercise.exerciseSets.enumerated()), id: \.offset) { index, set in
+                                setDetailRow(index: index + 1, reps: set.reps, weight: set.weight, difficulty: set.difficulty, lang: lang)
+                            }
+                        }
                     }
                 }
                 .padding(14).glassCard()
             }
         }
+    }
+    
+    private func setDetailRow(index: Int, reps: Int, weight: Double, difficulty: String, lang: String) -> some View {
+        HStack(spacing: 10) {
+            Text("\(index)")
+                .font(.caption.bold())
+                .foregroundStyle(AppTheme.textMuted)
+                .frame(width: 20, alignment: .leading)
+            
+            HStack(spacing: 4) {
+                Text("\(reps)").font(.subheadline.bold()).foregroundStyle(AppTheme.textPrimary)
+                Text("reps_label".localized(lang)).font(.caption2).foregroundStyle(AppTheme.textMuted)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            
+            HStack(spacing: 4) {
+                Text("\(Int(weight))").font(.subheadline.bold()).foregroundStyle(AppTheme.textPrimary)
+                Text("lbs").font(.caption2).foregroundStyle(AppTheme.textMuted)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            
+            DifficultyBadge(difficulty: difficulty)
+        }
+        .padding(.vertical, 2)
     }
     
     private func exerciseStat(_ label: String, value: String) -> some View {

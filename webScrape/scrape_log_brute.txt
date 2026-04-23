@@ -1,0 +1,3252 @@
+/Users/thomasyadetie/my-project/webScrape/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Fetching index: https://liftmanual.com/strength/...
+  Found 1216 exercises.
+Fetching index: https://liftmanual.com/stretching/...
+  Found 285 exercises.
+Fetching index: https://liftmanual.com/cardio/...
+  Found 165 exercises.
+Fetching index: https://liftmanual.com/routines/...
+  Found 98 exercises.
+
+Total unique exercises: 1755
+[8/1755] Scraping: Ab Workouts for Boxers
+  [?] Low-confidence choice (Score -465): ab-workouts-for-boxers-1.jpeg
+[9/1755] Scraping: Ab Workouts for Runners
+  [?] Low-confidence choice (Score -465): ab-workouts-for-runners.jpg
+[16/1755] Scraping: Air Twisting Crunch
+  [?] Low-confidence choice (Score -450): air-twisting-crunch.webp
+[18/1755] Scraping: Alternate Lateral Pulldown
+  [?] Low-confidence choice (Score -450): alternate-lateral-pulldown.webp
+[31/1755] Scraping: Assault Run
+  [?] Low-confidence choice (Score -450): assault-run.webp
+[32/1755] Scraping: Assisted Bulgarian Split Squat
+  [?] Low-confidence choice (Score -450): assisted-bulgarian-split-squat.webp
+[34/1755] Scraping: Assisted Parallel Close Grip Pull Up
+  [?] Low-confidence choice (Score -450): assisted-parallel-close-grip-pull-up.webp
+[35/1755] Scraping: Assisted Pull Up
+  [?] Low-confidence choice (Score -450): assisted-pull-up.webp
+[40/1755] Scraping: Back Lever
+  [?] Low-confidence choice (Score -450): back-lever.webp
+[41/1755] Scraping: Back Relaxation
+  [?] Low-confidence choice (Score -450): back-relaxation.webp
+[44/1755] Scraping: Backwards Run
+  [?] Low-confidence choice (Score -450): backwards-run.webp
+[50/1755] Scraping: Band Bench Press
+  [?] Low-confidence choice (Score -450): band-bench-press.webp
+[51/1755] Scraping: Band Bent Over Row
+  [?] Low-confidence choice (Score -450): band-bent-over-row.webp
+[52/1755] Scraping: Band Biceps Curl
+  [?] Low-confidence choice (Score -450): band-biceps-curl.webp
+[62/1755] Scraping: Band Hammer Curl
+  [?] Low-confidence choice (Score -450): band-hammer-curl.webp
+[65/1755] Scraping: Band Hip Extension
+  [?] Low-confidence choice (Score -450): band-hip-extension.webp
+[69/1755] Scraping: Band Kneeling Pulldown
+  [?] Low-confidence choice (Score -450): band-kneeling-pulldown.webp
+[70/1755] Scraping: Band Lateral Raise
+  [?] Low-confidence choice (Score -450): band-lateral-raise.webp
+[71/1755] Scraping: Band Lunges
+  [?] Low-confidence choice (Score -450): band-lunges.webp
+[72/1755] Scraping: Band Lying Leg Curl
+  [?] Low-confidence choice (Score -450): band-lying-leg-curl.webp
+[78/1755] Scraping: Band Rear Delt Row
+  [?] Low-confidence choice (Score -450): band-rear-delt-row.webp
+[85/1755] Scraping: Band Shoulder Press
+  [?] Low-confidence choice (Score -450): band-shoulder-press.webp
+[90/1755] Scraping: Band Squat Row
+  [?] Low-confidence choice (Score -450): band-squat-row.webp
+[93/1755] Scraping: Band Step Up
+  [?] Low-confidence choice (Score -450): band-step-up.webp
+[96/1755] Scraping: Band Straight Leg Deadlift
+  [?] Low-confidence choice (Score -450): band-straight-leg-deadlift.webp
+[100/1755] Already have media for Band Upright Row
+[101/1755] Scraping: Band Wrist Curl
+  [?] Low-confidence choice (Score -450): band-wrist-curl.webp
+[102/1755] Scraping: Band Y Raise
+  [?] Low-confidence choice (Score -450): band-y-raise.webp
+[105/1755] Scraping: Barbell Behind the Back Shrug
+  [?] Low-confidence choice (Score -450): barbell-behind-the-back-shrug.webp
+[106/1755] Scraping: Barbell Bench Press
+  [?] Low-confidence choice (Score -450): barbell-bench-press.webp
+[107/1755] Scraping: Barbell Bench Squat
+  [?] Low-confidence choice (Score -450): barbell-bench-squat.webp
+[108/1755] Scraping: Barbell Bent Arm Pullover
+  [?] Low-confidence choice (Score -450): barbell-bent-arm-pullover.webp
+[120/1755] Scraping: Barbell Curtsey Lunge
+  [?] Low-confidence choice (Score -450): barbell-curtsey-lunge.webp
+[121/1755] Scraping: Barbell Deadlift
+  [?] Low-confidence choice (Score -450): barbell-deadlift.webp
+[128/1755] Scraping: Barbell Front Rack Split Squat
+  [?] Low-confidence choice (Score -450): barbell-front-rack-split-squat.webp
+[132/1755] Scraping: Barbell Front Step Up
+  [?] Low-confidence choice (Score -450): barbell-front-step-up.webp
+[133/1755] Scraping: Barbell Full Clean
+  [?] Low-confidence choice (Score -450): barbell-full-clean.webp
+[136/1755] Scraping: Barbell Good Morning
+  [?] Low-confidence choice (Score -450): barbell-good-morning.webp
+[143/1755] Scraping: Barbell Hip Thrust
+  [?] Low-confidence choice (Score -450): barbell-hip-thrust.webp
+[150/1755] Scraping: Barbell Kas Glute Bridge
+  [?] Low-confidence choice (Score -450): barbell-kas-glute-bridge.webp
+[154/1755] Scraping: Barbell Lunge
+  [?] Low-confidence choice (Score -450): barbell-lunge.webp
+[156/1755] Scraping: Barbell Lying Triceps Extension
+  [?] Low-confidence choice (Score -450): barbell-lying-triceps-extension.webp
+[163/1755] Scraping: Barbell One Leg Squat
+  [?] Low-confidence choice (Score -450): barbell-one-leg-squat.webp
+[165/1755] Scraping: Barbell Overhead Lunge
+  [?] Low-confidence choice (Score -450): barbell-overhead-lunge.webp
+[171/1755] Scraping: Barbell Pin Squat
+  [?] Low-confidence choice (Score -450): barbell-pin-squat.webp
+[172/1755] Scraping: Barbell Power Jerk
+  [?] Low-confidence choice (Score -400): barbell-power-jerk.gif
+[173/1755] Scraping: Barbell Power Shrug
+  [?] Low-confidence choice (Score -450): barbell-power-shrug.webp
+[174/1755] Scraping: Barbell Power Snatch
+  [?] Low-confidence choice (Score -400): barbell-power-snatch.gif
+[175/1755] Scraping: Barbell Preacher Curl
+  [?] Low-confidence choice (Score -450): barbell-preacher-curl.webp
+[176/1755] Scraping: Barbell Press Sit Up
+  [?] Low-confidence choice (Score -450): barbell-press-sit-up.webp
+[177/1755] Scraping: Barbell Prone Incline Curl
+  [?] Low-confidence choice (Score -450): barbell-prone-incline-curl.webp
+[178/1755] Scraping: Barbell Pullover
+  [?] Low-confidence choice (Score -450): barbell-pullover.webp
+[179/1755] Scraping: Barbell Pullover to Press
+  [?] Low-confidence choice (Score -450): barbell-pullover-to-press.webp
+[180/1755] Scraping: Barbell Quarter Squat
+  [?] Low-confidence choice (Score -400): barbell-quarter-squat.gif
+[181/1755] Scraping: Barbell Rack Pull
+  [?] Low-confidence choice (Score -450): barbell-rack-pull.webp
+[182/1755] Scraping: Barbell Rear Delt Raise
+  [?] Low-confidence choice (Score -450): barbell-rear-delt-raise.webp
+[183/1755] Scraping: Barbell Rear Delt Row
+  [?] Low-confidence choice (Score -450): barbell-rear-delt-row.webp
+[184/1755] Scraping: Barbell Rear Lunge
+  [?] Low-confidence choice (Score -450): barbell-rear-lunge.webp
+[185/1755] Scraping: Barbell Reverse Curl
+  [?] Low-confidence choice (Score -450): barbell-reverse-curl.webp
+[186/1755] Scraping: Barbell Reverse Grip Bench Press
+  [?] Low-confidence choice (Score -450): barbell-reverse-grip-bench-press.webp
+[187/1755] Scraping: Barbell Reverse Grip Bent Over Row
+  [?] Low-confidence choice (Score -450): barbell-reverse-grip-bent-over-row.webp
+[188/1755] Scraping: Barbell Reverse Grip Incline Bench Press
+  [?] Low-confidence choice (Score -450): barbell-reverse-grip-incline-bench-press.webp
+[189/1755] Scraping: Barbell Reverse Grip Skullcrusher
+  [?] Low-confidence choice (Score -400): barbell-reverse-grip-skullcrusher.gif
+[190/1755] Scraping: Barbell Reverse Preacher Curl
+  [?] Low-confidence choice (Score -450): barbell-reverse-preacher-curl.webp
+[191/1755] Scraping: Barbell Reverse Wrist Curl
+  [?] Low-confidence choice (Score -450): barbell-reverse-wrist-curl.webp
+[192/1755] Scraping: Barbell Rollout
+  [?] Low-confidence choice (Score -450): barbell-rollout.webp
+[193/1755] Scraping: Barbell Rollout From Bench
+  [?] Low-confidence choice (Score -450): barbell-rollout-from-bench.webp
+[194/1755] Scraping: Barbell Romanian Deadlift
+  [?] Low-confidence choice (Score -450): barbell-romanian-deadlift.webp
+[195/1755] Scraping: Barbell Romanian Deadlift From Deficit
+  [?] Low-confidence choice (Score -400): barbell-romanian-deadlift-from-deficit.gif
+[196/1755] Scraping: Barbell Seated Calf Raise
+  [?] Low-confidence choice (Score -450): barbell-seated-calf-raise.webp
+[197/1755] Scraping: Barbell Seated Front Raise
+  [?] Low-confidence choice (Score -450): barbell-seated-front-raise.webp
+[198/1755] Scraping: Barbell Seated Good Morning
+  [?] Low-confidence choice (Score -450): barbell-seated-good-morning.webp
+[199/1755] Scraping: Barbell Seated Overhead Press
+  [?] Low-confidence choice (Score -450): barbell-seated-overhead-press.webp
+[200/1755] Scraping: Barbell Seated Overhead Triceps Extension
+  [?] Low-confidence choice (Score -450): barbell-seated-overhead-triceps-extension.webp
+[201/1755] Scraping: Barbell Seated Shrug
+  [?] Low-confidence choice (Score -450): barbell-seated-shrug.webp
+[202/1755] Scraping: Barbell Seated Twist
+  [?] Low-confidence choice (Score -450): barbell-seated-twist.webp
+[203/1755] Scraping: Barbell Shrug
+  [?] Low-confidence choice (Score -450): barbell-shrug.webp
+[204/1755] Scraping: Barbell Side Split Squat
+  [?] Low-confidence choice (Score -450): barbell-side-split-squat.webp
+[205/1755] Scraping: Barbell Single Leg Deadlift
+  [?] Low-confidence choice (Score -400): barbell-single-leg-deadlift.gif
+[206/1755] Scraping: Barbell Single Leg Split Squat
+  [?] Low-confidence choice (Score -450): barbell-single-leg-split-squat.webp
+[207/1755] Scraping: Barbell Single Leg Squat
+  [?] Low-confidence choice (Score -450): barbell-single-leg-squat.webp
+[208/1755] Scraping: Barbell Skier
+  [?] Low-confidence choice (Score -450): barbell-skier.webp
+[209/1755] Scraping: Barbell Snatch
+  [?] Low-confidence choice (Score -400): barbell-snatch.gif
+[210/1755] Scraping: Barbell Snatch Balance
+  [?] Low-confidence choice (Score -400): barbell-snatch-balance.gif
+[211/1755] Scraping: Barbell Snatch Deadlift
+  [?] Low-confidence choice (Score -400): barbell-snatch-deadlift.gif
+[212/1755] Scraping: Barbell Speed Squat
+  [?] Low-confidence choice (Score -450): barbell-speed-squat.webp
+[213/1755] Scraping: Barbell Spider Curl
+  [?] Low-confidence choice (Score -450): barbell-spider-curl.webp
+[214/1755] Scraping: Barbell Split Clean
+  [?] Low-confidence choice (Score -400): barbell-split-clean.gif
+[215/1755] Scraping: Barbell Split Jerk
+  [?] Low-confidence choice (Score -400): barbell-split-jerk.gif
+[216/1755] Scraping: Barbell Split Jump
+  [?] Low-confidence choice (Score -400): barbell-split-jump.gif
+[217/1755] Scraping: Barbell Split Squat
+  [?] Low-confidence choice (Score -450): barbell-split-squat.webp
+[218/1755] Scraping: Barbell Squat
+  [?] Low-confidence choice (Score -450): barbell-squat.webp
+[219/1755] Scraping: Barbell Squat to Shoulder Press
+  [?] Low-confidence choice (Score -400): barbell-squat-to-shoulder-press.gif
+[220/1755] Scraping: Barbell Standing Calf Raise
+  [?] Low-confidence choice (Score -450): barbell-standing-calf-raise.webp
+[221/1755] Scraping: Barbell Standing Leg Calf Raise
+  [?] Low-confidence choice (Score -450): barbell-standing-leg-calf-raise.webp
+[222/1755] Scraping: Barbell Standing Military Press
+  [?] Low-confidence choice (Score -450): barbell-standing-military-press.webp
+[223/1755] Scraping: Barbell Standing Overhead Triceps Extension
+  [?] Low-confidence choice (Score -450): barbell-standing-overhead-triceps-extension.webp
+[224/1755] Scraping: Barbell Standing Twist
+  [?] Low-confidence choice (Score -450): barbell-standing-twist.webp
+[225/1755] Scraping: Barbell Standing Wide-grip Biceps Curl
+  [?] Low-confidence choice (Score -400): barbell-standing-wide-grip-biceps-curl.gif
+[226/1755] Scraping: Barbell Step Up
+  [?] Low-confidence choice (Score -450): barbell-step-up.webp
+[227/1755] Scraping: Barbell Stiff Legged Deadlift
+  [?] Low-confidence choice (Score -400): barbell-stiff-legged-deadlift.gif
+[228/1755] Scraping: Barbell Straight Leg Deadlift
+  [?] Low-confidence choice (Score -450): barbell-straight-leg-deadlift.webp
+[229/1755] Scraping: Barbell Suitcase Carry
+  [?] Low-confidence choice (Score -400): barbell-suitcase-carry.gif
+[230/1755] Scraping: Barbell Sumo Deadlift
+  [?] Low-confidence choice (Score -450): barbell-sumo-deadlift.webp
+[231/1755] Scraping: Barbell Sumo Romanian Deadlift
+  [?] Low-confidence choice (Score -450): barbell-sumo-romanian-deadlift.webp
+[232/1755] Scraping: Barbell Sumo Squat
+  [?] Low-confidence choice (Score -450): barbell-sumo-squat.webp
+[233/1755] Scraping: Barbell Thruster
+  [?] Low-confidence choice (Score -450): barbell-thruster.webp
+[234/1755] Scraping: Barbell Upright Row
+  [?] Low-confidence choice (Score -450): barbell-upright-row.webp
+[235/1755] Scraping: Barbell Walking Lunge
+  [?] Low-confidence choice (Score -400): barbell-walking-lunge.gif
+[236/1755] Scraping: Barbell Wide Grip Upright Row
+  [?] Low-confidence choice (Score -450): barbell-wide-grip-upright-row.webp
+[237/1755] Scraping: Barbell Wide Squat
+  [?] Low-confidence choice (Score -450): barbell-wide-squat.webp
+[238/1755] Scraping: Barbell Workouts for Back
+  [?] Low-confidence choice (Score -465): barbell-workouts-for-back.jpg
+[239/1755] Scraping: Barbell Wrist Curl
+  [?] Low-confidence choice (Score -450): barbell-wrist-curl.webp
+[240/1755] Scraping: Barbell Z Press
+  [?] Low-confidence choice (Score -450): barbell-z-press.webp
+[241/1755] Scraping: Barbell Zercher Carry
+  [?] Low-confidence choice (Score -400): barbell-zercher-carry.gif
+[242/1755] Scraping: Barbell Zercher Squat
+  [?] Low-confidence choice (Score -450): barbell-zercher-squat.webp
+[243/1755] Scraping: Battling Ropes
+  [?] Low-confidence choice (Score -450): battling-ropes.webp
+[244/1755] Scraping: Bear Crawl
+  [?] Low-confidence choice (Score -450): bear-crawl.webp
+[245/1755] Scraping: Bear Plank
+  [?] Low-confidence choice (Score -450): bear-plank.webp
+[246/1755] Scraping: Behind Head Chest Stretch
+  [?] Low-confidence choice (Score -450): behind-head-chest-stretch.webp
+[247/1755] Scraping: Bench Dip on Floor
+  [?] Low-confidence choice (Score -450): bench-dip-on-floor.webp
+[248/1755] Scraping: Bench Hip Extension
+  [?] Low-confidence choice (Score -450): bench-hip-extension.webp
+[249/1755] Scraping: Bench Pull-ups
+  [?] Low-confidence choice (Score -450): bench-pull-ups.webp
+[250/1755] Scraping: Bent Arm Chest Stretch
+  [?] Low-confidence choice (Score -400): bent-arm-chest-stretch.gif
+[251/1755] Scraping: Bent Arm Shoulder Stretch
+  [?] Low-confidence choice (Score -400): bent-arm-shoulder-stretch.gif
+[252/1755] Scraping: Bent Knee Lying Twist
+  [?] Low-confidence choice (Score -450): bent-knee-lying-twist.webp
+[253/1755] Scraping: Bent Knee Side Plank
+  [?] Low-confidence choice (Score -450): bent-knee-side-plank.webp
+[254/1755] Scraping: Bent Over Row With Towel
+  [?] Low-confidence choice (Score -450): bent-over-row-with-towel.webp
+[255/1755] Scraping: Bent Over Twist
+  [?] Low-confidence choice (Score -450): bent-over-twist.webp
+[256/1755] Scraping: Best Brazilian Jiu Jitsu Workouts
+  [?] Low-confidence choice (Score -965): best-workouts-for-jiu-jitsu.jpg
+[257/1755] Scraping: Best Circuit Workouts
+  [?] Low-confidence choice (Score -490): Best-Circuit-Workouts.png
+[258/1755] Scraping: Best Deltoid Workouts
+  [?] Low-confidence choice (Score -490): Best-Deltoid-Workouts.png
+[259/1755] Scraping: Best Dumbbell Workouts for Chest
+  [?] Low-confidence choice (Score -490): Best-Dumbbell-Workouts-for-Chest.png
+[260/1755] Scraping: Best Dumbell Leg Workouts
+  [?] Low-confidence choice (Score -965): dumbbell-squat.jpg
+[261/1755] Scraping: Best Forearm Workouts for Mass
+  [?] Low-confidence choice (Score -790): Best-Forearm-Workouts.png
+[262/1755] Scraping: Best Glute Workouts for Growth
+  [?] Low-confidence choice (Score -490): Best-Glute-Workouts-for-Growth.png
+[263/1755] Scraping: Best Hamstring Workouts
+  [?] Low-confidence choice (Score -490): Best-Hamstring-Workouts.png
+[264/1755] Scraping: Best Jumping Workouts
+  [?] Low-confidence choice (Score -490): Best-Jumping-Workouts.png
+[265/1755] Scraping: Best Leg Workouts for Mass
+  [?] Low-confidence choice (Score -490): Best-Leg-Workouts-for-Mass.png
+[266/1755] Scraping: Best Leg Workouts for Speed
+  [?] Low-confidence choice (Score -490): Best-Leg-Workouts-for-Speed.png
+[267/1755] Scraping: Best Lower Chest Workouts
+  [?] Low-confidence choice (Score -490): Best-Lower-Chest-Workouts.png
+[268/1755] Scraping: Best Mid Back Workouts
+  [?] Low-confidence choice (Score -490): Best-Mid-Back-Workouts.png
+[269/1755] Scraping: Best Oblique Workouts
+  [?] Low-confidence choice (Score -490): Best-Oblique-Workouts.png
+[270/1755] Scraping: Best Pec Workouts
+  [?] Low-confidence choice (Score -490): Best-Pec-Workouts.png
+[271/1755] Scraping: Best Plyometrics Workouts
+  [?] Low-confidence choice (Score -490): Best-Plyometrics-workouts.png
+[272/1755] Scraping: Best Shoulder Workouts With Dumbbells
+  [?] Low-confidence choice (Score -490): Best-Shoulder-Workouts-with-Dumbbells.png
+[273/1755] Scraping: Best Ski Workouts
+  [?] Low-confidence choice (Score -490): Best-Ski-Workouts.png
+[274/1755] Scraping: Best Smith Machine Workouts
+  [?] Low-confidence choice (Score -490): Best-Smith-Machine-Workouts.png
+[275/1755] Scraping: Best Tricep Workouts
+  [?] Low-confidence choice (Score -490): Best-Tricep-Workouts.png
+[276/1755] Scraping: Best Upper Chest Workouts
+  [?] Low-confidence choice (Score -490): Best-Upper-Chest-Workouts.png
+[277/1755] Scraping: Best Workouts for Aesthetics
+  [?] Low-confidence choice (Score -465): best-workouts-for-aesthetics.jpg
+[278/1755] Scraping: Best Workouts for Arm Wrestling
+  [?] Low-confidence choice (Score -465): best-workouts-for-arm-wrestling.jpg
+[279/1755] Scraping: Best Workouts for Baseball Pitchers
+  [?] Low-confidence choice (Score -465): best-workouts-for-baseball-pitchers.jpg
+[280/1755] Scraping: Best Workouts for Basketball Players
+  [?] Low-confidence choice (Score -465): best-workouts-for-basketball-players.jpg
+[281/1755] Scraping: Best Workouts for Bouldering
+  [?] Low-confidence choice (Score -465): best-workouts-for-bouldering.jpg
+[282/1755] Scraping: Best Workouts for Dancers
+  [?] Low-confidence choice (Score -490): Best-Workouts-for-Dancers.png
+[283/1755] Scraping: Best Workouts for Equestrians
+  [?] Low-confidence choice (Score -465): best-workouts-for-equestrians.jpg
+[284/1755] Scraping: Best Workouts for Explosive Legs
+  [?] Low-confidence choice (Score -465): best-workouts-for-explosive-legs.jpg
+[285/1755] Scraping: Best Workouts for Fighters
+  [?] Low-confidence choice (Score -465): best-workouts-for-fighters.jpg
+[286/1755] Scraping: Best Workouts for Football Players
+  [?] Low-confidence choice (Score -490): Best-Workouts-for-Football-Players.png
+[287/1755] Scraping: Best Workouts for Golf Swing
+  [?] Low-confidence choice (Score -465): best-workouts-for-golf-swing.jpg
+[288/1755] Scraping: Best Workouts for Hamstrings
+  [?] Low-confidence choice (Score -465): best-workouts-for-hamstrings.jpg
+[289/1755] Scraping: Best Workouts for Hockey Players
+  [?] Low-confidence choice (Score -490): Best-Workouts-for-Hockey-Players.png
+[290/1755] Scraping: Best Workouts for Lineman
+  [?] Low-confidence choice (Score -465): best-workouts-for-lineman.jpg
+[291/1755] Scraping: Best Workouts for Motocross
+  [?] Low-confidence choice (Score -465): best-workouts-for-motocross.jpg
+[292/1755] Scraping: Best Workouts for Punching Power
+  [?] Low-confidence choice (Score -465): best-workouts-for-punching-power.jpg
+[293/1755] Scraping: Best Workouts for Quarterbacks
+  [?] Low-confidence choice (Score -465): best-workouts-for-quarterbacks.jpg
+[294/1755] Scraping: Best Workouts for Rear Delts
+  [?] Low-confidence choice (Score -490): Best-Workouts-for-Rear-Delts.png
+[295/1755] Scraping: Best Workouts for Rock Climbing
+  [?] Low-confidence choice (Score -490): Best-Workouts-for-Rock-Climbing.png
+[296/1755] Scraping: Best Workouts for Rowers
+  [?] Low-confidence choice (Score -440): Best-Workouts-for-Rowers.webp
+[297/1755] Scraping: Best Workouts for Rugby
+  [?] Low-confidence choice (Score -465): best-workouts-for-rugby.jpg
+[298/1755] Scraping: Best Workouts for Snowboarding
+  [?] Low-confidence choice (Score -965): squat.jpg
+[299/1755] Scraping: Best Workouts for Soccer Players
+  [?] Low-confidence choice (Score -490): Best-Workouts-for-Soccer-Players.png
+[300/1755] Scraping: Best Workouts for Sprinters
+  [?] Low-confidence choice (Score -490): Best-Workouts-for-Sprinters.png
+[301/1755] Scraping: Best Workouts for Surfing
+  [?] Low-confidence choice (Score -965): swimmer.jpg
+[302/1755] Scraping: Best Workouts for Swimmers
+  [?] Low-confidence choice (Score -490): Best-Workouts-for-Swimmers.png
+[303/1755] Scraping: Best Workouts for Targeting Back Fat
+  [?] Low-confidence choice (Score -465): best-workouts-for-targeting-back-fat-1.jpg
+[304/1755] Scraping: Best Workouts for Tennis Players
+  [?] Low-confidence choice (Score -465): best-workouts-for-tennis-players.jpg
+[305/1755] Scraping: Best Workouts for Toning
+  [?] Low-confidence choice (Score -490): Best-Workouts-for-Toning.png
+[306/1755] Scraping: Best Workouts for Upper Body
+  [?] Low-confidence choice (Score -490): Best-Workouts-for-Upper-Body.png
+[307/1755] Scraping: Best Workouts for V Line
+  [?] Low-confidence choice (Score -940): Best-Workouts-for-Rowers.webp
+[308/1755] Scraping: Best Workouts for Volleyball Players
+  [?] Low-confidence choice (Score -965): best-workouts-for-volleyuball-players.jpg
+[309/1755] Scraping: Best Workouts for Waist
+  [?] Low-confidence choice (Score -465): fgdt6ojehicbest-workouts-for-waistwmta6lmvxr.jpg
+[310/1755] Scraping: Best Workouts for Wide Receivers
+  [?] Low-confidence choice (Score -465): best-workouts-for-wide-receivers.jpg
+[311/1755] Scraping: Best Workouts for Wider Back
+  [?] Low-confidence choice (Score -465): best-workouts-for-wider-back.jpg
+[312/1755] Scraping: Best Workouts for Wider Shoulders
+  [?] Low-confidence choice (Score -465): best-workouts-for-wider-shoulders.jpg
+[313/1755] Scraping: Best Workouts to Eliminate Underarm Fat
+  [?] Low-confidence choice (Score -790): Best-Plyometrics-workouts.png
+[314/1755] Scraping: Best Workouts to Get Lean
+  [?] Low-confidence choice (Score -490): Best-Workouts-to-Get-Lean-1.png
+[315/1755] Scraping: Best Workouts to Lose Chest Fat
+  [?] Low-confidence choice (Score -465): Best-Workouts-to-Lose-Chest-Fat.jpeg
+[316/1755] Scraping: Bicycle Crunch
+  [?] Low-confidence choice (Score -450): bicycle-crunch.webp
+[317/1755] Scraping: Bird Dog
+  [?] Low-confidence choice (Score -450): bird-dog.webp
+[318/1755] Scraping: Boat Stretch
+  [?] Low-confidence choice (Score -450): boat-stretch.webp
+[319/1755] Scraping: Body Extension
+  [?] Low-confidence choice (Score -450): body-extension.webp
+[320/1755] Scraping: Body Saw Plank
+  [?] Low-confidence choice (Score -450): body-saw-plank.webp
+[321/1755] Scraping: Body Up
+  [?] Low-confidence choice (Score -450): body-up.webp
+[322/1755] Scraping: Bodyweight Bench Squat
+  [?] Low-confidence choice (Score -450): bodyweight-bench-squat.webp
+[323/1755] Scraping: Bodyweight Good Morning
+  [?] Low-confidence choice (Score -450): bodyweight-good-morning.webp
+[324/1755] Scraping: Bodyweight Overhead Squat
+  [?] Low-confidence choice (Score -450): bodyweight-overhead-squat.webp
+[325/1755] Scraping: Bodyweight Rear Lunge
+  [?] Low-confidence choice (Score -400): bodyweight-rear-lunge.gif
+[326/1755] Scraping: Bodyweight Single Leg Deadlift
+  [?] Low-confidence choice (Score -450): bodyweight-single-leg-deadlift.webp
+[327/1755] Scraping: Bodyweight Single Leg Rdl
+  [?] Low-confidence choice (Score -450): bodyweight-single-leg-rdl.webp
+[328/1755] Scraping: Bodyweight Standing Calf Raise
+  [?] Low-confidence choice (Score -450): bodyweight-standing-calf-raise.webp
+[329/1755] Scraping: Bodyweight Swing
+  [?] Low-confidence choice (Score -450): bodyweight-swing.webp
+[330/1755] Scraping: Bodyweight Wall Squat
+  [?] Low-confidence choice (Score -400): bodyweight-wall-squat.gif
+[331/1755] Scraping: Bodyweight Windmill
+  [?] Low-confidence choice (Score -450): bodyweight-windmill.webp
+[332/1755] Scraping: Bodyweight Workouts for Runners
+  [?] Low-confidence choice (Score -465): bodyweight-workouts-for-runners.jpg
+[333/1755] Scraping: Bow Yoga Pose
+  [?] Low-confidence choice (Score -400): bow-yoga-pose.gif
+[334/1755] Scraping: Box Jump Down With 1 Leg Stabilization
+  [?] Low-confidence choice (Score -450): box-jump-down-with-1-leg-stabilization.webp
+[335/1755] Scraping: Boxer Shuffle
+  [?] Low-confidence choice (Score -450): boxer-shuffle.webp
+[336/1755] Scraping: Boxing Block
+  [?] Low-confidence choice (Score -450): boxing-block.webp
+[337/1755] Scraping: Boxing Right Hook
+  [?] Low-confidence choice (Score -450): boxing-right-hook.webp
+[338/1755] Scraping: Brachialis Pull Up
+  [?] Low-confidence choice (Score -450): brachialis-pull-up.webp
+[339/1755] Scraping: Bridge Hip Abduction
+  [?] Low-confidence choice (Score -450): bridge-hip-abduction.webp
+[340/1755] Scraping: Briskly Walking
+  [?] Low-confidence choice (Score -450): briskly-walking.webp
+[341/1755] Scraping: Bulgarian Jump Squat
+  [?] Low-confidence choice (Score -450): bulgarian-jump-squat.webp
+[342/1755] Scraping: Bulgarian Split Squat
+  [?] Low-confidence choice (Score -450): bulgarian-split-squat.webp
+[343/1755] Scraping: Bulgarian Split Squat With Chair
+  [?] Low-confidence choice (Score -450): bulgarian-split-squat-with-chair.webp
+[344/1755] Scraping: Burpee
+  [?] Low-confidence choice (Score -450): burpee.webp
+[345/1755] Scraping: Burpee Twist
+  [?] Low-confidence choice (Score -450): burpee-twist.webp
+[346/1755] Scraping: Burpee With Push-up
+  [?] Low-confidence choice (Score -450): burpee-with-push-up.webp
+[347/1755] Scraping: Butt Bridge
+  [?] Low-confidence choice (Score -450): butt-bridge.webp
+[348/1755] Scraping: Butt Kicks
+  [?] Low-confidence choice (Score -450): butt-kicks.webp
+[349/1755] Scraping: Butt Ups
+  [Error] Request failed for https://liftmanual.com/butt-ups/: HTTPSConnectionPool(host='liftmanual.com', port=443): Read timed out. (read timeout=15)
+[350/1755] Scraping: Butterfly Yoga Pose
+  [?] Low-confidence choice (Score -450): butterfly-yoga-pose.webp
+[351/1755] Scraping: Cable Bar Lateral Pulldown
+  [?] Low-confidence choice (Score -450): cable-bar-lateral-pulldown.webp
+[352/1755] Scraping: Cable Bench Press
+  [?] Low-confidence choice (Score -450): cable-bench-press.webp
+[353/1755] Scraping: Cable Bent Over Row
+  [?] Low-confidence choice (Score -450): cable-bent-over-row.webp
+[354/1755] Scraping: Cable Close Grip Curl
+  [?] Low-confidence choice (Score -450): cable-close-grip-curl.webp
+[355/1755] Scraping: Cable Concentration Curl
+  [?] Low-confidence choice (Score -450): cable-concentration-curl.webp
+[356/1755] Scraping: Cable Crossover
+  [?] Low-confidence choice (Score -450): cable-crossover-variation.webp
+[357/1755] Scraping: Cable Curl
+  [?] Low-confidence choice (Score -450): cable-curl.webp
+[358/1755] Scraping: Cable Deadlift
+  [?] Low-confidence choice (Score -450): cable-deadlift.webp
+[359/1755] Scraping: Cable Decline Fly
+  [?] Low-confidence choice (Score -450): cable-decline-fly.webp
+[360/1755] Scraping: Cable Decline Press
+  [?] Low-confidence choice (Score -450): cable-decline-press.webp
+[361/1755] Scraping: Cable Donkey Kickback
+  [?] Low-confidence choice (Score -450): cable-donkey-kickback.webp
+[362/1755] Scraping: Cable Drag Curl
+  [?] Low-confidence choice (Score -400): cable-drag-curl.gif
+[363/1755] Scraping: Cable Elevated Row
+  [?] Low-confidence choice (Score -450): cable-elevated-row.webp
+[364/1755] Scraping: Cable Forward Lunge
+  [?] Low-confidence choice (Score -450): cable-forward-lunge.webp
+[365/1755] Scraping: Cable Forward Raise
+  [?] Low-confidence choice (Score -450): cable-forward-raise.webp
+[366/1755] Scraping: Cable Front Raise
+  [?] Low-confidence choice (Score -450): cable-front-raise.webp
+[367/1755] Scraping: Cable Front Shoulder Raise
+  [?] Low-confidence choice (Score -450): cable-front-shoulder-raise.webp
+[368/1755] Scraping: Cable Front Squat
+  [?] Low-confidence choice (Score -450): cable-front-squat.webp
+[369/1755] Scraping: Cable Goblet Squat
+  [?] Low-confidence choice (Score -450): cable-goblet-squat.webp
+[370/1755] Scraping: Cable Hammer Curl
+  [?] Low-confidence choice (Score -450): cable-hammer-curl.webp
+[371/1755] Scraping: Cable High Pulley Overhead Tricep Extension
+  [?] Low-confidence choice (Score -450): cable-high-pulley-overhead-tricep-extension.webp
+[372/1755] Scraping: Cable Hip Adduction
+  [?] Low-confidence choice (Score -450): cable-hip-adduction.webp
+[373/1755] Scraping: Cable Horizontal Pallof Press
+  [?] Low-confidence choice (Score -450): cable-horizontal-pallof-press.webp
+[374/1755] Scraping: Cable Incline Bench Press
+  [?] Low-confidence choice (Score -450): cable-incline-bench-press.webp
+[375/1755] Scraping: Cable Incline Fly
+  [?] Low-confidence choice (Score -450): cable-incline-fly.webp
+[376/1755] Scraping: Cable Incline Pushdown
+  [?] Low-confidence choice (Score -450): cable-incline-pushdown.webp
+[377/1755] Scraping: Cable Incline Triceps Extension
+  [?] Low-confidence choice (Score -450): cable-incline-triceps-extension.webp
+[378/1755] Scraping: Cable Judo Flip
+  [?] Low-confidence choice (Score -450): cable-judo-flip.webp
+[379/1755] Scraping: Cable Kickback
+  [?] Low-confidence choice (Score -450): cable-kickback.webp
+[380/1755] Scraping: Cable Kneeling Crunch
+  [?] Low-confidence choice (Score -450): cable-kneeling-crunch.webp
+[381/1755] Scraping: Cable Kneeling One Arm Lat Pulldown
+  [?] Low-confidence choice (Score -450): cable-kneeling-one-arm-lat-pulldown.webp
+[382/1755] Scraping: Cable Kneeling Pull Through
+  [?] Low-confidence choice (Score -450): cable-kneeling-pull-through.webp
+[383/1755] Scraping: Cable Kneeling Triceps Extension
+  [?] Low-confidence choice (Score -450): cable-kneeling-triceps-extension.webp
+[384/1755] Scraping: Cable Lateral Lunge
+  [?] Low-confidence choice (Score -450): cable-lateral-lunge.webp
+[385/1755] Scraping: Cable Lateral Raise
+  [?] Low-confidence choice (Score -450): cable-lateral-raise.webp
+[386/1755] Scraping: Cable Leaning Lateral Raise
+  [?] Low-confidence choice (Score -450): cable-leaning-lateral-raise.webp
+[387/1755] Scraping: Cable Low Fly
+  [?] Low-confidence choice (Score -450): cable-low-fly.webp
+[388/1755] Scraping: Cable Low Seated Row
+  [?] Low-confidence choice (Score -450): cable-low-seated-row.webp
+[389/1755] Scraping: Cable Lunge
+  [?] Low-confidence choice (Score -450): cable-lunge.webp
+[390/1755] Scraping: Cable Lying Bicep Curl
+  [?] Low-confidence choice (Score -450): cable-lying-bicep-curl.webp
+[391/1755] Scraping: Cable Lying Curl
+  [?] Low-confidence choice (Score -450): cable-lying-curl.webp
+[392/1755] Scraping: Cable Lying Fly
+  [?] Low-confidence choice (Score -450): cable-lying-fly.webp
+[393/1755] Scraping: Cable Lying Triceps Extension
+  [?] Low-confidence choice (Score -450): cable-lying-triceps-extension.webp
+[394/1755] Scraping: Cable Medius Kickback
+  [?] Low-confidence choice (Score -450): cable-medius-kickback.webp
+[395/1755] Scraping: Cable Middle Fly
+  [?] Low-confidence choice (Score -450): cable-middle-fly.webp
+[396/1755] Scraping: Cable One Arm Bent Over Row
+  [?] Low-confidence choice (Score -450): cable-one-arm-bent-over-row.webp
+[397/1755] Scraping: Cable One Arm Curl
+  [?] Low-confidence choice (Score -450): cable-one-arm-curl.webp
+[398/1755] Scraping: Cable One Arm Front Raise
+  [?] Low-confidence choice (Score -400): cable-one-arm-front-raise.gif
+[399/1755] Scraping: Cable One Arm Lat Pulldown
+  [?] Low-confidence choice (Score -450): cable-one-arm-lat-pulldown.webp
+[400/1755] Scraping: Cable One Arm Lateral Raise
+  [?] Low-confidence choice (Score -450): cable-one-arm-lateral-raise.webp
+[401/1755] Scraping: Cable One Arm Pulldown
+  [?] Low-confidence choice (Score -450): cable-one-arm-pulldown.webp
+[402/1755] Scraping: Cable One Arm Reverse Fly
+  [?] Low-confidence choice (Score -450): cable-one-arm-reverse-fly.webp
+[403/1755] Scraping: Cable One Arm Tricep Pushdown
+  [?] Low-confidence choice (Score -400): cable-one-arm-tricep-pushdown.gif
+[404/1755] Scraping: Cable Overhead Curl
+  [?] Low-confidence choice (Score -400): cable-overhead-curl.gif
+[405/1755] Scraping: Cable Palm Rotational Row
+  [?] Low-confidence choice (Score -450): cable-palm-rotational-row.webp
+[406/1755] Scraping: Cable Preacher Curl
+  [?] Low-confidence choice (Score -450): cable-preacher-curl.webp
+[407/1755] Scraping: Cable Pull Through
+  [?] Low-confidence choice (Score -450): cable-pull-through.webp
+[408/1755] Scraping: Cable Pulldown
+  [?] Low-confidence choice (Score -450): cable-pulldown.webp
+[409/1755] Scraping: Cable Pulldown Bicep Curl
+  [?] Low-confidence choice (Score -450): cable-pulldown-bicep-curl.webp
+[410/1755] Scraping: Cable Pushdown
+  [?] Low-confidence choice (Score -450): cable-pushdown.webp
+[411/1755] Scraping: Cable Rear Delt Row
+  [?] Low-confidence choice (Score -450): cable-rear-delt-row.webp
+[412/1755] Scraping: Cable Rear Drive
+  [?] Low-confidence choice (Score -450): cable-rear-drive.webp
+[413/1755] Scraping: Cable Rear Pulldown
+  [?] Low-confidence choice (Score -450): cable-rear-pulldown.webp
+[414/1755] Scraping: Cable Reverse Crunch
+  [?] Low-confidence choice (Score -450): cable-reverse-crunch.webp
+[415/1755] Scraping: Cable Reverse Curl
+  [?] Low-confidence choice (Score -450): cable-reverse-curl.webp
+[416/1755] Scraping: Cable Reverse Grip Pulldown
+  [?] Low-confidence choice (Score -450): cable-reverse-grip-pulldown.webp
+[417/1755] Scraping: Cable Reverse Grip Pushdown
+  [?] Low-confidence choice (Score -450): cable-reverse-grip-pushdown.webp
+[418/1755] Scraping: Cable Reverse Wrist Curl
+  [?] Low-confidence choice (Score -450): cable-reverse-wrist-curl.webp
+[419/1755] Scraping: Cable Romanian Deadlift
+  [?] Low-confidence choice (Score -450): cable-romanian-deadlift.webp
+[420/1755] Scraping: Cable Rope Crossover Seated Row
+  [?] Low-confidence choice (Score -450): cable-rope-crossover-seated-row.webp
+[421/1755] Scraping: Cable Rope Extension Incline Bench Row
+  [?] Low-confidence choice (Score -450): cable-rope-extension-incline-bench-row.webp
+[422/1755] Scraping: Cable Rope High Pulley Overhead Tricep Extension
+  [?] Low-confidence choice (Score -400): cable-rope-high-pulley-overhead-tricep-extension.gif
+[423/1755] Scraping: Cable Rope Seated Row
+  [?] Low-confidence choice (Score -450): cable-rope-seated-row.webp
+[424/1755] Scraping: Cable Seated Chest Fly
+  [?] Low-confidence choice (Score -450): cable-seated-chest-fly.webp
+[425/1755] Scraping: Cable Seated Chest Press
+  [?] Low-confidence choice (Score -450): cable-seated-chest-press.webp
+[426/1755] Scraping: Cable Seated Crunch
+  [?] Low-confidence choice (Score -450): cable-seated-crunch.webp
+[427/1755] Scraping: Cable Seated Curl
+  [?] Low-confidence choice (Score -450): cable-seated-curl.webp
+[428/1755] Scraping: Cable Seated Pullover
+  [?] Low-confidence choice (Score -450): cable-seated-pullover.webp
+[429/1755] Scraping: Cable Seated Rear Lateral Raise
+  [?] Low-confidence choice (Score -450): cable-seated-rear-lateral-raise.webp
+[430/1755] Scraping: Cable Seated Row
+  [?] Low-confidence choice (Score -450): cable-seated-row.webp
+[431/1755] Scraping: Cable Seated Shoulder Internal Rotation
+  [?] Low-confidence choice (Score -450): cable-seated-shoulder-internal-rotation.webp
+[432/1755] Scraping: Cable Seated Twist
+  [?] Low-confidence choice (Score -400): cable-seated-twist.gif
+[433/1755] Scraping: Cable Seated Wide Grip Row
+  [?] Low-confidence choice (Score -450): cable-seated-wide-grip-row.webp
+[434/1755] Scraping: Cable Shoulder Internal Rotation
+  [?] Low-confidence choice (Score -450): cable-shoulder-internal-rotation.webp
+[435/1755] Scraping: Cable Shoulder Press
+  [?] Low-confidence choice (Score -450): cable-shoulder-press.webp
+[436/1755] Scraping: Cable Shrug
+  [?] Low-confidence choice (Score -450): cable-shrug.webp
+[437/1755] Scraping: Cable Side Bend
+  [?] Low-confidence choice (Score -450): cable-side-bend.webp
+[438/1755] Scraping: Cable Side Crunch
+  [?] Low-confidence choice (Score -450): cable-side-crunch.webp
+[439/1755] Scraping: Cable Single Arm High Row
+  [?] Low-confidence choice (Score -450): cable-single-arm-high-row.webp
+[440/1755] Scraping: Cable Squatting Curl
+  [?] Low-confidence choice (Score -450): cable-squatting-curl.webp
+[441/1755] Scraping: Cable Standing Calf Raise
+  [?] Low-confidence choice (Score -450): cable-standing-calf-raise.webp
+[442/1755] Scraping: Cable Standing Chest Press
+  [?] Low-confidence choice (Score -450): cable-standing-chest-press.webp
+[443/1755] Scraping: Cable Standing Crunch
+  [?] Low-confidence choice (Score -450): cable-standing-crunch.webp
+[444/1755] Scraping: Cable Standing Face Pull
+  [?] Low-confidence choice (Score -450): cable-standing-face-pull.webp
+[445/1755] Scraping: Cable Standing Fly
+  [?] Low-confidence choice (Score -450): cable-standing-fly.webp
+[446/1755] Scraping: Cable Standing High Cross Triceps Extension
+  [?] Low-confidence choice (Score -450): cable-standing-high-cross-triceps-extension.webp
+[447/1755] Scraping: Cable Standing Hip Extension
+  [?] Low-confidence choice (Score -450): cable-standing-hip-extension.webp
+[448/1755] Scraping: Cable Standing Hip Thrust
+  [?] Low-confidence choice (Score -400): cable-standing-hip-thrust.gif
+[449/1755] Scraping: Cable Standing Inner Curl
+  [?] Low-confidence choice (Score -450): cable-standing-inner-curl.webp
+[450/1755] Scraping: Cable Standing Leg Curl
+  [?] Low-confidence choice (Score -400): cable-standing-leg-curl.gif
+[451/1755] Scraping: Cable Standing Lift
+  [?] Low-confidence choice (Score -450): cable-standing-lift.webp
+[452/1755] Scraping: Cable Standing Row
+  [?] Low-confidence choice (Score -450): cable-standing-row.webp
+[453/1755] Scraping: Cable Standing Shoulder External Rotation
+  [?] Low-confidence choice (Score -450): cable-standing-shoulder-external-rotation.webp
+[454/1755] Scraping: Cable Standing Up Straight Crossovers
+  [?] Low-confidence choice (Score -450): cable-standing-up-straight-crossovers.webp
+[455/1755] Scraping: Cable Standing Wrist Curl
+  [?] Low-confidence choice (Score -450): cable-standing-wrist-curl.webp
+[456/1755] Scraping: Cable Straight Arm Pulldown
+  [?] Low-confidence choice (Score -450): cable-straight-arm-pulldown.webp
+[457/1755] Scraping: Cable Straight Back Seated Row
+  [?] Low-confidence choice (Score -450): cable-straight-back-seated-row.webp
+[458/1755] Scraping: Cable Tuck Reverse Crunch
+  [?] Low-confidence choice (Score -450): cable-tuck-reverse-crunch.webp
+[459/1755] Scraping: Cable Twist
+  [?] Low-confidence choice (Score -450): cable-twist.webp
+[460/1755] Scraping: Cable Twisting Overhead Press
+  [?] Low-confidence choice (Score -450): cable-twisting-overhead-press.webp
+[461/1755] Scraping: Cable Twisting Standing High Row
+  [?] Low-confidence choice (Score -450): cable-twisting-standing-high-row.webp
+[462/1755] Scraping: Cable Twisting Standing Row
+  [?] Low-confidence choice (Score -450): cable-twisting-standing-row.webp
+[463/1755] Scraping: Cable Underhand Pulldown
+  [?] Low-confidence choice (Score -450): cable-underhand-pulldown.webp
+[464/1755] Scraping: Cable Upper Chest Crossovers
+  [?] Low-confidence choice (Score -450): cable-upper-chest-crossovers.webp
+[465/1755] Scraping: Cable Upper Row
+  [?] Low-confidence choice (Score -450): cable-upper-row.webp
+[466/1755] Scraping: Cable Upright Row
+  [?] Low-confidence choice (Score -450): cable-upright-row.webp
+[467/1755] Scraping: Cable Vertical Pallof Press
+  [?] Low-confidence choice (Score -450): cable-vertical-pallof-press.webp
+[468/1755] Scraping: Cable Wide Grip Lat Pulldown
+  [?] Low-confidence choice (Score -400): cable-wide-grip-lat-pulldown.gif
+[469/1755] Scraping: Cable Wide Neutral Grip Pulldown
+  [?] Low-confidence choice (Score -450): cable-wide-neutral-grip-pulldown.webp
+[470/1755] Scraping: Cable Wide Pulldown
+  [?] Low-confidence choice (Score -450): cable-wide-pulldown.webp
+[471/1755] Scraping: Cable Workouts for Arms
+  [?] Low-confidence choice (Score -465): cable-workouts-for-arms.jpg
+[472/1755] Scraping: Cable Workouts for Back
+  [?] Low-confidence choice (Score -465): cable-workouts-for-back.jpg
+[473/1755] Scraping: Cable Workouts for Chest
+  [?] Low-confidence choice (Score -465): cable-workouts-for-chest.jpg
+[474/1755] Scraping: Cable Workouts for Glutes
+  [?] Low-confidence choice (Score -465): cable-workouts-for-glutes.jpg
+[475/1755] Scraping: Cable Workouts for Shoulders
+  [?] Low-confidence choice (Score -465): cable-workouts-for-shoulders-1.jpg
+[476/1755] Scraping: Cable Wrist Curl
+  [?] Low-confidence choice (Score -450): cable-wrist-curl.webp
+[477/1755] Scraping: Cable Y Raise
+  [?] Low-confidence choice (Score -450): cable-y-raise.webp
+[478/1755] Scraping: Calf Workouts for Runners
+  [?] Low-confidence choice (Score -490): calf-workouts-for-runners-1.png
+[479/1755] Scraping: Calves Stretch
+  [?] Low-confidence choice (Score -450): calves-stretch.webp
+[480/1755] Scraping: Cambered Bar Lying Row
+  [?] Low-confidence choice (Score -450): cambered-bar-lying-row.webp
+[481/1755] Scraping: Camel Pose
+  [?] Low-confidence choice (Score -450): camel-pose.webp
+[482/1755] Scraping: Camel Pose Ustrasana
+  [?] Low-confidence choice (Score -400): camel-pose-ustrasana.gif
+[483/1755] Scraping: Captains Chair Leg Raise
+  [?] Low-confidence choice (Score -450): captains-chair-leg-raise.webp
+[484/1755] Scraping: Captains Chair Straight Leg Raise
+  [?] Low-confidence choice (Score -450): captains-chair-straight-leg-raise.webp
+[485/1755] Scraping: Cat Cow Stretch
+  [?] Low-confidence choice (Score -450): cat-cow-stretch.webp
+[486/1755] Scraping: Cat Pose
+  [?] Low-confidence choice (Score -450): cat-pose.webp
+[487/1755] Scraping: Cat Stretch
+  [?] Low-confidence choice (Score -450): cat-stretch.webp
+[488/1755] Scraping: Chair Leg Extended Stretch
+  [?] Low-confidence choice (Score -400): chair-leg-extended-stretch.gif
+[489/1755] Scraping: Chaturanga Pose
+  [?] Low-confidence choice (Score -450): chaturanga-pose.webp
+[490/1755] Scraping: Cheat Curl
+  [?] Low-confidence choice (Score -450): cheat-curl.webp
+[491/1755] Scraping: Chest Dip
+  [?] Low-confidence choice (Score -450): chest-dip.webp
+[492/1755] Scraping: Chest Lift With Rotation
+  [?] Low-confidence choice (Score -400): chest-lift-with-rotation.gif
+[493/1755] Scraping: Chest Tap Push-up
+  [?] Low-confidence choice (Score -450): chest-tap-push-up.webp
+[494/1755] Scraping: Chest and Front of Shoulder Stretch
+  [?] Low-confidence choice (Score -450): chest-and-front-of-shoulder-stretch.webp
+[495/1755] Scraping: Child Pose
+  [?] Low-confidence choice (Score -450): child-pose.webp
+[496/1755] Scraping: Chin Tuck
+  [?] Low-confidence choice (Score -450): chin-tuck.webp
+[497/1755] Scraping: Chin Up
+  [?] Low-confidence choice (Score -450): chin-up.webp
+[498/1755] Scraping: Chin to Chest Stretch
+  [?] Low-confidence choice (Score -450): chin-to-chest-stretch.webp
+[499/1755] Scraping: Clap Push Up
+  [?] Low-confidence choice (Score -450): clap-push-up.webp
+[500/1755] Scraping: Climbing Monkey Bars
+  [?] Low-confidence choice (Score -450): climbing-monkey-bars.webp
+[501/1755] Scraping: Clock Push Up
+  [?] Low-confidence choice (Score -450): clock-push-up.webp
+[502/1755] Scraping: Close Grip Chin Up
+  [?] Low-confidence choice (Score -450): close-grip-chin-up.webp
+[503/1755] Scraping: Close Grip Pull-up
+  [?] Low-confidence choice (Score -450): close-grip-pull-up.webp
+[504/1755] Scraping: Close Grip Push Up
+  [?] Low-confidence choice (Score -450): close-grip-push-up.webp
+[505/1755] Scraping: Cluster
+  [?] Low-confidence choice (Score -400): cluster.gif
+[506/1755] Scraping: Cobra Push Up
+  [?] Low-confidence choice (Score -450): cobra-push-up.webp
+[507/1755] Scraping: Cobra Yoga Pose
+  [?] Low-confidence choice (Score -450): cobra-yoga-pose.webp
+[508/1755] Scraping: Cocoons
+  [?] Low-confidence choice (Score -450): cocoons.webp
+[509/1755] Scraping: Commando Pull Up
+  [?] Low-confidence choice (Score -450): commando-pull-up.webp
+[510/1755] Scraping: Cone Drill
+  [?] Low-confidence choice (Score -400): cone-drill.gif
+[511/1755] Scraping: Core Workouts for Runners
+  [?] Low-confidence choice (Score -465): core-workouts-for-runners-1.jpg
+[512/1755] Scraping: Corkscrew Push Up
+  [?] Low-confidence choice (Score -450): corkscrew-push-up.webp
+[513/1755] Scraping: Corpse Pose
+  [?] Low-confidence choice (Score -400): corpse-pose.gif
+[514/1755] Scraping: Cossack Squats
+  [?] Low-confidence choice (Score -400): cossack-squats.gif
+[515/1755] Scraping: Couch Stretch
+  [?] Low-confidence choice (Score -450): couch-stretch.webp
+[516/1755] Scraping: Cow Stretch
+  [?] Low-confidence choice (Score -400): cow-stretch.gif
+[517/1755] Scraping: Crab Pose
+  [?] Low-confidence choice (Score -450): crab-pose.webp
+[518/1755] Scraping: Crab Walk
+  [?] Low-confidence choice (Score -450): crab-walk.webp
+[519/1755] Scraping: Crescent Moon Pose
+  [?] Low-confidence choice (Score -450): crescent-moon-pose.webp
+[520/1755] Scraping: Criss Cross Leg Raises
+  [?] Low-confidence choice (Score -450): criss-cross-leg-raises.webp
+[521/1755] Scraping: Crocodile Yoga Pose
+  [?] Low-confidence choice (Score -450): crocodile-yoga-pose.webp
+[522/1755] Scraping: Cross Body Crunch
+  [?] Low-confidence choice (Score -450): cross-body-crunch.webp
+[523/1755] Scraping: Cross Jacks
+  [?] Low-confidence choice (Score -450): cross-jacks.webp
+[524/1755] Scraping: Cross Over Shoulder Stretch
+  [?] Low-confidence choice (Score -400): cross-over-shoulder-stretch.gif
+[525/1755] Scraping: Crossover Kneeling Hip Flexor Stretch
+  [?] Low-confidence choice (Score -450): crossover-kneeling-hip-flexor-stretch.webp
+[526/1755] Scraping: Crossover Reverse Lunge
+  [?] Low-confidence choice (Score -400): crossover-reverse-lunge.gif
+[527/1755] Scraping: Crunch Hold
+  [?] Low-confidence choice (Score -450): crunch-hold.webp
+[528/1755] Scraping: Crunch Single Leg Lift
+  [?] Low-confidence choice (Score -450): crunch-single-leg-lift.webp
+[529/1755] Scraping: Crunch With Leg Lift
+  [?] Low-confidence choice (Score -450): crunch-with-leg-lift.webp
+[530/1755] Scraping: Crunch With Medicine Ball
+  [?] Low-confidence choice (Score -450): crunch-with-medicine-ball.webp
+[531/1755] Scraping: Curl-up
+  [?] Low-confidence choice (Score -450): curl-up.webp
+[532/1755] Scraping: Curtsey Squat
+  [?] Low-confidence choice (Score -450): curtsey-squat.webp
+[533/1755] Scraping: Cycle Cross Trainer
+  [?] Low-confidence choice (Score -400): cycle-cross-trainer.gif
+[534/1755] Scraping: Dead Bug
+  [?] Low-confidence choice (Score -450): dead-bug.webp
+[535/1755] Scraping: Dead Bug With Medicine Ball
+  [?] Low-confidence choice (Score -450): dead-bug-with-medicine-ball.webp
+[536/1755] Scraping: Dead Bug With Stability Ball
+  [?] Low-confidence choice (Score -450): dead-bug-with-stability-ball.webp
+[537/1755] Scraping: Dead Hang Stretch
+  [?] Low-confidence choice (Score -450): dead-hang-stretch.webp
+[538/1755] Scraping: Decline Crunch
+  [?] Low-confidence choice (Score -450): decline-crunch.webp
+[539/1755] Scraping: Decline Knee Raise
+  [?] Low-confidence choice (Score -450): decline-knee-raise.webp
+[540/1755] Scraping: Decline Push Up
+  [?] Low-confidence choice (Score -450): decline-push-up.webp
+[541/1755] Scraping: Decline Sit Up
+  [?] Low-confidence choice (Score -450): decline-sit-up.webp
+[542/1755] Scraping: Decline Twisting Sit Up
+  [?] Low-confidence choice (Score -400): decline-twisting-sit-up.gif
+[543/1755] Scraping: Deep Push Up
+  [?] Low-confidence choice (Score -450): deep-push-up.webp
+[544/1755] Scraping: Default Pose
+  [?] Low-confidence choice (Score -450): default-pose.webp
+[545/1755] Scraping: Depth Jump
+  [?] Low-confidence choice (Score -450): depth-jump.webp
+[546/1755] Scraping: Depth Jump to Broad Jump
+  [?] Low-confidence choice (Score -450): depth-jump-to-broad-jump.webp
+[547/1755] Scraping: Depth Jump to Hurdle Hop
+  [?] Low-confidence choice (Score -450): depth-jump-to-hurdle-hop.webp
+[548/1755] Scraping: Diagonal Lunge
+  [?] Low-confidence choice (Score -450): diagonal-lunge.webp
+[549/1755] Scraping: Diagonal Punch
+  [?] Low-confidence choice (Score -450): diagonal-punch.webp
+[550/1755] Scraping: Diamond Press
+  [?] Low-confidence choice (Score -450): diamond-press.webp
+[551/1755] Scraping: Diamond Push Up
+  [?] Low-confidence choice (Score -450): diamond-push-up.webp
+[552/1755] Scraping: Dip Hold
+  [?] Low-confidence choice (Score -400): dip-hold.gif
+[553/1755] Scraping: Dips Between Chairs
+  [?] Low-confidence choice (Score -450): dips-between-chairs.webp
+[554/1755] Scraping: Dolphin Pose
+  [?] Low-confidence choice (Score -450): dolphin-pose.webp
+[555/1755] Scraping: Donkey Calf Raise
+  [?] Low-confidence choice (Score -450): donkey-calf-raise.webp
+[556/1755] Scraping: Dot Drill
+  [?] Low-confidence choice (Score -450): dot-drill.webp
+[557/1755] Scraping: Double Jump Rope
+  [?] Low-confidence choice (Score -450): double-jump-rope.webp
+[558/1755] Scraping: Double Jump Squat
+  [?] Low-confidence choice (Score -450): double-jump-squat.webp
+[559/1755] Scraping: Double Kneeling Shin Stretch
+  [?] Low-confidence choice (Score -400): double-kneeling-shin-stretch.gif
+[560/1755] Scraping: Double Leg Butt Kick
+  [?] Low-confidence choice (Score -400): double-leg-butt-kick.gif
+[561/1755] Scraping: Double Leg Stretch
+  [?] Low-confidence choice (Score -400): double-leg-stretch.gif
+[562/1755] Scraping: Double Pigeon Pose
+  [?] Low-confidence choice (Score -450): double-pigeon-pose.webp
+[563/1755] Scraping: Double Under Jump Rope
+  [?] Low-confidence choice (Score -450): double-under-jump-rope.webp
+[564/1755] Scraping: Downward Facing Dog
+  [?] Low-confidence choice (Score -450): downward-facing-dog.webp
+[565/1755] Scraping: Downward Facing Dog Adho Mukha Svanasana
+  [?] Low-confidence choice (Score -450): downward-facing-dog-adho-mukha-svanasana.webp
+[566/1755] Scraping: Drop Push Up
+  [?] Low-confidence choice (Score -450): drop-push-up.webp
+[567/1755] Scraping: Duck Walk
+  [?] Low-confidence choice (Score -450): duck-walk.webp
+[568/1755] Scraping: Dumbbell Alternate Biceps Curl
+  [?] Low-confidence choice (Score -450): dumbbell-alternate-biceps-curl.webp
+[569/1755] Scraping: Dumbbell Alternate Front Raise
+  [?] Low-confidence choice (Score -450): dumbbell-alternate-front-raise.webp
+[570/1755] Scraping: Dumbbell Alternate Lateral Raise
+  [?] Low-confidence choice (Score -450): dumbbell-alternate-lateral-raise.webp
+[571/1755] Scraping: Dumbbell Alternate Shoulder Press
+  [?] Low-confidence choice (Score -450): dumbbell-alternate-shoulder-press.webp
+[572/1755] Scraping: Dumbbell Alternating Floor Press
+  [?] Low-confidence choice (Score -400): dumbbell-alternating-floor-press.gif
+[573/1755] Scraping: Dumbbell Archer
+  [?] Low-confidence choice (Score -450): dumbbell-archer.webp
+[574/1755] Scraping: Dumbbell Arnold Press
+  [?] Low-confidence choice (Score -400): dumbbell-arnold-press.gif
+[575/1755] Scraping: Dumbbell Around Pullover
+  [?] Low-confidence choice (Score -450): dumbbell-around-pullover.webp
+[576/1755] Scraping: Dumbbell Bench Press
+  [?] Low-confidence choice (Score -450): dumbbell-bench-press.webp
+[577/1755] Scraping: Dumbbell Bench Squat
+  [?] Low-confidence choice (Score -450): dumbbell-bench-squat.webp
+[578/1755] Scraping: Dumbbell Bent Arm Pullover
+  [?] Low-confidence choice (Score -450): dumbbell-bent-arm-pullover.webp
+[579/1755] Scraping: Dumbbell Bent Over Face Pull
+  [?] Low-confidence choice (Score -450): dumbbell-bent-over-face-pull.webp
+[580/1755] Scraping: Dumbbell Bent Over Reverse Row
+  [?] Low-confidence choice (Score -450): dumbbell-bent-over-reverse-row.webp
+[581/1755] Scraping: Dumbbell Bent Over Row
+  [?] Low-confidence choice (Score -450): dumbbell-bent-over-row-against-wall.webp
+[582/1755] Scraping: Dumbbell Biceps Curl
+  [?] Low-confidence choice (Score -450): dumbbell-biceps-curl.webp
+[583/1755] Scraping: Dumbbell Biceps Curl Reverse
+  [?] Low-confidence choice (Score -400): dumbbell-biceps-curl-reverse.gif
+[584/1755] Scraping: Dumbbell Biceps Curl Squat
+  [?] Low-confidence choice (Score -400): dumbbell-biceps-curl-squat.gif
+[585/1755] Scraping: Dumbbell Bulgarian Split Squat
+  [?] Low-confidence choice (Score -400): dumbbell-bulgarian-split-squat.gif
+[586/1755] Scraping: Dumbbell Burpee
+  [?] Low-confidence choice (Score -450): dumbbell-burpee.webp
+[587/1755] Scraping: Dumbbell Clean
+  [?] Low-confidence choice (Score -450): dumbbell-clean.webp
+[588/1755] Scraping: Dumbbell Clean and Press
+  [?] Low-confidence choice (Score -450): dumbbell-clean-and-press.webp
+[589/1755] Scraping: Dumbbell Close Grip Curl
+  [?] Low-confidence choice (Score -450): dumbbell-close-grip-curl.webp
+[590/1755] Scraping: Dumbbell Close Grip Press
+  [?] Low-confidence choice (Score -450): dumbbell-close-grip-press.webp
+[591/1755] Scraping: Dumbbell Concentration Curl
+  [?] Low-confidence choice (Score -450): dumbbell-concentration-curl.webp
+[592/1755] Scraping: Dumbbell Cross Body Hammer Curl
+  [?] Low-confidence choice (Score -450): dumbbell-cross-body-hammer-curl.webp
+[593/1755] Scraping: Dumbbell Cuban Press
+  [?] Low-confidence choice (Score -450): dumbbell-cuban-press.webp
+[594/1755] Scraping: Dumbbell Curl to Press
+  [?] Low-confidence choice (Score -450): dumbbell-curl-to-press.webp
+[595/1755] Scraping: Dumbbell Curtsey Lunge
+  [?] Low-confidence choice (Score -450): dumbbell-curtsey-lunge.webp
+[596/1755] Scraping: Dumbbell Deadlift
+  [?] Low-confidence choice (Score -450): dumbbell-deadlift.webp
+[597/1755] Scraping: Dumbbell Decline Bench Press
+  [?] Low-confidence choice (Score -450): dumbbell-decline-bench-press.webp
+[598/1755] Scraping: Dumbbell Decline Fly
+  [?] Low-confidence choice (Score -450): dumbbell-decline-fly.webp
+[599/1755] Scraping: Dumbbell Decline Sit Up
+  [?] Low-confidence choice (Score -450): dumbbell-decline-sit-up.webp
+[600/1755] Scraping: Dumbbell Decline Triceps Extension
+  [?] Low-confidence choice (Score -450): dumbbell-decline-triceps-extension.webp
+[601/1755] Scraping: Dumbbell Devils Press
+  [?] Low-confidence choice (Score -450): dumbbell-devils-press.webp
+[602/1755] Scraping: Dumbbell External Rotation
+  [?] Low-confidence choice (Score -450): dumbbell-external-rotation.webp
+[603/1755] Scraping: Dumbbell Farmers Carry
+  [?] Low-confidence choice (Score -400): dumbbell-farmers-carry.gif
+[604/1755] Scraping: Dumbbell Finger Curls
+  [?] Low-confidence choice (Score -450): dumbbell-finger-curls.webp
+[605/1755] Scraping: Dumbbell Floor Fly
+  [?] Low-confidence choice (Score -450): dumbbell-floor-fly.webp
+[606/1755] Scraping: Dumbbell Floor Wiper
+  [?] Low-confidence choice (Score -450): dumbbell-floor-wiper.webp
+[607/1755] Scraping: Dumbbell Fly
+  [?] Low-confidence choice (Score -450): dumbbell-fly.webp
+[608/1755] Scraping: Dumbbell Fly on Exercise Ball
+  [?] Low-confidence choice (Score -450): dumbbell-fly-on-exercise-ball.webp
+[609/1755] Scraping: Dumbbell Front Rack Lunge
+  [?] Low-confidence choice (Score -450): dumbbell-front-rack-lunge.webp
+[610/1755] Scraping: Dumbbell Front Raise
+  [?] Low-confidence choice (Score -450): dumbbell-front-raise.webp
+[611/1755] Scraping: Dumbbell Front Squat
+  [?] Low-confidence choice (Score -400): dumbbell-front-squat.gif
+[612/1755] Scraping: Dumbbell Full Can Lateral Raise
+  [?] Low-confidence choice (Score -450): dumbbell-full-can-lateral-raise.webp
+[613/1755] Scraping: Dumbbell Full Swing
+  [?] Low-confidence choice (Score -450): dumbbell-full-swing.webp
+[614/1755] Scraping: Dumbbell Glute Bridge
+  [?] Low-confidence choice (Score -450): dumbbell-glute-bridge.webp
+[615/1755] Scraping: Dumbbell Goblet Box Squat
+  [?] Low-confidence choice (Score -450): dumbbell-goblet-box-squat.webp
+[616/1755] Scraping: Dumbbell Goblet Split Squat
+  [?] Low-confidence choice (Score -450): dumbbell-goblet-split-squat.webp
+[617/1755] Scraping: Dumbbell Goblet Squat
+  [?] Low-confidence choice (Score -400): dumbbell-goblet-squat.gif
+[618/1755] Scraping: Dumbbell Good Morning
+  [?] Low-confidence choice (Score -450): dumbbell-good-morning.webp
+[619/1755] Scraping: Dumbbell Hammer Curl
+  [?] Low-confidence choice (Score -450): dumbbell-hammer-curl.webp
+[620/1755] Scraping: Dumbbell Hammer Preacher Curl
+  [?] Low-confidence choice (Score -450): dumbbell-hammer-preacher-curl.webp
+[621/1755] Scraping: Dumbbell Hang Clean
+  [?] Low-confidence choice (Score -450): dumbbell-hang-clean.webp
+[622/1755] Scraping: Dumbbell Hang Clean and Jerk
+  [?] Low-confidence choice (Score -450): dumbbell-hang-clean-and-jerk.webp
+[623/1755] Scraping: Dumbbell Hang Power Clean
+  [?] Low-confidence choice (Score -450): dumbbell-hang-power-clean.webp
+[624/1755] Scraping: Dumbbell Hang Power Clean and Jerk
+  [?] Low-confidence choice (Score -450): dumbbell-hang-power-clean-and-jerk.webp
+[625/1755] Scraping: Dumbbell High Curl
+  [?] Low-confidence choice (Score -400): dumbbell-high-curl.gif
+[626/1755] Scraping: Dumbbell High Pull
+  [?] Low-confidence choice (Score -450): dumbbell-high-pull.webp
+[627/1755] Scraping: Dumbbell Hip Thrust
+  [?] Low-confidence choice (Score -450): dumbbell-hip-thrust.webp
+[628/1755] Scraping: Dumbbell Incline Around the World
+  [?] Low-confidence choice (Score -450): dumbbell-incline-around-the-world.webp
+[629/1755] Scraping: Dumbbell Incline Bench Press
+  [?] Low-confidence choice (Score -450): dumbbell-incline-bench-press.webp
+[630/1755] Scraping: Dumbbell Incline Biceps Curl
+  [?] Low-confidence choice (Score -450): dumbbell-incline-biceps-curl.webp
+[631/1755] Scraping: Dumbbell Incline Breeding
+  [?] Low-confidence choice (Score -450): dumbbell-incline-breeding.webp
+[632/1755] Scraping: Dumbbell Incline Curl
+  [?] Low-confidence choice (Score -450): dumbbell-incline-curl.webp
+[633/1755] Scraping: Dumbbell Incline Fly
+  [?] Low-confidence choice (Score -450): dumbbell-incline-fly.webp
+[634/1755] Scraping: Dumbbell Incline Front Raise
+  [?] Low-confidence choice (Score -450): dumbbell-incline-front-raise.webp
+[635/1755] Scraping: Dumbbell Incline Hammer Curl
+  [?] Low-confidence choice (Score -450): dumbbell-incline-hammer-curl.webp
+[636/1755] Scraping: Dumbbell Incline Hammer Press
+  [?] Low-confidence choice (Score -450): dumbbell-incline-hammer-press.webp
+[637/1755] Scraping: Dumbbell Incline Low Fly
+  [?] Low-confidence choice (Score -450): dumbbell-incline-low-fly.webp
+[638/1755] Scraping: Dumbbell Incline Raise
+  [?] Low-confidence choice (Score -450): dumbbell-incline-raise.webp
+[639/1755] Scraping: Dumbbell Incline Rear Fly
+  [?] Low-confidence choice (Score -400): dumbbell-incline-rear-fly.gif
+[640/1755] Scraping: Dumbbell Incline Rear Lateral Raise
+  [?] Low-confidence choice (Score -450): dumbbell-incline-rear-lateral-raise.webp
+[641/1755] Scraping: Dumbbell Incline Row
+  [?] Low-confidence choice (Score -450): dumbbell-incline-row.webp
+[642/1755] Scraping: Dumbbell Incline Shoulder Raise
+  [?] Low-confidence choice (Score -450): dumbbell-incline-shoulder-raise.webp
+[643/1755] Scraping: Dumbbell Incline Shrug
+  [?] Low-confidence choice (Score -450): dumbbell-incline-shrug.webp
+[644/1755] Scraping: Dumbbell Incline Squeeze Press
+  [?] Low-confidence choice (Score -450): dumbbell-incline-squeeze-press.webp
+[645/1755] Scraping: Dumbbell Incline T-raise
+  [?] Low-confidence choice (Score -450): dumbbell-incline-t-raise.webp
+[646/1755] Scraping: Dumbbell Incline Triceps Extension
+  [?] Low-confidence choice (Score -450): dumbbell-incline-triceps-extension.webp
+[647/1755] Scraping: Dumbbell Incline Twist Press
+  [?] Low-confidence choice (Score -450): dumbbell-incline-twist-press.webp
+[648/1755] Scraping: Dumbbell Incline Y-raise
+  [?] Low-confidence choice (Score -450): dumbbell-incline-y-raise.webp
+[650/1755] Scraping: Dumbbell Kas Glute Bridge
+  [?] Low-confidence choice (Score -450): dumbbell-kas-glute-bridge.webp
+[651/1755] Scraping: Dumbbell Kickback
+  [?] Low-confidence choice (Score -450): dumbbell-kickback.webp
+[652/1755] Scraping: Dumbbell Larsen Press
+  [?] Low-confidence choice (Score -450): dumbbell-larsen-press.webp
+[653/1755] Scraping: Dumbbell Lateral Lunge
+  [?] Low-confidence choice (Score -450): dumbbell-lateral-lunge.webp
+[654/1755] Scraping: Dumbbell Lateral Raise
+  [?] Low-confidence choice (Score -450): dumbbell-lateral-raise.webp
+[655/1755] Scraping: Dumbbell Lateral Step Up
+  [?] Low-confidence choice (Score -400): dumbbell-lateral-step-up.gif
+[656/1755] Scraping: Dumbbell Lateral to Front Raise
+  [?] Low-confidence choice (Score -450): dumbbell-lateral-to-front-raise.webp
+[657/1755] Scraping: Dumbbell Low Fly
+  [?] Low-confidence choice (Score -450): dumbbell-low-fly.webp
+[658/1755] Scraping: Dumbbell Lunge
+  [?] Low-confidence choice (Score -450): dumbbell-lunge.webp
+[659/1755] Scraping: Dumbbell Lying External Shoulder Rotation
+  [?] Low-confidence choice (Score -450): dumbbell-lying-external-shoulder-rotation.webp
+[660/1755] Scraping: Dumbbell Lying Hammer Press
+  [?] Low-confidence choice (Score -450): dumbbell-lying-hammer-press.webp
+[661/1755] Scraping: Dumbbell Lying Hamstring Curl
+  [?] Low-confidence choice (Score -450): dumbbell-lying-hamstring-curl.webp
+[662/1755] Scraping: Dumbbell Lying Leg Curl
+  [?] Low-confidence choice (Score -450): dumbbell-lying-leg-curl.webp
+[663/1755] Scraping: Dumbbell Lying One Arm Rear Lateral Raise
+  [?] Low-confidence choice (Score -450): dumbbell-lying-one-arm-rear-lateral-raise.webp
+[664/1755] Scraping: Dumbbell Lying Pronation
+  [?] Low-confidence choice (Score -450): dumbbell-lying-pronation.webp
+[665/1755] Scraping: Dumbbell Lying Rear Delt Row
+  [?] Low-confidence choice (Score -450): dumbbell-lying-rear-delt-row.webp
+[666/1755] Scraping: Dumbbell Lying Rear Lateral Raise
+  [?] Low-confidence choice (Score -450): dumbbell-lying-rear-lateral-raise.webp
+[667/1755] Scraping: Dumbbell Lying Single Extension
+  [?] Low-confidence choice (Score -450): dumbbell-lying-single-extension.webp
+[668/1755] Scraping: Dumbbell Lying Supination
+  [?] Low-confidence choice (Score -450): dumbbell-lying-supination.webp
+[669/1755] Scraping: Dumbbell Lying Triceps Extension
+  [?] Low-confidence choice (Score -450): dumbbell-lying-triceps-extension.webp
+[670/1755] Scraping: Dumbbell Lying on Floor Chest Press
+  [?] Low-confidence choice (Score -450): dumbbell-lying-on-floor-chest-press.webp
+[671/1755] Scraping: Dumbbell Narrow Stance Squat
+  [?] Low-confidence choice (Score -450): dumbbell-narrow-stance-squat.webp
+[672/1755] Scraping: Dumbbell Neutral Grip Bench Press
+  [?] Low-confidence choice (Score -450): dumbbell-neutral-grip-bench-press.webp
+[673/1755] Scraping: Dumbbell One Arm Bent Over Row
+  [?] Low-confidence choice (Score -400): dumbbell-one-arm-bent-over-row.gif
+[674/1755] Scraping: Dumbbell One Arm Incline Chest Press
+  [?] Low-confidence choice (Score -450): dumbbell-one-arm-incline-chest-press.webp
+[675/1755] Scraping: Dumbbell One Arm Lateral Raise
+  [?] Low-confidence choice (Score -450): dumbbell-one-arm-lateral-raise.webp
+[676/1755] Scraping: Dumbbell One Arm Seated Neutral Wrist Curl
+  [?] Low-confidence choice (Score -400): dumbbell-one-arm-seated-neutral-wrist-curl.gif
+[677/1755] Scraping: Dumbbell One Arm Shoulder Press
+  [?] Low-confidence choice (Score -450): dumbbell-one-arm-shoulder-press.webp
+[678/1755] Scraping: Dumbbell One Arm Snatch
+  [?] Low-confidence choice (Score -450): dumbbell-one-arm-snatch.webp
+[679/1755] Scraping: Dumbbell One Arm Triceps Extension
+  [?] Low-confidence choice (Score -450): dumbbell-one-arm-triceps-extension.webp
+[680/1755] Scraping: Dumbbell One Arm Upright Row
+  [?] Low-confidence choice (Score -450): dumbbell-one-arm-upright-row.webp
+[681/1755] Scraping: Dumbbell One Arm Zottman Preacher Curl
+  [?] Low-confidence choice (Score -450): dumbbell-one-arm-zottman-preacher-curl.webp
+[682/1755] Scraping: Dumbbell Overhead Carry
+  [?] Low-confidence choice (Score -400): dumbbell-overhead-carry.gif
+[683/1755] Scraping: Dumbbell Overhead Lunge
+  [?] Low-confidence choice (Score -450): dumbbell-overhead-lunge.webp
+[684/1755] Scraping: Dumbbell Overhead Sit Up
+  [?] Low-confidence choice (Score -450): dumbbell-overhead-sit-up.webp
+[685/1755] Scraping: Dumbbell Overhead Squat
+  [?] Low-confidence choice (Score -450): dumbbell-overhead-squat.webp
+[686/1755] Scraping: Dumbbell Overhead Walking Lunge
+  [?] Low-confidence choice (Score -450): dumbbell-overhead-walking-lunge.webp
+[687/1755] Scraping: Dumbbell Palm Rotational Bent Over Row
+  [?] Low-confidence choice (Score -450): dumbbell-palm-rotational-bent-over-row.webp
+[688/1755] Scraping: Dumbbell Plank Pass Through
+  [?] Low-confidence choice (Score -450): dumbbell-plank-pass-through.webp
+[689/1755] Scraping: Dumbbell Plyo Squat
+  [?] Low-confidence choice (Score -450): dumbbell-plyo-squat.webp
+[690/1755] Scraping: Dumbbell Power Clean
+  [?] Low-confidence choice (Score -450): dumbbell-power-clean.webp
+[691/1755] Scraping: Dumbbell Power Clean and Jerk
+  [?] Low-confidence choice (Score -450): dumbbell-power-clean-and-jerk.webp
+[692/1755] Scraping: Dumbbell Preacher Curl
+  [?] Low-confidence choice (Score -450): dumbbell-preacher-curl.webp
+[693/1755] Scraping: Dumbbell Press Squat
+  [?] Low-confidence choice (Score -450): dumbbell-press-squat.webp
+[694/1755] Scraping: Dumbbell Press on Exercise Ball
+  [?] Low-confidence choice (Score -450): dumbbell-press-on-exercise-ball.webp
+[695/1755] Scraping: Dumbbell Prone Incline Curl
+  [?] Low-confidence choice (Score -450): dumbbell-prone-incline-curl.webp
+[696/1755] Scraping: Dumbbell Pullover
+  [?] Low-confidence choice (Score -450): dumbbell-pullover.webp
+[697/1755] Scraping: Dumbbell Pullover on Floor
+  [?] Low-confidence choice (Score -450): dumbbell-pullover-on-floor.webp
+[698/1755] Scraping: Dumbbell Push Jerk
+  [?] Low-confidence choice (Score -450): dumbbell-push-jerk.webp
+[699/1755] Scraping: Dumbbell Push Press
+  [?] Low-confidence choice (Score -400): dumbbell-push-press.gif
+[700/1755] Scraping: Dumbbell Raise
+  [?] Low-confidence choice (Score -450): dumbbell-raise.webp
+[701/1755] Scraping: Dumbbell Rear Delt Fly
+  [?] Low-confidence choice (Score -400): dumbbell-rear-delt-fly.gif
+[702/1755] Scraping: Dumbbell Rear Delt Raise
+  [?] Low-confidence choice (Score -450): dumbbell-rear-delt-raise.webp
+[703/1755] Scraping: Dumbbell Rear Delt Row
+  [?] Low-confidence choice (Score -450): dumbbell-rear-delt-row.webp
+[704/1755] Scraping: Dumbbell Rear Fly
+  [?] Low-confidence choice (Score -450): dumbbell-rear-fly.webp
+[705/1755] Scraping: Dumbbell Rear Lateral Raise
+  [?] Low-confidence choice (Score -450): dumbbell-rear-lateral-raise.webp
+[706/1755] Scraping: Dumbbell Rear Lunge
+  [?] Low-confidence choice (Score -450): dumbbell-rear-lunge.webp
+[707/1755] Scraping: Dumbbell Renegade Row
+  [?] Low-confidence choice (Score -400): dumbbell-renegade-row.gif
+[708/1755] Scraping: Dumbbell Reverse Bench Press
+  [?] Low-confidence choice (Score -450): dumbbell-reverse-bench-press.webp
+[709/1755] Scraping: Dumbbell Reverse Fly
+  [?] Low-confidence choice (Score -450): dumbbell-reverse-fly.webp
+[710/1755] Scraping: Dumbbell Reverse Grip Incline Bench Two Arm Row
+  [?] Low-confidence choice (Score -450): dumbbell-reverse-grip-incline-bench-two-arm-row.webp
+[711/1755] Scraping: Dumbbell Reverse Grip Row
+  [?] Low-confidence choice (Score -400): dumbbell-reverse-grip-row.gif
+[712/1755] Scraping: Dumbbell Reverse Preacher Curl
+  [?] Low-confidence choice (Score -450): dumbbell-reverse-preacher-curl.webp
+[713/1755] Scraping: Dumbbell Reverse Spider Curl
+  [?] Low-confidence choice (Score -400): dumbbell-reverse-spider-curl.gif
+[714/1755] Scraping: Dumbbell Reverse Wrist Curl
+  [?] Low-confidence choice (Score -450): dumbbell-reverse-wrist-curl.webp
+[715/1755] Scraping: Dumbbell Rollout
+  [?] Low-confidence choice (Score -450): dumbbell-rollout.webp
+[716/1755] Scraping: Dumbbell Romanian Deadlift
+  [?] Low-confidence choice (Score -400): dumbbell-romanian-deadlift.gif
+[717/1755] Scraping: Dumbbell Russian Twist
+  [?] Low-confidence choice (Score -450): dumbbell-russian-twist.webp
+[718/1755] Scraping: Dumbbell Scott Press
+  [?] Low-confidence choice (Score -450): dumbbell-scott-press.webp
+[719/1755] Scraping: Dumbbell Seated Bent Over Rear Delt Row
+  [?] Low-confidence choice (Score -450): dumbbell-seated-bent-over-rear-delt-row.webp
+[720/1755] Scraping: Dumbbell Seated Bicep Curl
+  [?] Low-confidence choice (Score -400): dumbbell-seated-bicep-curl.gif
+[721/1755] Scraping: Dumbbell Seated Calf Raise
+  [?] Low-confidence choice (Score -450): dumbbell-seated-calf-raise.webp
+[722/1755] Scraping: Dumbbell Seated Curl
+  [?] Low-confidence choice (Score -450): dumbbell-seated-curl.webp
+[723/1755] Scraping: Dumbbell Seated External Rotation
+  [?] Low-confidence choice (Score -450): dumbbell-seated-external-rotation.webp
+[724/1755] Scraping: Dumbbell Seated Front Raise
+  [?] Low-confidence choice (Score -450): dumbbell-seated-front-raise.webp
+[725/1755] Scraping: Dumbbell Seated Hammer Curl
+  [?] Low-confidence choice (Score -400): dumbbell-seated-hammer-curl.gif
+[726/1755] Scraping: Dumbbell Seated Inner Biceps Curl
+  [?] Low-confidence choice (Score -450): dumbbell-seated-inner-biceps-curl.webp
+[727/1755] Scraping: Dumbbell Seated Kickback
+  [?] Low-confidence choice (Score -450): dumbbell-seated-kickback.webp
+[728/1755] Scraping: Dumbbell Seated Lateral Raise
+  [?] Low-confidence choice (Score -450): dumbbell-seated-lateral-raise.webp
+[729/1755] Scraping: Dumbbell Seated One Leg Calf Raise
+  [?] Low-confidence choice (Score -450): dumbbell-seated-one-leg-calf-raise.webp
+[730/1755] Scraping: Dumbbell Seated Preacher Curl
+  [?] Low-confidence choice (Score -450): dumbbell-seated-preacher-curl.webp
+[731/1755] Scraping: Dumbbell Seated Shoulder Press
+  [?] Low-confidence choice (Score -450): dumbbell-seated-shoulder-press.webp
+[732/1755] Scraping: Dumbbell Seated Triceps Extension
+  [?] Low-confidence choice (Score -400): dumbbell-seated-triceps-extension.gif
+[733/1755] Scraping: Dumbbell Shrug
+  [?] Low-confidence choice (Score -450): dumbbell-shrug.webp
+[734/1755] Scraping: Dumbbell Side Bend
+  [?] Low-confidence choice (Score -450): dumbbell-side-bend.webp
+[735/1755] Scraping: Dumbbell Side Lunge
+  [?] Low-confidence choice (Score -450): dumbbell-side-lunge.webp
+[736/1755] Scraping: Dumbbell Side Squat
+  [?] Low-confidence choice (Score -450): dumbbell-side-squat.webp
+[737/1755] Scraping: Dumbbell Single Arm Bent Over Row
+  [?] Low-confidence choice (Score -450): dumbbell-single-arm-bent-over-row.webp
+[738/1755] Scraping: Dumbbell Single Arm Floor Press
+  [?] Low-confidence choice (Score -450): dumbbell-single-arm-floor-press.webp
+[739/1755] Scraping: Dumbbell Single Leg Calf Raise
+  [?] Low-confidence choice (Score -450): dumbbell-single-leg-calf-raise.webp
+[740/1755] Scraping: Dumbbell Single Leg Deadlift
+  [?] Low-confidence choice (Score -400): dumbbell-single-leg-deadlift.gif
+[741/1755] Scraping: Dumbbell Single Leg Glute Bridge
+  [?] Low-confidence choice (Score -450): dumbbell-single-leg-glute-bridge.webp
+[742/1755] Scraping: Dumbbell Single Leg Hip Thrust
+  [?] Low-confidence choice (Score -450): dumbbell-single-leg-hip-thrust.webp
+[743/1755] Scraping: Dumbbell Single Leg Split Squat
+  [?] Low-confidence choice (Score -450): dumbbell-single-leg-split-squat.webp
+[744/1755] Scraping: Dumbbell Single Leg Squat
+  [?] Low-confidence choice (Score -450): dumbbell-single-leg-squat.webp
+[745/1755] Scraping: Dumbbell Single Leg Step Up
+  [?] Low-confidence choice (Score -400): dumbbell-single-leg-step-up.gif
+[746/1755] Scraping: Dumbbell Single Stiff Leg Deadlift
+  [?] Low-confidence choice (Score -450): dumbbell-single-stiff-leg-deadlift.webp
+[747/1755] Scraping: Dumbbell Sit Up
+  [?] Low-confidence choice (Score -450): dumbbell-sit-up.webp
+[748/1755] Scraping: Dumbbell Split Jump
+  [?] Low-confidence choice (Score -400): dumbbell-split-jump.gif
+[749/1755] Scraping: Dumbbell Split Squat
+  [?] Low-confidence choice (Score -400): dumbbell-split-squat.gif
+[750/1755] Scraping: Dumbbell Squat
+  [?] Low-confidence choice (Score -450): dumbbell-squat.webp
+[751/1755] Scraping: Dumbbell Squat to Overhead Press
+  [?] Low-confidence choice (Score -450): dumbbell-squat-to-overhead-press.webp
+[752/1755] Scraping: Dumbbell Squeeze Bench Press
+  [?] Low-confidence choice (Score -450): dumbbell-squeeze-bench-press.webp
+[753/1755] Scraping: Dumbbell Staggered Stance Romanian Deadlift
+  [?] Low-confidence choice (Score -450): dumbbell-staggered-stance-romanian-deadlift.webp
+[754/1755] Scraping: Dumbbell Standing Arnold Press
+  [?] Low-confidence choice (Score -450): dumbbell-standing-arnold-press.webp
+[755/1755] Scraping: Dumbbell Standing Biceps Curl
+  [?] Low-confidence choice (Score -450): dumbbell-standing-biceps-curl.webp
+[756/1755] Scraping: Dumbbell Standing Calf Raise
+  [?] Low-confidence choice (Score -450): dumbbell-standing-calf-raise.webp
+[757/1755] Scraping: Dumbbell Standing Kickback
+  [?] Low-confidence choice (Score -450): dumbbell-standing-kickback.webp
+[758/1755] Scraping: Dumbbell Standing Lateral Raise
+  [?] Low-confidence choice (Score -400): dumbbell-standing-lateral-raise.gif
+[759/1755] Scraping: Dumbbell Standing One Arm Reverse Curl
+  [?] Low-confidence choice (Score -450): dumbbell-standing-one-arm-reverse-curl.webp
+[760/1755] Scraping: Dumbbell Standing Overhead Press
+  [?] Low-confidence choice (Score -450): dumbbell-standing-overhead-press.webp
+[761/1755] Scraping: Dumbbell Standing Single Spider Curl
+  [?] Low-confidence choice (Score -450): dumbbell-standing-single-spider-curl.webp
+[762/1755] Scraping: Dumbbell Standing Triceps Extension
+  [?] Low-confidence choice (Score -450): dumbbell-standing-triceps-extension.webp
+[763/1755] Scraping: Dumbbell Standing Wrist Curl
+  [?] Low-confidence choice (Score -450): dumbbell-standing-wrist-curl.webp
+[764/1755] Scraping: Dumbbell Static Lunge
+  [?] Low-confidence choice (Score -450): dumbbell-static-lunge.webp
+[765/1755] Scraping: Dumbbell Step Up
+  [?] Low-confidence choice (Score -450): dumbbell-step-up.webp
+[766/1755] Scraping: Dumbbell Step Up Lunge
+  [?] Low-confidence choice (Score -400): dumbbell-step-up-lunge.gif
+[767/1755] Scraping: Dumbbell Stiff Leg Deadlift
+  [?] Low-confidence choice (Score -450): dumbbell-stiff-leg-deadlift.webp
+[768/1755] Scraping: Dumbbell Straight Arm Crunch
+  [?] Low-confidence choice (Score -450): dumbbell-straight-arm-crunch.webp
+[769/1755] Scraping: Dumbbell Straight Arm Pullover
+  [?] Low-confidence choice (Score -450): dumbbell-straight-arm-pullover.webp
+[770/1755] Scraping: Dumbbell Straight Leg Deadlift
+  [?] Low-confidence choice (Score -450): dumbbell-straight-leg-deadlift.webp
+[771/1755] Scraping: Dumbbell Suitcase Carry
+  [?] Low-confidence choice (Score -400): dumbbell-suitcase-carry.gif
+[772/1755] Scraping: Dumbbell Sumo Deadlift
+  [?] Low-confidence choice (Score -450): dumbbell-sumo-deadlift.webp
+[773/1755] Scraping: Dumbbell Sumo Squat
+  [?] Low-confidence choice (Score -450): dumbbell-sumo-squat.webp
+[774/1755] Scraping: Dumbbell Superman
+  [?] Low-confidence choice (Score -450): dumbbell-superman.webp
+[775/1755] Scraping: Dumbbell Svend Press
+  [?] Low-confidence choice (Score -450): dumbbell-svend-press.webp
+[776/1755] Scraping: Dumbbell Swing
+  [?] Low-confidence choice (Score -450): dumbbell-swing.webp
+[777/1755] Scraping: Dumbbell Tate Press
+  [?] Low-confidence choice (Score -450): dumbbell-tate-press.webp
+[778/1755] Scraping: Dumbbell Thruster
+  [?] Low-confidence choice (Score -400): dumbbell-thruster.gif
+[779/1755] Scraping: Dumbbell Twisted Fly
+  [?] Low-confidence choice (Score -450): dumbbell-twisted-fly.webp
+[780/1755] Scraping: Dumbbell Twisting Bench Press
+  [?] Low-confidence choice (Score -400): dumbbell-twisting-bench-press.gif
+[781/1755] Scraping: Dumbbell Upright Row
+  [?] Low-confidence choice (Score -450): dumbbell-upright-row.webp
+[782/1755] Scraping: Dumbbell Upright Shoulder External Rotation
+  [?] Low-confidence choice (Score -450): dumbbell-upright-shoulder-external-rotation.webp
+[783/1755] Scraping: Dumbbell V Up
+  [?] Low-confidence choice (Score -450): dumbbell-v-up.webp
+[784/1755] Scraping: Dumbbell W Press
+  [?] Low-confidence choice (Score -450): dumbbell-w-press.webp
+[785/1755] Scraping: Dumbbell Walking Calf Raise
+  [?] Low-confidence choice (Score -450): dumbbell-walking-calf-raise.webp
+[786/1755] Scraping: Dumbbell Walking Lunge
+  [?] Low-confidence choice (Score -450): dumbbell-walking-lunge.webp
+[787/1755] Scraping: Dumbbell Walking Lunges
+  [?] Low-confidence choice (Score -400): dumbbell-walking-lunges.gif
+[788/1755] Scraping: Dumbbell Wall Squat
+  [?] Low-confidence choice (Score -400): dumbbell-wall-squat.gif
+[789/1755] Scraping: Dumbbell Workouts for Forearms
+  [?] Low-confidence choice (Score -465): dumbbell-workouts-for-forearms-1.jpg
+[790/1755] Scraping: Dumbbell Workouts for Glutes
+  [?] Low-confidence choice (Score -465): dumbbell-workouts-for-glutes-1.jpg
+[791/1755] Scraping: Dumbbell Workouts for Lats
+  [?] Low-confidence choice (Score -965): dumbbell-workouts-for-lates-1.jpg
+[792/1755] Scraping: Dumbbell Workouts for Runners
+  [?] Low-confidence choice (Score -465): dumbbell-workouts-for-runners.jpg
+[793/1755] Scraping: Dumbbell Z Press
+  [?] Low-confidence choice (Score -450): dumbbell-z-press.webp
+[794/1755] Scraping: Dumbbell Zottman Curl
+  [?] Low-confidence choice (Score -450): dumbbell-zottman-curl.webp
+[795/1755] Scraping: Dumbbell Zottman Preacher Curl
+  [?] Low-confidence choice (Score -400): dumbbell-zottman-preacher-curl.gif
+[796/1755] Scraping: Dumbbells Sumo Squat
+  [?] Low-confidence choice (Score -400): dumbbells-sumo-squat.gif
+[797/1755] Scraping: Dynamic Back Stretch
+  [?] Low-confidence choice (Score -450): dynamic-back-stretch.webp
+[798/1755] Scraping: Dynamic Chest Stretch
+  [?] Low-confidence choice (Score -450): dynamic-chest-stretch.webp
+[799/1755] Scraping: EZ Bar Standing French Press
+  [?] Low-confidence choice (Score -400): ez-bar-standing-french-press.gif
+[800/1755] Scraping: EZ Barbell Lying Triceps Extension
+  [?] Low-confidence choice (Score -450): ez-barbell-lying-triceps-extension.webp
+[801/1755] Scraping: Eagle Pose Garudasana
+  [?] Low-confidence choice (Score -400): eagle-pose-garudasana.gif
+[802/1755] Scraping: Elbow Dips
+  [?] Low-confidence choice (Score -450): elbow-dips.webp
+[803/1755] Scraping: Elbow Flexor Stretch
+  [?] Low-confidence choice (Score -400): elbow-flexor-stretch.gif
+[804/1755] Scraping: Elbow Out Rotator Stretch
+  [?] Low-confidence choice (Score -400): elbow-out-rotator-stretch.gif
+[805/1755] Scraping: Elbow Push Up
+  [?] Low-confidence choice (Score -450): elbow-push-up.webp
+[806/1755] Scraping: Elbow to Knee
+  [?] Low-confidence choice (Score -450): elbow-to-knee.webp
+[807/1755] Scraping: Elbow to Knee Sit Up
+  [?] Low-confidence choice (Score -450): elbow-to-knee-sit-up.webp
+[808/1755] Scraping: Elbows Back Stretch
+  [?] Low-confidence choice (Score -450): elbows-back-stretch.webp
+[809/1755] Scraping: Elevated Side Lunge
+  [?] Low-confidence choice (Score -450): elevated-side-lunge.webp
+[810/1755] Scraping: Elevated Single Leg Hip Thrust
+  [?] Low-confidence choice (Score -450): elevated-single-leg-hip-thrust.webp
+[811/1755] Scraping: Elevated Single Leg Squat
+  [?] Low-confidence choice (Score -450): elevated-single-leg-squat.webp
+[812/1755] Scraping: Elevated Standing Calf Raise
+  [?] Low-confidence choice (Score -450): elevated-standing-calf-raise.webp
+[813/1755] Scraping: Exercise Ball Back Stretch
+  [?] Low-confidence choice (Score -450): exercise-ball-back-stretch.webp
+[814/1755] Scraping: Exercise Ball Dip
+  [?] Low-confidence choice (Score -400): exercise-ball-dip.gif
+[815/1755] Scraping: Exercise Ball Hip Flexor Stretch
+  [?] Low-confidence choice (Score -400): exercise-ball-hip-flexor-stretch.gif
+[816/1755] Scraping: Exercise Ball Lat Stretch
+  [?] Low-confidence choice (Score -450): exercise-ball-lat-stretch.webp
+[817/1755] Scraping: Exercise Ball Leg Curl
+  [?] Low-confidence choice (Score -450): exercise-ball-leg-curl.webp
+[818/1755] Scraping: Exercise Ball One Legged Diagonal Kick Hamstring Curl
+  [?] Low-confidence choice (Score -400): exercise-ball-one-legged-diagonal-kick-hamstring-curl.gif
+[819/1755] Scraping: Exercise Ball Wall Squat
+  [?] Low-confidence choice (Score -400): exercise-ball-wall-squat.gif
+[820/1755] Scraping: Exercises A-Z List
+  [?] Low-confidence choice (Score -1000): Lift-Manual.png
+[821/1755] Scraping: Extended Side Angle Yoga Pose
+  [?] Low-confidence choice (Score -450): extended-side-angle-yoga-pose.webp
+[822/1755] Scraping: External Shoulder Rotation Stretch
+  [?] Low-confidence choice (Score -400): external-shoulder-rotation-stretch.gif
+[823/1755] Scraping: Ez Bar Reverse Grip Bent Over Row
+  [?] Low-confidence choice (Score -450): ez-bar-reverse-grip-bent-over-row.webp
+[824/1755] Scraping: Ez Bar Seated Close Grip Concentration Curl
+  [?] Low-confidence choice (Score -400): ez-bar-seated-close-grip-concentration-curl.gif
+[825/1755] Scraping: Ez Bar Standing Overhead Press
+  [?] Low-confidence choice (Score -450): ez-bar-standing-overhead-press.webp
+[826/1755] Scraping: Ez Barbell Curl
+  [?] Low-confidence choice (Score -450): ez-barbell-curl.webp
+[827/1755] Scraping: Ez Barbell Preacher Curl
+  [?] Low-confidence choice (Score -450): ez-barbell-preacher-curl.webp
+[828/1755] Scraping: Ez-bar Close Grip Bench Press
+  [?] Low-confidence choice (Score -400): ez-bar-close-grip-bench-press.gif
+[829/1755] Scraping: Farmers Walk
+  [?] Low-confidence choice (Score -400): farmers-walk.gif
+[830/1755] Scraping: Figure Run
+  [?] Low-confidence choice (Score -450): figure-run.webp
+[831/1755] Scraping: Finger Curls
+  [?] Low-confidence choice (Score -450): finger-curls.webp
+[832/1755] Scraping: Finger Extension Stretch
+  [?] Low-confidence choice (Score -400): finger-extension-stretch.gif
+[833/1755] Scraping: Finger Extensor Stretch
+  [?] Low-confidence choice (Score -400): finger-extensor-stretch.gif
+[834/1755] Scraping: Finger Flexor Stretch
+  [?] Low-confidence choice (Score -400): finger-flexor-stretch.gif
+[835/1755] Scraping: Finger Push-up
+  [?] Low-confidence choice (Score -450): finger-push-up.webp
+[836/1755] Scraping: Finger Stretch
+  [?] Low-confidence choice (Score -400): finger-stretch.gif
+[837/1755] Scraping: Fish Pose Matsyasana
+  [?] Low-confidence choice (Score -450): fish-pose-matsyasana.webp
+[838/1755] Scraping: Fixed Bar Back Stretch
+  [?] Low-confidence choice (Score -400): fixed-bar-back-stretch.gif
+[839/1755] Scraping: Floor Hyperextension
+  [?] Low-confidence choice (Score -400): floor-hyperextension.gif
+[840/1755] Scraping: Floor T-raise
+  [?] Low-confidence choice (Score -450): floor-t-raise.webp
+[841/1755] Scraping: Flutter Kicks
+  [?] Low-confidence choice (Score -450): flutter-kicks.webp
+[842/1755] Scraping: Forearm Pronator Stretch
+  [?] Low-confidence choice (Score -400): forearm-pronator-stretch.gif
+[843/1755] Scraping: Forearm Wall Slide
+  [?] Low-confidence choice (Score -400): forearm-wall-slide.gif
+[844/1755] Scraping: Forward Flexion Neck Stretch
+  [?] Low-confidence choice (Score -400): forward-flexion-neck-stretch.gif
+[845/1755] Scraping: Forward Hops
+  [?] Low-confidence choice (Score -400): forward-hops.gif
+[846/1755] Scraping: Forward Jump
+  [?] Low-confidence choice (Score -400): forward-jump.gif
+[847/1755] Scraping: Forward Lunge
+  [?] Low-confidence choice (Score -450): forward-lunge.webp
+[848/1755] Scraping: Four Limbed Staff
+  [?] Low-confidence choice (Score -450): four-limbed-staff.webp
+[849/1755] Scraping: Frankenstein Squat
+  [?] Low-confidence choice (Score -450): frankenstein-squat.webp
+[850/1755] Scraping: Frog Crunch
+  [?] Low-confidence choice (Score -400): frog-crunch.gif
+[851/1755] Scraping: Frog Hip Thrust
+  [?] Low-confidence choice (Score -400): frog-hip-thrust.gif
+[852/1755] Scraping: Frog Hops
+  [?] Low-confidence choice (Score -450): frog-hops.webp
+[853/1755] Scraping: Frog Planche
+  [?] Low-confidence choice (Score -450): frog-planche.webp
+[854/1755] Scraping: Frog Pose Mandukasana
+  [?] Low-confidence choice (Score -400): frog-pose-mandukasana.gif
+[855/1755] Scraping: Frog Sit-up
+  [?] Low-confidence choice (Score -450): frog-sit-up.webp
+[856/1755] Scraping: Frog Squat
+  [?] Low-confidence choice (Score -450): frog-squat.webp
+[857/1755] Scraping: Frogger
+  [?] Low-confidence choice (Score -450): frogger.webp
+[858/1755] Scraping: Front Hamstring Stretch
+  [?] Low-confidence choice (Score -450): front-hamstring-stretch.webp
+[859/1755] Scraping: Front Leg Kick
+  [?] Low-confidence choice (Score -450): front-leg-kick.webp
+[860/1755] Scraping: Front Lever
+  [?] Low-confidence choice (Score -450): front-lever.webp
+[861/1755] Scraping: Front Lever Reps
+  [?] Low-confidence choice (Score -450): front-lever-reps.webp
+[862/1755] Scraping: Front Plank
+  [?] Low-confidence choice (Score -450): front-plank.webp
+[863/1755] Scraping: Front Plank With Arm Lift
+  [?] Low-confidence choice (Score -400): front-plank-with-arm-lift.gif
+[864/1755] Scraping: Front Plank With Leg Lift
+  [?] Low-confidence choice (Score -450): front-plank-with-leg-lift.webp
+[865/1755] Scraping: Front Plank With Twist
+  [?] Low-confidence choice (Score -450): front-plank-with-twist.webp
+[866/1755] Scraping: Front to Side Plank
+  [?] Low-confidence choice (Score -450): front-to-side-plank.webp
+[867/1755] Scraping: Full Lotus Yoga Pose
+  [?] Low-confidence choice (Score -400): full-lotus-yoga-pose.gif
+[868/1755] Scraping: Full Maltese
+  [?] Low-confidence choice (Score -450): full-maltese.webp
+[869/1755] Scraping: Full Planche
+  [?] Low-confidence choice (Score -450): full-planche.webp
+[870/1755] Scraping: Full Planche Push-up
+  [?] Low-confidence choice (Score -450): full-planche-push-up.webp
+[871/1755] Scraping: Full Squat Mobility
+  [?] Low-confidence choice (Score -450): full-squat-mobility.webp
+[872/1755] Scraping: Garland Pose Malasana
+  [?] Low-confidence choice (Score -400): garland-pose-malasana.gif
+[873/1755] Scraping: Glute Bridge March
+  [?] Low-confidence choice (Score -450): glute-bridge-march.webp
+[874/1755] Scraping: Glute Ham Raise
+  [?] Low-confidence choice (Score -450): glute-ham-raise.webp
+[875/1755] Scraping: Glute March
+  [?] Low-confidence choice (Score -450): glute-march.webp
+[876/1755] Scraping: Good Morning Squat
+  [?] Low-confidence choice (Score -450): good-morning-squat.webp
+[877/1755] Scraping: Gorilla Chin
+  [?] Low-confidence choice (Score -450): gorilla-chin.webp
+[878/1755] Scraping: Grasshopper Push Up
+  [?] Low-confidence choice (Score -450): grasshopper-push-up.webp
+[879/1755] Scraping: Groin Crunch
+  [?] Low-confidence choice (Score -450): groin-crunch.webp
+[880/1755] Scraping: Hack Calf Raise
+  [?] Low-confidence choice (Score -450): hack-calf-raise.webp
+[881/1755] Scraping: Half Knee Bends
+  [?] Low-confidence choice (Score -450): half-knee-bends.webp
+[882/1755] Scraping: Half Moon Pose Ardha Chandrasana
+  [?] Low-confidence choice (Score -450): half-moon-pose-ardha-chandrasana.webp
+[883/1755] Scraping: Half Seated Leg Circle
+  [?] Low-confidence choice (Score -450): half-seated-leg-circle.webp
+[884/1755] Scraping: Half Sit-up
+  [?] Low-confidence choice (Score -450): half-sit-up.webp
+[885/1755] Scraping: Half Sun Salutation
+  [?] Low-confidence choice (Score -450): half-sun-salutation.webp
+[886/1755] Scraping: Hamstring Stretch
+  [?] Low-confidence choice (Score -450): hamstring-stretch.webp
+[887/1755] Scraping: Hands Bike
+  [?] Low-confidence choice (Score -400): hands-bike.gif
+[888/1755] Scraping: Handstand
+  [?] Low-confidence choice (Score -450): handstand.webp
+[889/1755] Scraping: Handstand Hold on Wall
+  [?] Low-confidence choice (Score -400): handstand-hold-on-wall.gif
+[890/1755] Scraping: Handstand Push Up
+  [?] Low-confidence choice (Score -450): handstand-push-up.webp
+[891/1755] Scraping: Handstand Walk
+  [?] Low-confidence choice (Score -450): handstand-walk.webp
+[892/1755] Scraping: Hanging Half Windmill
+  [?] Low-confidence choice (Score -450): hanging-half-windmill.webp
+[893/1755] Scraping: Hanging Hollow Hold
+  [?] Low-confidence choice (Score -450): hanging-hollow-hold.webp
+[895/1755] Scraping: Hanging Leg Hip Raise
+  [?] Low-confidence choice (Score -400): hanging-leg-hip-raise.gif
+[896/1755] Scraping: Hanging Leg Raise
+  [?] Low-confidence choice (Score -450): hanging-leg-raise.webp
+[897/1755] Scraping: Hanging Oblique Knee Raise
+  [?] Low-confidence choice (Score -450): hanging-oblique-knee-raise.webp
+[898/1755] Scraping: Hanging Pike
+  [?] Low-confidence choice (Score -450): hanging-pike.webp
+[899/1755] Scraping: Hanging Straight Leg Hip Raise
+  [?] Low-confidence choice (Score -450): hanging-straight-leg-hip-raise.webp
+[900/1755] Scraping: Hanging Straight Leg Raise
+  [?] Low-confidence choice (Score -450): hanging-straight-leg-raise.webp
+[901/1755] Scraping: Hanging Toes to Bar
+  [?] Low-confidence choice (Score -450): hanging-toes-to-bar.webp
+[902/1755] Scraping: Happy Baby Pose
+  [?] Low-confidence choice (Score -450): happy-baby-pose.webp
+[903/1755] Scraping: Heel Drops
+  [?] Low-confidence choice (Score -450): heel-drops.webp
+[904/1755] Scraping: Heel Glute Bridge
+  [?] Low-confidence choice (Score -450): heel-glute-bridge.webp
+[905/1755] Scraping: Heel Press
+  [?] Low-confidence choice (Score -450): heel-press.webp
+[906/1755] Scraping: Heel to Toe Walk
+  [?] Low-confidence choice (Score -450): heel-to-toe-walk.webp
+[907/1755] Scraping: Hero Pose Virasana
+  [?] Low-confidence choice (Score -450): hero-pose-virasana.webp
+[908/1755] Scraping: High Jump Rope
+  [?] Low-confidence choice (Score -450): high-jump-rope.webp
+[909/1755] Scraping: High Knee Against Wall
+  [?] Low-confidence choice (Score -450): high-knee-against-wall.webp
+[910/1755] Scraping: High Knee Jump Rope
+  [?] Low-confidence choice (Score -450): high-knee-jump-rope.webp
+[911/1755] Scraping: High Knee Run
+  [?] Low-confidence choice (Score -450): high-knee-run.webp
+[912/1755] Scraping: High Knee Skips
+  [?] Low-confidence choice (Score -450): high-knee-skips.webp
+[913/1755] Scraping: High Knee Sprints
+  [?] Low-confidence choice (Score -450): high-knee-sprints.webp
+[914/1755] Scraping: High Knee Squat
+  [?] Low-confidence choice (Score -450): high-knee-squat.webp
+[915/1755] Scraping: High Knee Step Up
+  [?] Low-confidence choice (Score -450): high-knee-step-up.webp
+[916/1755] Scraping: High Knee Tap
+  [?] Low-confidence choice (Score -450): high-knee-tap.webp
+[917/1755] Scraping: High Knee Twist
+  [?] Low-confidence choice (Score -450): high-knee-twist.webp
+[918/1755] Scraping: High Knees Butt Kicks
+  [?] Low-confidence choice (Score -450): high-knees-butt-kicks.webp
+[919/1755] Scraping: High Lunge
+  [?] Low-confidence choice (Score -450): high-lunge.webp
+[920/1755] Scraping: Hip Circles Stretch
+  [?] Low-confidence choice (Score -450): hip-circles-stretch.webp
+[921/1755] Scraping: Hip Extension Stretch
+  [?] Low-confidence choice (Score -450): hip-extension-stretch.webp
+[922/1755] Scraping: Hip External Rotator Stretch
+  [?] Low-confidence choice (Score -400): hip-external-rotator-stretch.gif
+[923/1755] Scraping: Hip Flexor Stretch Rear Foot Elevated
+  [?] Low-confidence choice (Score -450): hip-flexor-stretch-rear-foot-elevated.webp
+[924/1755] Scraping: Hip Raise Bridge
+  [?] Low-confidence choice (Score -450): hip-raise-bridge.webp
+[925/1755] Scraping: Hip Raise Crunch
+  [?] Low-confidence choice (Score -450): hip-raise-crunch.webp
+[926/1755] Scraping: Hip Roll Plank
+  [?] Low-confidence choice (Score -450): hip-roll-plank.webp
+[927/1755] Scraping: Hip Swirls
+  [?] Low-confidence choice (Score -450): hip-swirls.webp
+[928/1755] Scraping: Hip Thrusts
+  [?] Low-confidence choice (Score -400): hip-thrusts.gif
+[929/1755] Scraping: Hollow Hold
+  [?] Low-confidence choice (Score -450): hollow-hold.webp
+[930/1755] Scraping: Hollow Rock
+  [?] Low-confidence choice (Score -400): hollow-rock.gif
+[931/1755] Scraping: Human Flag
+  [?] Low-confidence choice (Score -750): flag.webp
+[932/1755] Scraping: Humble Warrior Pose
+  [?] Low-confidence choice (Score -450): humble-warrior-pose.webp
+[933/1755] Scraping: Hyght Dumbbell Fly
+  [?] Low-confidence choice (Score -450): hyght-dumbbell-fly.webp
+[934/1755] Scraping: Hyperextension
+  [?] Low-confidence choice (Score -450): hyperextension.webp
+[935/1755] Scraping: Impossible Dips
+  [?] Low-confidence choice (Score -450): impossible-dips.webp
+[936/1755] Scraping: Inchworm
+  [?] Low-confidence choice (Score -400): inchworm.gif
+[937/1755] Scraping: Incline Close Grip Push Up
+  [?] Low-confidence choice (Score -450): incline-close-grip-push-up.webp
+[938/1755] Scraping: Incline Push Press
+  [?] Low-confidence choice (Score -400): incline-push-press.gif
+[939/1755] Scraping: Incline Push Up
+  [?] Low-confidence choice (Score -450): incline-push-up.webp
+[940/1755] Scraping: Incline Push Up Depth Jump
+  [?] Low-confidence choice (Score -450): incline-push-up-depth-jump.webp
+[941/1755] Scraping: Incline Reverse Grip Push Up
+  [?] Low-confidence choice (Score -450): incline-reverse-grip-push-up.webp
+[942/1755] Scraping: Incline Twisting Situp
+  [?] Low-confidence choice (Score -450): incline-twisting-situp.webp
+[943/1755] Scraping: Intermediate Hip Flexor and Quad Stretch
+  [?] Low-confidence choice (Score -450): intermediate-hip-flexor-and-quad-stretch.webp
+[944/1755] Scraping: Internal Shoulder Rotation Stretch
+  [?] Low-confidence choice (Score -400): internal-shoulder-rotation-stretch.gif
+[945/1755] Scraping: Inverted Row
+  [?] Low-confidence choice (Score -450): inverted-row.webp
+[946/1755] Scraping: Inverted Row Bent Knees
+  [?] Low-confidence choice (Score -400): inverted-row-bent-knees.gif
+[947/1755] Scraping: Inverted Row Under Table
+  [?] Low-confidence choice (Score -450): inverted-row-under-table.webp
+[948/1755] Scraping: Inverted Row With Straps
+  [?] Low-confidence choice (Score -450): inverted-row-with-straps.webp
+[949/1755] Scraping: Inverted Row on Bench
+  [?] Low-confidence choice (Score -400): inverted-row-on-bench.gif
+[950/1755] Scraping: Inverted Shrug
+  [?] Low-confidence choice (Score -450): inverted-shrug.webp
+[951/1755] Scraping: Iron Cross Plank
+  [?] Low-confidence choice (Score -450): iron-cross-plank.webp
+[952/1755] Scraping: Iron Cross Stretch
+  [?] Low-confidence choice (Score -450): iron-cross-stretch.webp
+[953/1755] Scraping: Isometric Chest Squeeze
+  [?] Low-confidence choice (Score -450): isometric-chest-squeeze.webp
+[954/1755] Scraping: Isometric Wipers
+  [?] Low-confidence choice (Score -450): isometric-wipers.webp
+[955/1755] Scraping: Jack Burpee
+  [?] Low-confidence choice (Score -450): jack-burpee.webp
+[956/1755] Scraping: Jack Jump
+  [?] Low-confidence choice (Score -450): jack-jump.webp
+[957/1755] Scraping: Jack Knife Sit-up
+  [?] Low-confidence choice (Score -450): jack-knife-sit-up.webp
+[958/1755] Scraping: Jack Plank
+  [?] Low-confidence choice (Score -400): jack-plank.gif
+[959/1755] Scraping: Jack Press
+  [?] Low-confidence choice (Score -450): jack-press.webp
+[960/1755] Scraping: Jack Step
+  [?] Low-confidence choice (Score -450): jack-step.webp
+[961/1755] Scraping: Jackknife
+  [?] Low-confidence choice (Score -450): jackknife.webp
+[962/1755] Scraping: Jackknife Sit Up
+  [?] Low-confidence choice (Score -450): jackknife-sit-up.webp
+[963/1755] Scraping: Janda Sit Up
+  [?] Low-confidence choice (Score -450): janda-sit-up.webp
+[964/1755] Scraping: Jump Box
+  [?] Low-confidence choice (Score -450): jump-box.webp
+[965/1755] Scraping: Jump Lunge to Feet Jack
+  [?] Low-confidence choice (Score -450): jump-lunge-to-feet-jack.webp
+[966/1755] Scraping: Jump Rope
+  [?] Low-confidence choice (Score -450): jump-rope.webp
+[967/1755] Scraping: Jump Shrug
+  [?] Low-confidence choice (Score -450): jump-shrug.webp
+[968/1755] Scraping: Jump Split
+  [?] Low-confidence choice (Score -450): jump-split.webp
+[969/1755] Scraping: Jump Squat
+  [?] Low-confidence choice (Score -450): jump-squat.webp
+[970/1755] Scraping: Jump Step Up
+  [?] Low-confidence choice (Score -450): jump-step-up.webp
+[971/1755] Scraping: Jump Twist
+  [?] Low-confidence choice (Score -450): jump-twist.webp
+[972/1755] Scraping: Jumping Jack
+  [?] Low-confidence choice (Score -450): jumping-jack.webp
+[973/1755] Scraping: Jumping Pistol Squat
+  [?] Low-confidence choice (Score -450): jumping-pistol-squat.webp
+[974/1755] Scraping: Jumping Pull Up
+  [?] Low-confidence choice (Score -450): jumping-pull-up.webp
+[975/1755] Scraping: Jumping Workouts for Basketball
+  [?] Low-confidence choice (Score -465): jumping-workouts-for-basketball.jpg
+[976/1755] Scraping: Kettlebell Alternating Hang Clean
+  [?] Low-confidence choice (Score -450): kettlebell-alternating-hang-clean.webp
+[977/1755] Scraping: Kettlebell Alternating Press
+  [?] Low-confidence choice (Score -450): kettlebell-alternating-press.webp
+[978/1755] Scraping: Kettlebell Alternating Renegade Row
+  [?] Low-confidence choice (Score -450): kettlebell-alternating-renegade-row.webp
+[979/1755] Scraping: Kettlebell Alternating Row
+  [?] Low-confidence choice (Score -450): kettlebell-alternating-row.webp
+[980/1755] Scraping: Kettlebell Angled Press
+  [?] Low-confidence choice (Score -400): kettlebell-angled-press.gif
+[981/1755] Scraping: Kettlebell Arnold Press
+  [?] Low-confidence choice (Score -450): kettlebell-arnold-press.webp
+[982/1755] Scraping: Kettlebell Backward Lunge
+  [?] Low-confidence choice (Score -450): kettlebell-backward-lunge.webp
+[983/1755] Scraping: Kettlebell Bent Over Row
+  [?] Low-confidence choice (Score -450): kettlebell-bent-over-row.webp
+[984/1755] Scraping: Kettlebell Bent Press
+  [?] Low-confidence choice (Score -450): kettlebell-bent-press.webp
+[985/1755] Scraping: Kettlebell Biceps Curl
+  [?] Low-confidence choice (Score -450): kettlebell-biceps-curl.webp
+[986/1755] Scraping: Kettlebell Bottoms Up Clean From the Hang Position
+  [?] Low-confidence choice (Score -450): kettlebell-bottoms-up-clean-from-the-hang-position.webp
+[987/1755] Scraping: Kettlebell Box Squat
+  [?] Low-confidence choice (Score -450): kettlebell-box-squat.webp
+[988/1755] Scraping: Kettlebell Burpee
+  [?] Low-confidence choice (Score -450): kettlebell-burpee.webp
+[989/1755] Scraping: Kettlebell Clean and Jerk
+  [?] Low-confidence choice (Score -450): kettlebell-clean-and-jerk.webp
+[990/1755] Scraping: Kettlebell Clean and Press
+  [?] Low-confidence choice (Score -450): kettlebell-clean-and-press.webp
+[991/1755] Scraping: Kettlebell Concentration Curl
+  [?] Low-confidence choice (Score -450): kettlebell-concentration-curl.webp
+[992/1755] Scraping: Kettlebell Dead Bug
+  [?] Low-confidence choice (Score -450): kettlebell-dead-bug.webp
+[993/1755] Scraping: Kettlebell Dead Clean
+  [?] Low-confidence choice (Score -400): kettlebell-dead-clean.gif
+[994/1755] Scraping: Kettlebell Deadlift
+  [?] Low-confidence choice (Score -450): kettlebell-deadlift.webp
+[995/1755] Scraping: Kettlebell Deck Squat
+  [?] Low-confidence choice (Score -450): kettlebell-deck-squat.webp
+[996/1755] Scraping: Kettlebell Double Jerk
+  [?] Low-confidence choice (Score -450): kettlebell-double-jerk.webp
+[997/1755] Scraping: Kettlebell Double Snatch
+  [?] Low-confidence choice (Score -450): kettlebell-double-snatch.webp
+[998/1755] Scraping: Kettlebell Double Windmill
+  [?] Low-confidence choice (Score -450): kettlebell-double-windmill.webp
+[999/1755] Scraping: Kettlebell Farmers Carry
+  [?] Low-confidence choice (Score -450): kettlebell-farmers-carry.webp
+[1000/1755] Scraping: Kettlebell Farmers Walk
+  [?] Low-confidence choice (Score -450): kettlebell-farmers-walk.webp
+[1001/1755] Scraping: Kettlebell Figure 8
+  [?] Low-confidence choice (Score -450): kettlebell-figure-8.webp
+[1002/1755] Scraping: Kettlebell Forward Lunge
+  [?] Low-confidence choice (Score -450): kettlebell-forward-lunge.webp
+[1003/1755] Scraping: Kettlebell Front Rack Walking Lunge
+  [?] Low-confidence choice (Score -450): kettlebell-front-rack-walking-lunge.webp
+[1004/1755] Scraping: Kettlebell Front Raise
+  [?] Low-confidence choice (Score -450): kettlebell-front-raise.webp
+[1005/1755] Scraping: Kettlebell Front Squat
+  [?] Low-confidence choice (Score -450): kettlebell-front-squat.webp
+[1006/1755] Scraping: Kettlebell Full Swing
+  [?] Low-confidence choice (Score -450): kettlebell-full-swing.webp
+[1007/1755] Scraping: Kettlebell Goblet Carry
+  [?] Low-confidence choice (Score -400): kettlebell-goblet-carry.gif
+[1008/1755] Scraping: Kettlebell Goblet Squat
+  [?] Low-confidence choice (Score -450): kettlebell-goblet-squat.webp
+[1009/1755] Scraping: Kettlebell Good Morning
+  [?] Low-confidence choice (Score -450): kettlebell-good-morning.webp
+[1010/1755] Scraping: Kettlebell Half Turkish Get-up
+  [?] Low-confidence choice (Score -450): kettlebell-half-turkish-get-up.webp
+[1011/1755] Scraping: Kettlebell Hang Clean
+  [?] Low-confidence choice (Score -450): kettlebell-hang-clean.webp
+[1012/1755] Scraping: Kettlebell Lateral Lunge
+  [?] Low-confidence choice (Score -450): kettlebell-lateral-lunge.webp
+[1013/1755] Scraping: Kettlebell Lateral Raise
+  [?] Low-confidence choice (Score -450): kettlebell-lateral-raise.webp
+[1014/1755] Scraping: Kettlebell Lunge Pass Through
+  [?] Low-confidence choice (Score -450): kettlebell-lunge-pass-through.webp
+[1015/1755] Scraping: Kettlebell Lunge With Twist
+  [?] Low-confidence choice (Score -450): kettlebell-lunge-with-twist.webp
+[1016/1755] Scraping: Kettlebell One Arm Bench Press
+  [?] Low-confidence choice (Score -450): kettlebell-one-arm-bench-press.webp
+[1017/1755] Scraping: Kettlebell One Arm Clean
+  [?] Low-confidence choice (Score -450): kettlebell-one-arm-clean.webp
+[1018/1755] Scraping: Kettlebell One Arm Clean and Jerk
+  [?] Low-confidence choice (Score -450): kettlebell-one-arm-clean-and-jerk.webp
+[1019/1755] Scraping: Kettlebell One Arm Floor Press
+  [?] Low-confidence choice (Score -450): kettlebell-one-arm-floor-press.webp
+[1020/1755] Scraping: Kettlebell One Arm Jerk
+  [?] Low-confidence choice (Score -450): kettlebell-one-arm-jerk.webp
+[1021/1755] Scraping: Kettlebell One Arm Push Press
+  [?] Low-confidence choice (Score -450): kettlebell-one-arm-push-press.webp
+[1022/1755] Scraping: Kettlebell One Arm Row
+  [?] Low-confidence choice (Score -450): kettlebell-one-arm-row.webp
+[1023/1755] Scraping: Kettlebell One Arm Snatch
+  [?] Low-confidence choice (Score -450): kettlebell-one-arm-snatch.webp
+[1024/1755] Scraping: Kettlebell One Arm Swing
+  [?] Low-confidence choice (Score -400): kettlebell-one-arm-swing.gif
+[1025/1755] Scraping: Kettlebell One Legged Deadlift
+  [?] Low-confidence choice (Score -400): kettlebell-one-legged-deadlift.gif
+[1026/1755] Scraping: Kettlebell Overhead Carry
+  [?] Low-confidence choice (Score -450): kettlebell-overhead-carry.webp
+[1027/1755] Scraping: Kettlebell Overhead Triceps Extension
+  [?] Low-confidence choice (Score -450): kettlebell-overhead-triceps-extension.webp
+[1028/1755] Scraping: Kettlebell Pirate Ships
+  [?] Low-confidence choice (Score -450): kettlebell-pirate-ships.webp
+[1029/1755] Scraping: Kettlebell Pistol Squat
+  [?] Low-confidence choice (Score -450): kettlebell-pistol-squat.webp
+[1030/1755] Scraping: Kettlebell Plyo Pushup
+  [?] Low-confidence choice (Score -450): kettlebell-plyo-pushup.webp
+[1031/1755] Scraping: Kettlebell Press Up
+  [?] Low-confidence choice (Score -450): kettlebell-press-up.webp
+[1032/1755] Scraping: Kettlebell Rear Lunge
+  [?] Low-confidence choice (Score -450): kettlebell-rear-lunge.webp
+[1033/1755] Scraping: Kettlebell Romanian Deadlift
+  [?] Low-confidence choice (Score -450): kettlebell-romanian-deadlift.webp
+[1034/1755] Scraping: Kettlebell Russian Twist
+  [?] Low-confidence choice (Score -450): kettlebell-russian-twist.webp
+[1035/1755] Scraping: Kettlebell Seated Press
+  [?] Low-confidence choice (Score -450): kettlebell-seated-press.webp
+[1036/1755] Scraping: Kettlebell Seesaw Press
+  [?] Low-confidence choice (Score -450): kettlebell-seesaw-press.webp
+[1037/1755] Scraping: Kettlebell Side Lunge
+  [?] Low-confidence choice (Score -450): kettlebell-side-lunge.webp
+[1038/1755] Scraping: Kettlebell Side Plank
+  [?] Low-confidence choice (Score -450): kettlebell-side-plank.webp
+[1039/1755] Scraping: Kettlebell Single Arm Clean
+  [?] Low-confidence choice (Score -450): kettlebell-single-arm-clean.webp
+[1040/1755] Scraping: Kettlebell Single Arm Clean and Press
+  [?] Low-confidence choice (Score -450): kettlebell-single-arm-clean-and-press.webp
+[1041/1755] Scraping: Kettlebell Single Arm Swing
+  [?] Low-confidence choice (Score -450): kettlebell-single-arm-swing.webp
+[1042/1755] Scraping: Kettlebell Single Arm Thruster
+  [?] Low-confidence choice (Score -450): kettlebell-single-arm-thruster.webp
+[1043/1755] Scraping: Kettlebell Single Leg Deadlift
+  [?] Low-confidence choice (Score -450): kettlebell-single-leg-deadlift.webp
+[1044/1755] Scraping: Kettlebell Sit Up
+  [?] Low-confidence choice (Score -450): kettlebell-sit-up.webp
+[1045/1755] Scraping: Kettlebell Slingshot
+  [?] Low-confidence choice (Score -450): kettlebell-slingshot.webp
+[1046/1755] Scraping: Kettlebell Snatch
+  [?] Low-confidence choice (Score -450): kettlebell-snatch.webp
+[1047/1755] Scraping: Kettlebell Sots Press
+  [?] Low-confidence choice (Score -450): kettlebell-sots-press.webp
+[1048/1755] Scraping: Kettlebell Split Snatch
+  [?] Low-confidence choice (Score -450): kettlebell-split-snatch.webp
+[1049/1755] Scraping: Kettlebell Split Squat
+  [?] Low-confidence choice (Score -450): kettlebell-split-squat.webp
+[1050/1755] Scraping: Kettlebell Straight Leg Deadlift
+  [?] Low-confidence choice (Score -450): kettlebell-straight-leg-deadlift.webp
+[1051/1755] Scraping: Kettlebell Strict Press
+  [?] Low-confidence choice (Score -450): kettlebell-strict-press.webp
+[1052/1755] Scraping: Kettlebell Suitcase Deadlift
+  [?] Low-confidence choice (Score -450): kettlebell-suitcase-deadlift.webp
+[1053/1755] Scraping: Kettlebell Sumo Deadlift
+  [?] Low-confidence choice (Score -450): kettlebell-sumo-deadlift.webp
+[1054/1755] Scraping: Kettlebell Sumo High Pull
+  [?] Low-confidence choice (Score -450): kettlebell-sumo-high-pull.webp
+[1055/1755] Scraping: Kettlebell Sumo Squat
+  [?] Low-confidence choice (Score -450): kettlebell-sumo-squat.webp
+[1056/1755] Scraping: Kettlebell Swing
+  [?] Low-confidence choice (Score -450): kettlebell-swing.webp
+[1057/1755] Scraping: Kettlebell Thruster
+  [?] Low-confidence choice (Score -450): kettlebell-thruster.webp
+[1058/1755] Scraping: Kettlebell Two Arm Clean
+  [?] Low-confidence choice (Score -450): kettlebell-two-arm-clean.webp
+[1059/1755] Scraping: Kettlebell Two Arm Military Press
+  [?] Low-confidence choice (Score -450): kettlebell-two-arm-military-press.webp
+[1060/1755] Scraping: Kettlebell Two Arm Row
+  [?] Low-confidence choice (Score -450): kettlebell-two-arm-row.webp
+[1061/1755] Scraping: Kettlebell Upright Row
+  [?] Low-confidence choice (Score -450): kettlebell-upright-row.webp
+[1062/1755] Scraping: Kettlebell Windmill
+  [?] Low-confidence choice (Score -450): kettlebell-windmill.webp
+[1063/1755] Scraping: Kettlebell Workouts for Beginners
+  [?] Low-confidence choice (Score -465): kettlebell-workouts-for-beginners-1.jpeg
+[1064/1755] Scraping: Kettlebell Wrist Curl
+  [?] Low-confidence choice (Score -450): kettlebell-wrist-curl.webp
+[1065/1755] Scraping: Kick Side Jump
+  [?] Low-confidence choice (Score -450): kick-side-jump.webp
+[1066/1755] Scraping: Kipping Handstand Push-up
+  [?] Low-confidence choice (Score -450): kipping-handstand-push-up.webp
+[1067/1755] Scraping: Kipping Muscle Up
+  [?] Low-confidence choice (Score -450): kipping-muscle-up.webp
+[1068/1755] Scraping: Knee Raise
+  [?] Low-confidence choice (Score -450): knee-raise.webp
+[1069/1755] Scraping: Knee Touch Crunch
+  [?] Low-confidence choice (Score -450): knee-touch-crunch.webp
+[1070/1755] Scraping: Knee Tuck Jump
+  [?] Low-confidence choice (Score -400): knee-tuck-jump.gif
+[1071/1755] Scraping: Knee to Chest Stretch
+  [?] Low-confidence choice (Score -450): knee-to-chest-stretch.webp
+[1072/1755] Scraping: Kneeling Back Rotation Stretch
+  [?] Low-confidence choice (Score -450): kneeling-back-rotation-stretch.webp
+[1073/1755] Scraping: Kneeling Chest Stretch
+  [?] Low-confidence choice (Score -400): kneeling-chest-stretch.gif
+[1074/1755] Scraping: Kneeling Hip Flexor
+  [?] Low-confidence choice (Score -450): kneeling-hip-flexor.webp
+[1075/1755] Scraping: Kneeling Hip Flexor Stretch
+  [?] Low-confidence choice (Score -450): kneeling-hip-flexor-stretch.webp
+[1076/1755] Scraping: Kneeling Hip Thrust
+  [?] Low-confidence choice (Score -450): kneeling-hip-thrust.webp
+[1077/1755] Scraping: Kneeling Jump Squat
+  [?] Low-confidence choice (Score -400): kneeling-jump-squat.gif
+[1078/1755] Scraping: Kneeling Lat Stretch
+  [?] Low-confidence choice (Score -450): kneeling-lat-stretch.webp
+[1079/1755] Scraping: Kneeling Lat Stretch on Bench
+  [?] Low-confidence choice (Score -450): kneeling-lat-stretch-on-bench.webp
+[1080/1755] Scraping: Kneeling Plank
+  [?] Low-confidence choice (Score -450): kneeling-plank.webp
+[1081/1755] Scraping: Kneeling Push-up
+  [?] Low-confidence choice (Score -450): kneeling-push-up.webp
+[1082/1755] Scraping: Kneeling Shoulder Tap
+  [?] Low-confidence choice (Score -450): kneeling-shoulder-tap.webp
+[1083/1755] Scraping: Kneeling Wrist Flexor Stretch
+  [?] Low-confidence choice (Score -450): kneeling-wrist-flexor-stretch.webp
+[1084/1755] Scraping: Knuckle Push-up
+  [?] Low-confidence choice (Score -450): knuckle-push-up.webp
+[1085/1755] Scraping: Korean Dips
+  [?] Low-confidence choice (Score -450): korean-dips.webp
+[1086/1755] Scraping: L Drill
+  [?] Low-confidence choice (Score -450): l-drill.webp
+[1087/1755] Scraping: L-Pull-Up
+  [?] Low-confidence choice (Score -450): l-pull-up.webp
+[1088/1755] Scraping: L-sit
+  [?] Low-confidence choice (Score -400): l-sit.gif
+[1089/1755] Scraping: L-sit on Floor
+  [?] Low-confidence choice (Score -450): l-sit-on-floor.webp
+[1090/1755] Scraping: Ladder Drill
+  [?] Low-confidence choice (Score -450): ladder-drill.webp
+[1091/1755] Scraping: Landmine 180
+  [?] Low-confidence choice (Score -450): landmine-180.webp
+[1092/1755] Scraping: Landmine Front Squat
+  [?] Low-confidence choice (Score -450): landmine-front-squat.webp
+[1093/1755] Scraping: Landmine Hack Squat
+  [?] Low-confidence choice (Score -450): landmine-hack-squat.webp
+[1094/1755] Scraping: Landmine Kneeling Squeeze Press
+  [?] Low-confidence choice (Score -450): landmine-kneeling-squeeze-press.webp
+[1095/1755] Scraping: Landmine Lateral Raise
+  [?] Low-confidence choice (Score -450): landmine-lateral-raise.webp
+[1096/1755] Scraping: Landmine Press
+  [?] Low-confidence choice (Score -450): landmine-press.webp
+[1097/1755] Scraping: Landmine Romanian Deadlift
+  [?] Low-confidence choice (Score -450): landmine-romanian-deadlift.webp
+[1098/1755] Scraping: Landmine Single Arm Press
+  [?] Low-confidence choice (Score -450): landmine-single-arm-press.webp
+[1099/1755] Scraping: Landmine Single Leg Hip Thrust
+  [?] Low-confidence choice (Score -450): landmine-single-leg-hip-thrust.webp
+[1100/1755] Scraping: Landmine Single Leg Romanian Deadlift
+  [?] Low-confidence choice (Score -450): landmine-single-leg-romanian-deadlift.webp
+[1101/1755] Scraping: Landmine Squat and Press
+  [?] Low-confidence choice (Score -400): landmine-squat-and-press.gif
+[1102/1755] Scraping: Landmine Sumo Squat
+  [?] Low-confidence choice (Score -450): landmine-sumo-squat.webp
+[1103/1755] Scraping: Lateral Bound
+  [?] Low-confidence choice (Score -450): lateral-bound.webp
+[1104/1755] Scraping: Lateral Box Jump
+  [?] Low-confidence choice (Score -450): lateral-box-jump.webp
+[1105/1755] Scraping: Lateral Ladder Drill
+  [?] Low-confidence choice (Score -450): lateral-ladder-drill.webp
+[1106/1755] Scraping: Lateral Side Plank
+  [?] Low-confidence choice (Score -400): lateral-side-plank.gif
+[1107/1755] Scraping: Lateral Speed Step
+  [?] Low-confidence choice (Score -450): lateral-speed-step.webp
+[1108/1755] Scraping: Lateral Step Up
+  [?] Low-confidence choice (Score -450): lateral-step-up.webp
+[1109/1755] Scraping: Lean Forward Stretch
+  [?] Low-confidence choice (Score -450): lean-forward-stretch.webp
+[1110/1755] Scraping: Lean Planche
+  [?] Low-confidence choice (Score -450): lean-planche.webp
+[1111/1755] Scraping: Leg Extension Plank
+  [?] Low-confidence choice (Score -450): leg-extension-plank.webp
+[1112/1755] Scraping: Leg Pull
+  [?] Low-confidence choice (Score -400): leg-pull.gif
+[1113/1755] Scraping: Leg Raise Hip Lift
+  [?] Low-confidence choice (Score -400): leg-raise-hip-lift.gif
+[1114/1755] Scraping: Leg Up Hamstring Stretch
+  [?] Low-confidence choice (Score -400): leg-up-hamstring-stretch.gif
+[1115/1755] Scraping: Leg Workouts for Skiing
+  [?] Low-confidence choice (Score -490): leg-workouts-for-skiing-1.png
+[1116/1755] Scraping: Leg Workouts for Soccer Players
+  [?] Low-confidence choice (Score -465): leg-workouts-for-soccer-players.jpg
+[1117/1755] Scraping: Lever Back Extension
+  [?] Low-confidence choice (Score -450): lever-back-extension.webp
+[1118/1755] Scraping: Lever Belt Squat
+  [?] Low-confidence choice (Score -400): lever-belt-squat.gif
+[1119/1755] Scraping: Lever Bicep Curl
+  [?] Low-confidence choice (Score -450): lever-bicep-curl.webp
+[1120/1755] Scraping: Lever Chair Squat
+  [?] Low-confidence choice (Score -450): lever-chair-squat.webp
+[1121/1755] Scraping: Lever Chest Press
+  [?] Low-confidence choice (Score -450): lever-chest-press.webp
+[1122/1755] Scraping: Lever Decline Chest Press
+  [?] Low-confidence choice (Score -450): lever-decline-chest-press.webp
+[1123/1755] Scraping: Lever Donkey Calf Raise
+  [?] Low-confidence choice (Score -450): lever-donkey-calf-raise.webp
+[1124/1755] Scraping: Lever Front Pulldown
+  [?] Low-confidence choice (Score -450): lever-front-pulldown.webp
+[1125/1755] Scraping: Lever Incline Chest Press
+  [?] Low-confidence choice (Score -400): lever-incline-chest-press.gif
+[1126/1755] Scraping: Lever Incline Fly
+  [?] Low-confidence choice (Score -450): lever-incline-fly.webp
+[1127/1755] Scraping: Lever Lateral Raise
+  [?] Low-confidence choice (Score -450): lever-lateral-raise.webp
+[1128/1755] Scraping: Lever Leg Extension
+  [Error] Request failed for https://liftmanual.com/lever-leg-extension/: HTTPSConnectionPool(host='liftmanual.com', port=443): Read timed out. (read timeout=15)
+[1130/1755] Scraping: Lever Lying Leg Curl
+  [?] Low-confidence choice (Score -450): lever-lying-leg-curl.webp
+[1131/1755] Scraping: Lever Pec Deck Fly
+  [?] Low-confidence choice (Score -450): lever-pec-deck-fly.webp
+[1132/1755] Scraping: Lever Preacher Curl
+  [?] Low-confidence choice (Score -450): lever-preacher-curl.webp
+[1133/1755] Scraping: Lever Seated Calf Press
+  [?] Low-confidence choice (Score -400): lever-seated-calf-press.gif
+[1134/1755] Scraping: Lever Seated Crunch
+  [?] Low-confidence choice (Score -400): lever-seated-crunch.gif
+[1135/1755] Scraping: Lever Seated Fly
+  [?] Low-confidence choice (Score -450): lever-seated-fly.webp
+[1136/1755] Scraping: Lever Seated Hip Abduction
+  [?] Low-confidence choice (Score -450): lever-seated-hip-abduction.webp
+[1137/1755] Scraping: Lever Seated Hip Adduction
+  [?] Low-confidence choice (Score -450): lever-seated-hip-adduction.webp
+[1138/1755] Scraping: Lever Seated Leg Curl
+  [?] Low-confidence choice (Score -450): lever-seated-leg-curl.webp
+[1139/1755] Scraping: Lever Seated Leg Press
+  [?] Low-confidence choice (Score -400): lever-seated-leg-press.gif
+[1140/1755] Scraping: Lever Seated Reverse Fly
+  [?] Low-confidence choice (Score -450): lever-seated-reverse-fly.webp
+[1141/1755] Scraping: Lever Seated Row
+  [?] Low-confidence choice (Score -450): lever-seated-row.webp
+[1142/1755] Scraping: Lever Seated Shoulder Press
+  [?] Low-confidence choice (Score -400): lever-seated-shoulder-press.gif
+[1143/1755] Scraping: Lever Standing Hip Extension
+  [?] Low-confidence choice (Score -450): lever-standing-hip-extension.webp
+[1144/1755] Scraping: Lever Triceps Extension
+  [?] Low-confidence choice (Score -450): lever-triceps-extension.webp
+[1145/1755] Scraping: Lever Twist
+  [?] Low-confidence choice (Score -450): lever-twist.webp
+[1146/1755] Scraping: Leverage Incline Chest Press
+  [?] Low-confidence choice (Score -450): leverage-incline-chest-press.webp
+[1147/1755] Scraping: Lizard Pose
+  [?] Low-confidence choice (Score -450): lizard-pose.webp
+[1148/1755] Scraping: London Bridge
+  [?] Low-confidence choice (Score -450): london-bridge.webp
+[1149/1755] Scraping: Long Arm Crunch
+  [?] Low-confidence choice (Score -450): long-arm-crunch.webp
+[1150/1755] Scraping: Lotus Yoga Pose Padmasana
+  [?] Low-confidence choice (Score -400): lotus-yoga-pose-padmasana.gif
+[1151/1755] Scraping: Low Jacks
+  [?] Low-confidence choice (Score -450): low-jacks.webp
+[1152/1755] Scraping: Low Lunge
+  [?] Low-confidence choice (Score -450): low-lunge.webp
+[1153/1755] Scraping: Lower Back Curl
+  [?] Low-confidence choice (Score -450): lower-back-curl.webp
+[1154/1755] Scraping: Lunge
+  [?] Low-confidence choice (Score -450): lunge.webp
+[1155/1755] Scraping: Lunge Push Up
+  [?] Low-confidence choice (Score -450): lunge-push-up.webp
+[1156/1755] Scraping: Lunge Stretch
+  [?] Low-confidence choice (Score -450): lunge-stretch.webp
+[1157/1755] Scraping: Lunge With Jump
+  [?] Low-confidence choice (Score -450): lunge-with-jump.webp
+[1158/1755] Scraping: Lunge With Leg Lift
+  [?] Low-confidence choice (Score -450): lunge-with-leg-lift.webp
+[1159/1755] Scraping: Lunge With Twist
+  [?] Low-confidence choice (Score -400): lunge-with-twist.gif
+[1160/1755] Scraping: Lying Abductor Stretch
+  [?] Low-confidence choice (Score -400): lying-abductor-stretch.gif
+[1161/1755] Scraping: Lying Around the World
+  [?] Low-confidence choice (Score -450): lying-around-the-world.webp
+[1162/1755] Scraping: Lying Back Extension
+  [?] Low-confidence choice (Score -450): lying-back-extension.webp
+[1163/1755] Scraping: Lying Calf Stretch
+  [?] Low-confidence choice (Score -450): lying-calf-stretch.webp
+[1164/1755] Scraping: Lying Chin Tucks
+  [?] Low-confidence choice (Score -450): lying-chin-tucks.webp
+[1165/1755] Scraping: Lying Crossover Stretch
+  [?] Low-confidence choice (Score -450): lying-crossover-stretch.webp
+[1166/1755] Scraping: Lying Elbow to Knee
+  [?] Low-confidence choice (Score -400): lying-elbow-to-knee.gif
+[1167/1755] Scraping: Lying Floor Hyperextension
+  [?] Low-confidence choice (Score -450): lying-floor-hyperextension.webp
+[1168/1755] Scraping: Lying Glute Squeeze
+  [?] Low-confidence choice (Score -450): lying-glute-squeeze.webp
+[1169/1755] Scraping: Lying Glute Stretch
+  [?] Low-confidence choice (Score -450): lying-glute-stretch.webp
+[1170/1755] Scraping: Lying Hip Flexor
+  [?] Low-confidence choice (Score -400): lying-hip-flexor.gif
+[1171/1755] Scraping: Lying Hip Flexor Stretch
+  [?] Low-confidence choice (Score -450): lying-hip-flexor-stretch.webp
+[1172/1755] Scraping: Lying Knee Roll Over Stretch
+  [?] Low-confidence choice (Score -400): lying-knee-roll-over-stretch.gif
+[1173/1755] Scraping: Lying Knee to Chest Stretch
+  [?] Low-confidence choice (Score -400): lying-knee-to-chest-stretch.gif
+[1174/1755] Scraping: Lying Lat Pulldown
+  [?] Low-confidence choice (Score -450): lying-lat-pulldown.webp
+[1175/1755] Scraping: Lying Leg Cross
+  [?] Low-confidence choice (Score -450): lying-leg-cross.webp
+[1176/1755] Scraping: Lying Leg Hip Raise
+  [?] Low-confidence choice (Score -450): lying-leg-hip-raise.webp
+[1177/1755] Scraping: Lying Leg Raise
+  [?] Low-confidence choice (Score -450): lying-leg-raise.webp
+[1178/1755] Scraping: Lying Leg Tuck Hip Stretch
+  [?] Low-confidence choice (Score -450): lying-leg-tuck-hip-stretch.webp
+[1179/1755] Scraping: Lying Lower Back Stretch
+  [?] Low-confidence choice (Score -450): lying-lower-back-stretch.webp
+[1180/1755] Scraping: Lying Rear Lateral Raise
+  [?] Low-confidence choice (Score -450): lying-rear-lateral-raise.webp
+[1181/1755] Scraping: Lying Scissor Kick
+  [?] Low-confidence choice (Score -450): lying-scissor-kick.webp
+[1182/1755] Scraping: Lying Single Leg Circle
+  [?] Low-confidence choice (Score -400): lying-single-leg-circle.gif
+[1183/1755] Scraping: Lying Single Leg Raise
+  [?] Low-confidence choice (Score -450): lying-single-leg-raise.webp
+[1184/1755] Scraping: Lying Toe Tap
+  [?] Low-confidence choice (Score -450): lying-toe-tap.webp
+[1185/1755] Scraping: Machine Inner Chest Press
+  [?] Low-confidence choice (Score -450): machine-inner-chest-press.webp
+[1186/1755] Scraping: Medicine Ball Backward Throw
+  [?] Low-confidence choice (Score -450): medicine-ball-backward-throw.webp
+[1187/1755] Scraping: Medicine Ball Catch and Overhead Throw
+  [?] Low-confidence choice (Score -450): medicine-ball-catch-and-overhead-throw.webp
+[1188/1755] Scraping: Medicine Ball Chest Pass
+  [?] Low-confidence choice (Score -450): medicine-ball-chest-pass.webp
+[1189/1755] Scraping: Medicine Ball Chest Pass Against Wall
+  [?] Low-confidence choice (Score -450): medicine-ball-chest-pass-against-wall.webp
+[1190/1755] Scraping: Medicine Ball Crunch
+  [?] Low-confidence choice (Score -450): medicine-ball-crunch.webp
+[1191/1755] Scraping: Medicine Ball Overhead Slam
+  [?] Low-confidence choice (Score -450): medicine-ball-overhead-slam.webp
+[1192/1755] Scraping: Medicine Ball Overhead Throw
+  [?] Low-confidence choice (Score -450): medicine-ball-overhead-throw.webp
+[1193/1755] Scraping: Medicine Ball Rotational Throw
+  [?] Low-confidence choice (Score -400): medicine-ball-rotational-throw.gif
+[1194/1755] Scraping: Medicine Ball Single Leg Deadlift
+  [?] Low-confidence choice (Score -400): medicine-ball-single-leg-deadlift.gif
+[1195/1755] Scraping: Medicine Ball Squat Jump
+  [?] Low-confidence choice (Score -450): medicine-ball-squat-jump.webp
+[1196/1755] Scraping: Medicine Ball Standing Overhead Throw
+  [?] Low-confidence choice (Score -450): medicine-ball-standing-overhead-throw.webp
+[1197/1755] Scraping: Medicine Ball Supine Chest Throw
+  [?] Low-confidence choice (Score -400): medicine-ball-supine-chest-throw.gif
+[1198/1755] Scraping: Middle Back Stretch
+  [?] Low-confidence choice (Score -450): middle-back-stretch.webp
+[1199/1755] Scraping: Mindful Breathing Meditation
+  [?] Low-confidence choice (Score -450): mindful-breathing-meditation.webp
+[1200/1755] Scraping: Mixed Grip Chin Up
+  [?] Low-confidence choice (Score -450): mixed-grip-chin-up.webp
+[1201/1755] Scraping: Modified Push Up to Forearms
+  [?] Low-confidence choice (Score -400): modified-push-up-to-forearms.gif
+[1202/1755] Scraping: Monster Walk
+  [?] Low-confidence choice (Score -450): monster-walk.webp
+[1203/1755] Scraping: Mountain Climber
+  [?] Low-confidence choice (Score -450): mountain-climber.webp
+[1204/1755] Scraping: Mountain Climber Jump
+  [?] Low-confidence choice (Score -450): mountain-climber-jump.webp
+[1205/1755] Scraping: Mountain Climber Lunge
+  [?] Low-confidence choice (Score -450): mountain-climber-lunge.webp
+[1206/1755] Scraping: Mountain Pose
+  [?] Low-confidence choice (Score -450): mountain-pose.webp
+[1207/1755] Scraping: Muscle Up
+  [?] Low-confidence choice (Score -450): muscle-up.webp
+[1208/1755] Scraping: Neck Bridge Prone
+  [?] Low-confidence choice (Score -450): neck-bridge-prone.webp
+[1209/1755] Scraping: Neck Circle Stretch
+  [?] Low-confidence choice (Score -450): neck-circle-stretch.webp
+[1210/1755] Scraping: Neck Extension Stretch
+  [?] Low-confidence choice (Score -400): neck-extension-stretch.gif
+[1211/1755] Scraping: Neck Extensor Stretch
+  [?] Low-confidence choice (Score -400): neck-extensor-stretch.gif
+[1212/1755] Scraping: Neck Flexor Stretch
+  [?] Low-confidence choice (Score -400): neck-flexor-stretch.gif
+[1213/1755] Scraping: Neck Side Stretch
+  [Error] Request failed for https://liftmanual.com/neck-side-stretch/: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))
+[1214/1755] Scraping: Negative Crunch
+  [?] Low-confidence choice (Score -450): negative-crunch.webp
+[1215/1755] Scraping: Negative Dragon Flag
+  [?] Low-confidence choice (Score -450): negative-dragon-flag.webp
+[1216/1755] Scraping: Negative Push-up
+  [?] Low-confidence choice (Score -450): negative-push-up.webp
+[1217/1755] Scraping: One Arm Against Wall
+  [?] Low-confidence choice (Score -450): one-arm-against-wall.webp
+[1218/1755] Scraping: One Arm Chin Up
+  [?] Low-confidence choice (Score -450): one-arm-chin-up.webp
+[1219/1755] Scraping: One Arm Dip
+  [?] Low-confidence choice (Score -450): one-arm-dip.webp
+[1220/1755] Scraping: One Arm Lat Stretch
+  [?] Low-confidence choice (Score -400): one-arm-lat-stretch.gif
+[1221/1755] Scraping: One Handed Hang
+  [?] Low-confidence choice (Score -450): one-handed-hang.webp
+[1222/1755] Scraping: One Leg Donkey Calf Raise
+  [?] Low-confidence choice (Score -450): one-leg-donkey-calf-raise.webp
+[1223/1755] Scraping: One Leg Quarter Squat
+  [?] Low-confidence choice (Score -400): one-leg-quarter-squat.gif
+[1224/1755] Scraping: One Leg Squat
+  [?] Low-confidence choice (Score -400): one-leg-squat.gif
+[1225/1755] Scraping: Open Book Stretch
+  [?] Low-confidence choice (Score -450): open-book-stretch.webp
+[1226/1755] Scraping: Otis Up
+  [?] Low-confidence choice (Score -450): otis-up.webp
+[1227/1755] Scraping: Outside Leg Kick Push Up
+  [?] Low-confidence choice (Score -450): outside-leg-kick-push-up.webp
+[1228/1755] Scraping: Overhead Clap
+  [?] Low-confidence choice (Score -450): overhead-clap.webp
+[1229/1755] Scraping: Overhead Triceps Stretch
+  [?] Low-confidence choice (Score -450): overhead-triceps-stretch.webp
+[1230/1755] Scraping: Partner Shuffle
+  [?] Low-confidence choice (Score -450): partner-shuffle.webp
+[1231/1755] Scraping: Pavanamuktasana Yoga Pose
+  [?] Low-confidence choice (Score -400): pavanamuktasana-yoga-pose.gif
+[1232/1755] Scraping: Pelvic Tilt
+  [?] Low-confidence choice (Score -450): pelvic-tilt.webp
+[1233/1755] Scraping: Pelvic Tilt Into Bridge
+  [?] Low-confidence choice (Score -400): pelvic-tilt-into-bridge.gif
+[1234/1755] Scraping: Peroneals Stretch
+  [?] Low-confidence choice (Score -450): peroneals-stretch.webp
+[1235/1755] Scraping: Pigeon Hip Stretch
+  [?] Low-confidence choice (Score -400): pigeon-hip-stretch.gif
+[1236/1755] Scraping: Pike Push Up
+  [?] Low-confidence choice (Score -450): pike-push-up.webp
+[1237/1755] Scraping: Pike to Cobra
+  [?] Low-confidence choice (Score -400): pike-to-cobra.gif
+[1238/1755] Scraping: Pike to Cobra Push-up
+  [?] Low-confidence choice (Score -450): pike-to-cobra-push-up.webp
+[1239/1755] Scraping: Pistol Squat to Box
+  [?] Low-confidence choice (Score -400): pistol-squat-to-box.gif
+[1240/1755] Scraping: Plank Arm Lifts
+  [?] Low-confidence choice (Score -400): plank-arm-lifts.gif
+[1241/1755] Scraping: Plank Jack
+  [?] Low-confidence choice (Score -450): plank-jack.webp
+[1242/1755] Scraping: Plank Jump
+  [?] Low-confidence choice (Score -400): plank-jump.gif
+[1243/1755] Scraping: Plank Lateral Raise
+  [?] Low-confidence choice (Score -450): plank-lateral-raise.webp
+[1244/1755] Scraping: Plank Push-up Row
+  [?] Low-confidence choice (Score -400): plank-push-up-row.gif
+[1245/1755] Scraping: Plank Walk-up
+  [?] Low-confidence choice (Score -400): plank-walk-up.gif
+[1246/1755] Scraping: Plank on Hands
+  [?] Low-confidence choice (Score -450): plank-on-hands.webp
+[1247/1755] Scraping: Plantar Flexion Stretch
+  [?] Low-confidence choice (Score -400): plantar-flexion-stretch.gif
+[1248/1755] Scraping: Plate Hyperextension
+  [?] Low-confidence choice (Score -450): plate-hyperextension.webp
+[1249/1755] Scraping: Plate Pinch
+  [?] Low-confidence choice (Score -450): plate-pinch.webp
+[1250/1755] Scraping: Plow Yoga Pose
+  [?] Low-confidence choice (Score -400): plow-yoga-pose.gif
+[1251/1755] Scraping: Plyo Jacks
+  [?] Low-confidence choice (Score -450): plyo-jacks.webp
+[1252/1755] Scraping: Plyo Push Up
+  [?] Low-confidence choice (Score -450): plyo-push-up.webp
+[1253/1755] Scraping: Plyometric Agility Drill
+  [?] Low-confidence choice (Score -450): plyometric-agility-drill.webp
+[1254/1755] Scraping: Posterior Tibialis Stretch
+  [?] Low-confidence choice (Score -450): posterior-tibialis-stretch.webp
+[1255/1755] Scraping: Potty Squat
+  [?] Low-confidence choice (Score -450): potty-squat.webp
+[1256/1755] Scraping: Power Clean
+  [?] Low-confidence choice (Score -450): power-clean.webp
+[1257/1755] Scraping: Power Push Aways
+  [?] Low-confidence choice (Score -450): power-push-aways.webp
+[1258/1755] Scraping: Power Sled Push
+  [?] Low-confidence choice (Score -400): power-sled-push.gif
+[1259/1755] Scraping: Prancing
+  [?] Low-confidence choice (Score -450): prancing.webp
+[1260/1755] Scraping: Prayer Squat Yoga Pose
+  [?] Low-confidence choice (Score -450): prayer-squat-yoga-pose.webp
+[1261/1755] Scraping: Press Under
+  [?] Low-confidence choice (Score -450): press-under.webp
+[1262/1755] Scraping: Pretzel Stretch
+  [?] Low-confidence choice (Score -450): pretzel-stretch.webp
+[1263/1755] Scraping: Prisoner Get-up
+  [?] Low-confidence choice (Score -450): prisoner-get-up.webp
+[1264/1755] Scraping: Prisoner Jump Squat
+  [?] Low-confidence choice (Score -450): prisoner-jump-squat.webp
+[1265/1755] Scraping: Prisoner Squat
+  [?] Low-confidence choice (Score -400): prisoner-squat.gif
+[1266/1755] Scraping: Privacy Policy
+  [?] Low-confidence choice (Score -1000): Lift-Manual.png
+[1267/1755] Scraping: Prone Cervical Extension
+  [?] Low-confidence choice (Score -450): prone-cervical-extension.webp
+[1268/1755] Scraping: Prone Single Arm Trap Raise
+  [?] Low-confidence choice (Score -400): prone-single-arm-trap-raise.gif
+[1269/1755] Scraping: Prone Y Raise
+  [?] Low-confidence choice (Score -450): prone-y-raise.webp
+[1270/1755] Scraping: Pseudo Planche Push-up
+  [?] Low-confidence choice (Score -450): pseudo-planche-push-up.webp
+[1271/1755] Scraping: Pull Up
+  [?] Low-confidence choice (Score -450): pull-up.webp
+[1272/1755] Scraping: Pulse Row
+  [?] Low-confidence choice (Score -450): pulse-row.webp
+[1273/1755] Scraping: Pulse Up
+  [?] Low-confidence choice (Score -450): pulse-up.webp
+[1274/1755] Scraping: Puppy Pose
+  [?] Low-confidence choice (Score -450): puppy-pose.webp
+[1275/1755] Scraping: Push Press
+  [?] Low-confidence choice (Score -450): push-press.webp
+[1276/1755] Scraping: Push Up Medicine Ball
+  [?] Low-confidence choice (Score -450): push-up-medicine-ball.webp
+[1277/1755] Scraping: Push Up on Bosu Ball
+  [?] Low-confidence choice (Score -450): push-up-on-bosu-ball.webp
+[1278/1755] Scraping: Push Up to Side Plank
+  [?] Low-confidence choice (Score -450): push-up-to-side-plank.webp
+[1279/1755] Scraping: Push Ups
+  [?] Low-confidence choice (Score -765): push-up-w.jpg
+[1280/1755] Scraping: Push With Chair
+  [?] Low-confidence choice (Score -450): push-with-chair.webp
+[1281/1755] Scraping: Push to Run
+  [?] Low-confidence choice (Score -450): push-to-run.webp
+[1282/1755] Scraping: Push-up Plus
+  [?] Low-confidence choice (Score -450): push-up-plus.webp
+[1283/1755] Scraping: Pvc External Rotation
+  [?] Low-confidence choice (Score -450): pvc-external-rotation.webp
+[1284/1755] Scraping: Pvc Front Rack Stretch
+  [?] Low-confidence choice (Score -450): pvc-front-rack-stretch.webp
+[1285/1755] Scraping: Pvc Good Morning
+  [?] Low-confidence choice (Score -450): pvc-good-morning.webp
+[1286/1755] Scraping: Pvc Hip Hinge
+  [?] Low-confidence choice (Score -450): pvc-hip-hinge.webp
+[1287/1755] Scraping: Pvc Overhead Squat
+  [?] Low-confidence choice (Score -450): pvc-overhead-squat.webp
+[1288/1755] Scraping: Pvc Pass Through
+  [?] Low-confidence choice (Score -450): pvc-pass-through.webp
+[1289/1755] Scraping: Pyramid Pose
+  [?] Low-confidence choice (Score -450): pyramid-pose.webp
+[1290/1755] Scraping: Quadriceps Stretch
+  [?] Low-confidence choice (Score -450): quadriceps-stretch.webp
+[1291/1755] Scraping: Quadruped Leg Curl
+  [?] Low-confidence choice (Score -450): quadruped-leg-curl.webp
+[1292/1755] Scraping: Quick Feet
+  [?] Low-confidence choice (Score -400): quick-feet.gif
+[1293/1755] Scraping: Reaching Up Shoulder Stretch
+  [?] Low-confidence choice (Score -400): reaching-up-shoulder-stretch.gif
+[1294/1755] Scraping: Reaching Upper Back Stretch
+  [?] Low-confidence choice (Score -400): reaching-upper-back-stretch.gif
+[1295/1755] Scraping: Rear Decline Bridge
+  [?] Low-confidence choice (Score -450): rear-decline-bridge.webp
+[1296/1755] Scraping: Rear Deltoid Stretch
+  [?] Low-confidence choice (Score -450): rear-deltoid-stretch.webp
+[1297/1755] Scraping: Rear Pull Up
+  [?] Low-confidence choice (Score -450): rear-pull-up.webp
+[1298/1755] Scraping: Recumbent Hip External Rotator and Hip Extensor Stretch
+  [?] Low-confidence choice (Score -400): recumbent-hip-external-rotator-and-hip-extensor-stretch.gif
+[1299/1755] Scraping: Resistance Band Bent Over Rear Delt Fly
+  [?] Low-confidence choice (Score -450): resistance-band-bent-over-rear-delt-fly.webp
+[1300/1755] Scraping: Resistance Band Bent Over Row
+  [?] Low-confidence choice (Score -450): resistance-band-bent-over-row.webp
+[1301/1755] Scraping: Resistance Band Bird Dog
+  [?] Low-confidence choice (Score -450): resistance-band-bird-dog.webp
+[1302/1755] Scraping: Resistance Band Calf Raise
+  [?] Low-confidence choice (Score -400): resistance-band-calf-raise.gif
+[1303/1755] Scraping: Resistance Band Clam
+  [?] Low-confidence choice (Score -450): resistance-band-clam.webp
+[1304/1755] Scraping: Resistance Band Duck Walk
+  [?] Low-confidence choice (Score -400): resistance-band-duck-walk.gif
+[1305/1755] Scraping: Resistance Band External Rotation
+  [?] Low-confidence choice (Score -400): resistance-band-external-rotation.gif
+[1306/1755] Scraping: Resistance Band Glute Bridge
+  [?] Low-confidence choice (Score -400): resistance-band-glute-bridge.gif
+[1307/1755] Scraping: Resistance Band Hammer Curl
+  [?] Low-confidence choice (Score -450): resistance-band-hammer-curl.webp
+[1308/1755] Scraping: Resistance Band Hip Thrust
+  [?] Low-confidence choice (Score -400): resistance-band-hip-thrust.gif
+[1309/1755] Scraping: Resistance Band Hip Thrusts
+  [?] Low-confidence choice (Score -450): resistance-band-hip-thrusts.webp
+[1310/1755] Scraping: Resistance Band Inverted Row
+  [?] Low-confidence choice (Score -450): resistance-band-inverted-row.webp
+[1311/1755] Scraping: Resistance Band Lateral Walk
+  [?] Low-confidence choice (Score -400): resistance-band-lateral-walk.gif
+[1312/1755] Scraping: Resistance Band Leg Curl
+  [?] Low-confidence choice (Score -450): resistance-band-leg-curl.webp
+[1313/1755] Scraping: Resistance Band Leg Extension
+  [?] Low-confidence choice (Score -450): resistance-band-leg-extension.webp
+[1314/1755] Scraping: Resistance Band Leg Lift
+  [?] Low-confidence choice (Score -400): resistance-band-leg-lift.gif
+[1315/1755] Scraping: Resistance Band Lunge
+  [?] Low-confidence choice (Score -400): resistance-band-lunge.gif
+[1316/1755] Scraping: Resistance Band Overhead Squat
+  [?] Low-confidence choice (Score -450): resistance-band-overhead-squat.webp
+[1317/1755] Scraping: Resistance Band Pull Apart
+  [?] Low-confidence choice (Score -450): resistance-band-pull-apart.webp
+[1318/1755] Scraping: Resistance Band Pull Through
+  [?] Low-confidence choice (Score -450): resistance-band-pull-through.webp
+[1319/1755] Scraping: Resistance Band Punch
+  [?] Low-confidence choice (Score -450): resistance-band-punch.webp
+[1320/1755] Scraping: Resistance Band Push-up
+  [?] Low-confidence choice (Score -450): resistance-band-push-up.webp
+[1321/1755] Scraping: Resistance Band Rear Delt Row
+  [?] Low-confidence choice (Score -450): resistance-band-rear-delt-row.webp
+[1322/1755] Scraping: Resistance Band Rear Fly
+  [?] Low-confidence choice (Score -450): resistance-band-rear-fly.webp
+[1323/1755] Scraping: Resistance Band Reverse Crunch
+  [?] Low-confidence choice (Score -450): resistance-band-reverse-crunch.webp
+[1324/1755] Scraping: Resistance Band Reverse Hyperextension
+  [?] Low-confidence choice (Score -400): resistance-band-reverse-hyperextension.gif
+[1325/1755] Scraping: Resistance Band Seated Calf Stretch
+  [?] Low-confidence choice (Score -450): resistance-band-seated-calf-stretch.webp
+[1326/1755] Scraping: Resistance Band Seated Hip Abduction
+  [?] Low-confidence choice (Score -450): resistance-band-seated-hip-abduction.webp
+[1327/1755] Scraping: Resistance Band Seated Leg Curl
+  [?] Low-confidence choice (Score -450): resistance-band-seated-leg-curl.webp
+[1328/1755] Scraping: Resistance Band Seated Shoulder Press
+  [?] Low-confidence choice (Score -450): resistance-band-seated-shoulder-press.webp
+[1329/1755] Scraping: Resistance Band Shoulder Adduction
+  [?] Low-confidence choice (Score -450): resistance-band-shoulder-adduction.webp
+[1330/1755] Scraping: Resistance Band Side Plank
+  [?] Low-confidence choice (Score -400): resistance-band-side-plank.gif
+[1331/1755] Scraping: Resistance Band Side Walk
+  [?] Low-confidence choice (Score -400): resistance-band-side-walk.gif
+[1332/1755] Scraping: Resistance Band Split Squat
+  [?] Low-confidence choice (Score -450): resistance-band-split-squat.webp
+[1333/1755] Scraping: Resistance Band Squat
+  [?] Low-confidence choice (Score -450): resistance-band-squat.webp
+[1334/1755] Scraping: Resistance Band Standing Hip Abduction
+  [?] Low-confidence choice (Score -450): resistance-band-standing-hip-abduction.webp
+[1335/1755] Scraping: Resistance Band Triceps Pushdown
+  [?] Low-confidence choice (Score -450): resistance-band-triceps-pushdown.webp
+[1336/1755] Scraping: Resistance Band Walk
+  [?] Low-confidence choice (Score -400): resistance-band-walk.gif
+[1337/1755] Scraping: Reverse Chest Stretch
+  [?] Low-confidence choice (Score -400): reverse-chest-stretch.gif
+[1338/1755] Scraping: Reverse Crunch
+  [?] Low-confidence choice (Score -450): reverse-crunch.webp
+[1339/1755] Scraping: Reverse Crunch Kick
+  [?] Low-confidence choice (Score -450): reverse-crunch-kick.webp
+[1340/1755] Scraping: Reverse Crunch to Dead Bug
+  [?] Low-confidence choice (Score -450): reverse-crunch-to-dead-bug.webp
+[1341/1755] Scraping: Reverse Dip
+  [?] Low-confidence choice (Score -450): reverse-dip.webp
+[1342/1755] Scraping: Reverse Grip Machine Lat Pulldown
+  [?] Low-confidence choice (Score -450): reverse-grip-machine-lat-pulldown.webp
+[1343/1755] Scraping: Reverse Grip Pull Up
+  [?] Low-confidence choice (Score -450): reverse-grip-pull-up.webp
+[1344/1755] Scraping: Reverse Hyper on Flat Bench
+  [?] Low-confidence choice (Score -400): reverse-hyper-on-flat-bench.gif
+[1345/1755] Scraping: Reverse Leg Extension
+  [?] Low-confidence choice (Score -450): reverse-leg-extension.webp
+[1346/1755] Scraping: Reverse Plank
+  [?] Low-confidence choice (Score -450): reverse-plank.webp
+[1347/1755] Scraping: Reverse Plank With Leg Lift
+  [?] Low-confidence choice (Score -450): reverse-plank-with-leg-lift.webp
+[1348/1755] Scraping: Reverse Plank on Elbows
+  [?] Low-confidence choice (Score -450): reverse-plank-on-elbows.webp
+[1349/1755] Scraping: Reverse Push-up
+  [?] Low-confidence choice (Score -450): reverse-push-up.webp
+[1350/1755] Scraping: Reverse Shoulder Stretch
+  [?] Low-confidence choice (Score -400): reverse-shoulder-stretch.gif
+[1351/1755] Scraping: Reverse Warrior Pose
+  [?] Low-confidence choice (Score -450): reverse-warrior-pose.webp
+[1352/1755] Scraping: Revolved Chair
+  [?] Low-confidence choice (Score -450): revolved-chair.webp
+[1353/1755] Scraping: Revolved Head to Knee Pose
+  [?] Low-confidence choice (Score -450): revolved-head-to-knee-pose.webp
+[1354/1755] Scraping: Revolved Side Angle Pose
+  [?] Low-confidence choice (Score -450): revolved-side-angle-pose.webp
+[1355/1755] Scraping: Revolved Triangle Pose
+  [?] Low-confidence choice (Score -450): revolved-triangle-pose.webp
+[1356/1755] Scraping: Ring Chest Fly
+  [?] Low-confidence choice (Score -450): ring-chest-fly.webp
+[1357/1755] Scraping: Ring Dips
+  [?] Low-confidence choice (Score -400): ring-dips.gif
+[1358/1755] Scraping: Ring Leg Curl
+  [?] Low-confidence choice (Score -450): ring-leg-curl.webp
+[1359/1755] Scraping: Ring Reverse Fly
+  [?] Low-confidence choice (Score -450): ring-reverse-fly.webp
+[1360/1755] Scraping: Ring Rollout
+  [?] Low-confidence choice (Score -450): ring-rollout.webp
+[1361/1755] Scraping: Rocker With Open Legs
+  [?] Low-confidence choice (Score -400): rocker-with-open-legs.gif
+[1362/1755] Scraping: Rocket Jump
+  [?] Low-confidence choice (Score -400): rocket-jump.gif
+[1363/1755] Scraping: Rocking Ankle Stretch
+  [?] Low-confidence choice (Score -400): rocking-ankle-stretch.gif
+[1364/1755] Scraping: Rocking Frog Stretch
+  [?] Low-confidence choice (Score -400): rocking-frog-stretch.gif
+[1365/1755] Scraping: Roll Back Stretch
+  [?] Low-confidence choice (Score -400): roll-back-stretch.gif
+[1366/1755] Scraping: Roll Calves
+  [?] Low-confidence choice (Score -450): roll-calves.webp
+[1367/1755] Scraping: Roll Foot
+  [?] Low-confidence choice (Score -450): roll-foot.webp
+[1368/1755] Scraping: Roll Upper Back
+  [?] Low-confidence choice (Score -450): roll-upper-back.webp
+[1369/1755] Scraping: Rolling Bridge
+  [?] Low-confidence choice (Score -450): rolling-bridge.webp
+[1370/1755] Scraping: Rollover
+  [?] Low-confidence choice (Score -400): rollover.gif
+[1371/1755] Scraping: Roman Chair Sit Up
+  [?] Low-confidence choice (Score -450): roman-chair-sit-up.webp
+[1372/1755] Scraping: Rope Climb
+  [?] Low-confidence choice (Score -450): rope-climb.webp
+[1373/1755] Scraping: Rotate Push Up
+  [?] Low-confidence choice (Score -400): rotate-push-up.gif
+[1374/1755] Scraping: Rotating Neck Stretch
+  [?] Low-confidence choice (Score -400): rotating-neck-stretch.gif
+[1375/1755] Scraping: Rotating Stomach Stretch
+  [?] Low-confidence choice (Score -400): rotating-stomach-stretch.gif
+[1376/1755] Scraping: Rotational Jacks
+  [?] Low-confidence choice (Score -450): rotational-jacks.webp
+[1377/1755] Scraping: Rotational Push Up
+  [?] Low-confidence choice (Score -450): rotational-push-up.webp
+[1378/1755] Scraping: Rotator Cuff Stretch
+  [?] Low-confidence choice (Score -400): rotator-cuff-stretch.gif
+[1379/1755] Scraping: Rounded Back Extension
+  [?] Low-confidence choice (Score -450): rounded-back-extension.webp
+[1380/1755] Scraping: Run
+  [?] Low-confidence choice (Score -450): run.webp
+[1381/1755] Scraping: Run and Hop
+  [?] Low-confidence choice (Score -450): run-and-hop.webp
+[1382/1755] Scraping: Run on Treadmill
+  [?] Low-confidence choice (Score -400): run-on-treadmill.gif
+[1383/1755] Scraping: Runners Stretch
+  [?] Low-confidence choice (Score -450): runners-stretch.webp
+[1384/1755] Scraping: Russian Twist
+  [?] Low-confidence choice (Score -450): russian-twist.webp
+[1385/1755] Scraping: Safety Bar Front Squat
+  [?] Low-confidence choice (Score -450): safety-bar-front-squat.webp
+[1386/1755] Scraping: Safety Bar Good Morning
+  [?] Low-confidence choice (Score -450): safety-bar-good-morning.webp
+[1387/1755] Scraping: Scapula Dips
+  [?] Low-confidence choice (Score -450): scapula-dips.webp
+[1388/1755] Scraping: Scapula Elevation Depression
+  [?] Low-confidence choice (Score -450): scapula-elevation-depression.webp
+[1389/1755] Scraping: Scapula Push-up
+  [?] Low-confidence choice (Score -450): scapula-push-up.webp
+[1390/1755] Scraping: Scapula Retraction Protraction
+  [?] Low-confidence choice (Score -450): scapula-retraction-protraction.webp
+[1391/1755] Scraping: Scapular Pull Up
+  [?] Low-confidence choice (Score -450): scapular-pull-up.webp
+[1392/1755] Scraping: Scissor Jumps
+  [?] Low-confidence choice (Score -450): scissor-jumps.webp
+[1393/1755] Scraping: Scorpion Stretch
+  [?] Low-confidence choice (Score -450): scorpion-stretch.webp
+[1394/1755] Scraping: Seal Push Up
+  [?] Low-confidence choice (Score -400): seal-push-up.gif
+[1395/1755] Scraping: Seated Ankle Stretch
+  [?] Low-confidence choice (Score -400): seated-ankle-stretch.gif
+[1396/1755] Scraping: Seated Ballerina
+  [?] Low-confidence choice (Score -400): seated-ballerina.gif
+[1397/1755] Scraping: Seated Calf Stretch
+  [?] Low-confidence choice (Score -450): seated-calf-stretch.webp
+[1398/1755] Scraping: Seated Chin Tuck
+  [?] Low-confidence choice (Score -450): seated-chin-tuck.webp
+[1399/1755] Scraping: Seated Chin Up
+  [?] Low-confidence choice (Score -450): seated-chin-up.webp
+[1400/1755] Scraping: Seated Flutter Kick
+  [?] Low-confidence choice (Score -450): seated-flutter-kick.webp
+[1401/1755] Scraping: Seated Glute Stretch
+  [?] Low-confidence choice (Score -400): seated-glute-stretch.gif
+[1402/1755] Scraping: Seated Groin Stretch
+  [?] Low-confidence choice (Score -450): seated-groin-stretch.webp
+[1403/1755] Scraping: Seated Knee Flexor Stretch
+  [?] Low-confidence choice (Score -400): seated-knee-flexor-stretch.gif
+[1404/1755] Scraping: Seated Leg Raise
+  [?] Low-confidence choice (Score -450): seated-leg-raise.webp
+[1405/1755] Scraping: Seated Lower Back Stretch
+  [?] Low-confidence choice (Score -450): seated-lower-back-stretch.webp
+[1406/1755] Scraping: Seated Neck Stretch
+  [?] Low-confidence choice (Score -450): seated-neck-stretch.webp
+[1407/1755] Scraping: Seated Piriformis Stretch
+  [?] Low-confidence choice (Score -400): seated-piriformis-stretch.gif
+[1408/1755] Scraping: Seated Pull Up
+  [?] Low-confidence choice (Score -450): seated-pull-up.webp
+[1409/1755] Scraping: Seated Quadriceps Stretch
+  [?] Low-confidence choice (Score -400): seated-quadriceps-stretch.gif
+[1410/1755] Scraping: Seated Rotation Stretch
+  [?] Low-confidence choice (Score -450): seated-rotation-stretch.webp
+[1411/1755] Scraping: Seated Single Leg Hamstring Stretch
+  [?] Low-confidence choice (Score -450): seated-single-leg-hamstring-stretch.webp
+[1412/1755] Scraping: Self Assisted Inverse Leg Curl
+  [?] Low-confidence choice (Score -450): self-assisted-inverse-leg-curl.webp
+[1413/1755] Scraping: Semi Squat Jump
+  [?] Low-confidence choice (Score -450): semi-squat-jump.webp
+[1414/1755] Scraping: Serratus Wall Slide
+  [?] Low-confidence choice (Score -450): serratus-wall-slide.webp
+[1415/1755] Scraping: Shin Box Switch
+  [?] Low-confidence choice (Score -450): shin-box-switch.webp
+[1416/1755] Scraping: Shoulder Backbend Stretch
+  [?] Low-confidence choice (Score -450): shoulder-backbend-stretch.webp
+[1417/1755] Scraping: Shoulder Bridge
+  [?] Low-confidence choice (Score -400): shoulder-bridge.gif
+[1418/1755] Scraping: Shoulder Circle
+  [?] Low-confidence choice (Score -450): shoulder-circle.webp
+[1419/1755] Scraping: Shoulder Stand Yoga Pose
+  [?] Low-confidence choice (Score -400): shoulder-stand-yoga-pose.gif
+[1420/1755] Scraping: Shoulder Tap
+  [?] Low-confidence choice (Score -450): shoulder-tap.webp
+[1421/1755] Scraping: Shoulder Tap Push Up
+  [?] Low-confidence choice (Score -450): shoulder-tap-push-up.webp
+[1422/1755] Scraping: Shoulder Workouts for Baseball
+  [?] Low-confidence choice (Score -465): shoulder-workouts-for-baseball.jpg
+[1423/1755] Scraping: Shrimp Squat
+  [?] Low-confidence choice (Score -450): shrimp-squat.webp
+[1424/1755] Scraping: Shuffle
+  [?] Low-confidence choice (Score -450): shuffle.webp
+[1425/1755] Scraping: Side Bear Crawl
+  [?] Low-confidence choice (Score -450): side-bear-crawl.webp
+[1426/1755] Scraping: Side Bend
+  [?] Low-confidence choice (Score -400): side-bend.gif
+[1427/1755] Scraping: Side Bridge
+  [?] Low-confidence choice (Score -450): side-bridge.webp
+[1428/1755] Scraping: Side Bridge Hip Abduction
+  [?] Low-confidence choice (Score -450): side-bridge-hip-abduction.webp
+[1429/1755] Scraping: Side Crunch
+  [?] Low-confidence choice (Score -450): side-crunch.webp
+[1430/1755] Scraping: Side Hip Abduction
+  [?] Low-confidence choice (Score -450): side-hip-abduction.webp
+[1431/1755] Scraping: Side Kick
+  [?] Low-confidence choice (Score -400): side-kick.gif
+[1432/1755] Scraping: Side Kick Kneeling
+  [?] Low-confidence choice (Score -400): side-kick-kneeling.gif
+[1433/1755] Scraping: Side Lat Stretch
+  [?] Low-confidence choice (Score -400): side-lat-stretch.gif
+[1434/1755] Scraping: Side Lunge
+  [?] Low-confidence choice (Score -400): side-lunge.gif
+[1435/1755] Scraping: Side Lunge Adductor Stretch
+  [?] Low-confidence choice (Score -400): side-lunge-adductor-stretch.gif
+[1436/1755] Scraping: Side Lunge Stretch
+  [?] Low-confidence choice (Score -450): side-lunge-stretch.webp
+[1437/1755] Scraping: Side Lying Clam
+  [?] Low-confidence choice (Score -400): side-lying-clam.gif
+[1438/1755] Scraping: Side Lying Floor Stretch
+  [?] Low-confidence choice (Score -450): side-lying-floor-stretch.webp
+[1439/1755] Scraping: Side Lying Hip Adduction
+  [?] Low-confidence choice (Score -450): side-lying-hip-adduction.webp
+[1440/1755] Scraping: Side Lying Leg Raise
+  [?] Low-confidence choice (Score -450): side-lying-leg-raise.webp
+[1441/1755] Scraping: Side Lying Scissors
+  [?] Low-confidence choice (Score -450): side-lying-scissors.webp
+[1442/1755] Scraping: Side Neck Stretch
+  [?] Low-confidence choice (Score -450): side-neck-stretch.webp
+[1443/1755] Scraping: Side Plank
+  [?] Low-confidence choice (Score -450): side-plank.webp
+[1444/1755] Scraping: Side Plank Hip Adduction
+  [?] Low-confidence choice (Score -400): side-plank-hip-adduction.gif
+[1445/1755] Scraping: Side Plank Leg Lift
+  [?] Low-confidence choice (Score -450): side-plank-leg-lift.webp
+[1446/1755] Scraping: Side Plank Leg Raise
+  [?] Low-confidence choice (Score -450): side-plank-leg-raise.webp
+[1447/1755] Scraping: Side Plank Oblique Crunch
+  [?] Low-confidence choice (Score -450): side-plank-oblique-crunch.webp
+[1448/1755] Scraping: Side Plank Pull
+  [?] Low-confidence choice (Score -450): side-plank-pull.webp
+[1449/1755] Scraping: Side Push Up
+  [?] Low-confidence choice (Score -450): side-push-up.webp
+[1450/1755] Scraping: Side Shuttle
+  [?] Low-confidence choice (Score -450): side-shuttle.webp
+[1451/1755] Scraping: Side Sit Up
+  [?] Low-confidence choice (Score -450): side-sit-up.webp
+[1452/1755] Scraping: Side Split
+  [?] Low-confidence choice (Score -450): side-split.webp
+[1453/1755] Scraping: Side Split Squat
+  [?] Low-confidence choice (Score -450): side-split-squat.webp
+[1454/1755] Scraping: Side Squat
+  [?] Low-confidence choice (Score -450): side-squat.webp
+[1455/1755] Scraping: Side Twist
+  [?] Low-confidence choice (Score -400): side-twist.gif
+[1456/1755] Scraping: Side Wrist Pull Stretch
+  [?] Low-confidence choice (Score -450): side-wrist-pull-stretch.webp
+[1457/1755] Scraping: Side to Side Box Shuffle
+  [?] Low-confidence choice (Score -400): side-to-side-box-shuffle.gif
+[1458/1755] Scraping: Side to Side Jump Rope
+  [?] Low-confidence choice (Score -450): side-to-side-jump-rope.webp
+[1459/1755] Scraping: Side to Side Leg Swings
+  [?] Low-confidence choice (Score -450): side-to-side-leg-swings.webp
+[1461/1755] Scraping: Side-to-side Toe Touch
+  [?] Low-confidence choice (Score -450): side-to-side-toe-touch.webp
+[1462/1755] Scraping: Single Arm Overhead Dumbbell Squat
+  [?] Low-confidence choice (Score -450): single-arm-overhead-dumbbell-squat.webp
+[1463/1755] Scraping: Single Arm Push Up
+  [?] Low-confidence choice (Score -450): single-arm-push-up.webp
+[1464/1755] Scraping: Single Leg Bench Squat
+  [?] Low-confidence choice (Score -450): single-leg-bench-squat.webp
+[1465/1755] Scraping: Single Leg Box Jump
+  [?] Low-confidence choice (Score -450): single-leg-box-jump.webp
+[1466/1755] Scraping: Single Leg Bridge
+  [?] Low-confidence choice (Score -450): single-leg-bridge.webp
+[1467/1755] Scraping: Single Leg Butt Kick
+  [?] Low-confidence choice (Score -400): single-leg-butt-kick.gif
+[1468/1755] Scraping: Single Leg Calf Raise Off Step
+  [?] Low-confidence choice (Score -450): single-leg-calf-raise-off-step.webp
+[1469/1755] Scraping: Single Leg Heel Touch Squat
+  [?] Low-confidence choice (Score -450): single-leg-heel-touch-squat.webp
+[1470/1755] Scraping: Single Leg Hip Thrusts
+  [?] Low-confidence choice (Score -400): single-leg-hip-thrusts.gif
+[1471/1755] Scraping: Single Leg Hopping
+  [?] Low-confidence choice (Score -450): single-leg-hopping.webp
+[1472/1755] Scraping: Single Leg Push Off
+  [?] Low-confidence choice (Score -400): single-leg-push-off.gif
+[1473/1755] Scraping: Single Leg Squat With Support
+  [?] Low-confidence choice (Score -400): single-leg-squat-with-support.gif
+[1474/1755] Scraping: Single Leg Stand
+  [?] Low-confidence choice (Score -450): single-leg-stand.webp
+[1475/1755] Scraping: Single Leg Step Up
+  [?] Low-confidence choice (Score -450): single-leg-step-up.webp
+[1476/1755] Scraping: Single Leg Stride Jump
+  [?] Low-confidence choice (Score -400): single-leg-stride-jump.gif
+[1477/1755] Scraping: Single Leg Vertical Jump
+  [?] Low-confidence choice (Score -450): single-leg-vertical-jump.webp
+[1478/1755] Scraping: Single Straight Leg Stretch
+  [?] Low-confidence choice (Score -450): single-straight-leg-stretch.webp
+[1479/1755] Scraping: Sissy Squat Bodyweight
+  [?] Low-confidence choice (Score -400): sissy-squat-bodyweight.gif
+[1480/1755] Scraping: Sit Squat
+  [?] Low-confidence choice (Score -400): sit-squat.gif
+[1481/1755] Scraping: Sit Up
+  [?] Low-confidence choice (Score -450): sit-up.webp
+[1482/1755] Scraping: Sitting Wide Leg Adductor Stretch
+  [?] Low-confidence choice (Score -400): sitting-wide-leg-adductor-stretch.gif
+[1483/1755] Scraping: Skater
+  [?] Low-confidence choice (Score -450): skater.webp
+[1484/1755] Scraping: Skater Hops
+  [?] Low-confidence choice (Score -450): skater-hops.webp
+[1485/1755] Scraping: Skater Squat
+  [?] Low-confidence choice (Score -450): skater-squat.webp
+[1486/1755] Scraping: Ski Ergometer
+  [?] Low-confidence choice (Score -400): ski-ergometer.gif
+[1487/1755] Scraping: Ski Step
+  [?] Low-confidence choice (Score -450): ski-step.webp
+[1488/1755] Scraping: Skin the Cat
+  [?] Low-confidence choice (Score -450): skin-the-cat.webp
+[1489/1755] Scraping: Skip Jump Rope
+  [?] Low-confidence choice (Score -450): skip-jump-rope.webp
+[1490/1755] Scraping: Skips
+  [?] Low-confidence choice (Score -450): skips.webp
+[1491/1755] Scraping: Sled 45 Leg Press
+  [?] Low-confidence choice (Score -400): sled-45-leg-press.gif
+[1492/1755] Scraping: Sled Hack Squat
+  [?] Low-confidence choice (Score -450): sled-hack-squat.webp
+[1493/1755] Scraping: Sledge Hammer
+  [?] Low-confidence choice (Score -400): sledge-hammer.gif
+[1494/1755] Scraping: Smith Behind Neck Press
+  [?] Low-confidence choice (Score -450): smith-behind-neck-press.webp
+[1495/1755] Scraping: Smith Bench Press
+  [?] Low-confidence choice (Score -450): smith-bench-press.webp
+[1496/1755] Scraping: Smith Bent Over Row
+  [?] Low-confidence choice (Score -400): smith-bent-over-row.gif
+[1497/1755] Scraping: Smith Chair Squat
+  [?] Low-confidence choice (Score -450): smith-chair-squat.webp
+[1498/1755] Scraping: Smith Close Grip Bench Press
+  [?] Low-confidence choice (Score -450): smith-close-grip-bench-press.webp
+[1499/1755] Scraping: Smith Deadlift
+  [?] Low-confidence choice (Score -450): smith-deadlift.webp
+[1500/1755] Scraping: Smith Decline Bench Press
+  [?] Low-confidence choice (Score -450): smith-decline-bench-press.webp
+[1501/1755] Scraping: Smith Drag Curl
+  [?] Low-confidence choice (Score -450): smith-drag-curl.webp
+[1502/1755] Scraping: Smith Front Squat
+  [?] Low-confidence choice (Score -400): smith-front-squat.gif
+[1503/1755] Scraping: Smith Hack Squat
+  [?] Low-confidence choice (Score -450): smith-hack-squat.webp
+[1504/1755] Scraping: Smith Hex Press
+  [?] Low-confidence choice (Score -400): smith-hex-press.gif
+[1505/1755] Scraping: Smith Hip Thrust
+  [?] Low-confidence choice (Score -450): smith-hip-thrust.webp
+[1506/1755] Scraping: Smith Incline Bench Press
+  [?] Low-confidence choice (Score -450): smith-incline-bench-press.webp
+[1507/1755] Scraping: Smith Leg Press
+  [?] Low-confidence choice (Score -450): smith-leg-press.webp
+[1508/1755] Scraping: Smith Machine Bicep Curl
+  [?] Low-confidence choice (Score -400): smith-machine-bicep-curl.gif
+[1509/1755] Scraping: Smith Machine Incline Tricep Extension
+  [?] Low-confidence choice (Score -400): smith-machine-incline-tricep-extension.gif
+[1510/1755] Scraping: Smith Machine Workouts for Glutes
+  [?] Low-confidence choice (Score -490): smith-machine-workouts-for-glutes-1.png
+[1511/1755] Scraping: Smith Rack Pull
+  [?] Low-confidence choice (Score -450): smith-rack-pull.webp
+[1512/1755] Scraping: Smith Rear Delt Row
+  [?] Low-confidence choice (Score -400): smith-rear-delt-row.gif
+[1513/1755] Scraping: Smith Seated Calf Raise
+  [?] Low-confidence choice (Score -450): smith-seated-calf-raise.webp
+[1514/1755] Scraping: Smith Seated Shoulder Press
+  [?] Low-confidence choice (Score -450): smith-seated-shoulder-press.webp
+[1515/1755] Scraping: Smith Shoulder Press
+  [?] Low-confidence choice (Score -450): smith-shoulder-press.webp
+[1516/1755] Scraping: Smith Shrug
+  [?] Low-confidence choice (Score -450): smith-shrug.webp
+[1517/1755] Scraping: Smith Single Leg Split Squat
+  [?] Low-confidence choice (Score -450): smith-single-leg-split-squat.webp
+[1518/1755] Scraping: Smith Split Squat
+  [?] Low-confidence choice (Score -450): smith-split-squat.webp
+[1519/1755] Scraping: Smith Squat
+  [?] Low-confidence choice (Score -450): smith-squat.webp
+[1520/1755] Scraping: Smith Stiff Legged Deadlift
+  [?] Low-confidence choice (Score -400): smith-stiff-legged-deadlift.gif
+[1521/1755] Scraping: Smith Sumo Deadlift
+  [?] Low-confidence choice (Score -450): smith-sumo-deadlift.webp
+[1522/1755] Scraping: Smith Sumo Squat
+  [?] Low-confidence choice (Score -450): smith-sumo-squat.webp
+[1523/1755] Scraping: Smith Upright Row
+  [?] Low-confidence choice (Score -450): smith-upright-row.webp
+[1524/1755] Scraping: Snatch Pull
+  [?] Low-confidence choice (Score -450): snatch-pull.webp
+[1525/1755] Scraping: Spell Caster
+  [?] Low-confidence choice (Score -450): spell-caster.webp
+[1526/1755] Scraping: Sphinx
+  [?] Low-confidence choice (Score -450): sphinx.webp
+[1527/1755] Scraping: Spider Crawl Push Up
+  [?] Low-confidence choice (Score -450): spider-crawl-push-up.webp
+[1528/1755] Scraping: Spider Plank
+  [?] Low-confidence choice (Score -450): spider-plank.webp
+[1529/1755] Scraping: Spine Backbend Stretch
+  [?] Low-confidence choice (Score -450): spine-backbend-stretch.webp
+[1530/1755] Scraping: Spine Stretch
+  [?] Low-confidence choice (Score -450): spine-stretch.webp
+[1531/1755] Scraping: Spine Stretch Forward
+  [?] Low-confidence choice (Score -450): spine-stretch-forward.webp
+[1532/1755] Scraping: Spine Twist
+  [?] Low-confidence choice (Score -400): spine-twist.gif
+[1533/1755] Scraping: Split Jacks
+  [?] Low-confidence choice (Score -450): split-jacks.webp
+[1534/1755] Scraping: Split Squat
+  [?] Low-confidence choice (Score -450): split-squat.webp
+[1535/1755] Scraping: Split Squats
+  [?] Low-confidence choice (Score -400): split-squats.gif
+[1536/1755] Scraping: Sprint Workouts For Speed
+  [?] Low-confidence choice (Score -465): sprint-workouts-for-speed.jpg
+[1537/1755] Scraping: Sprinter Crunch
+  [?] Low-confidence choice (Score -450): sprinter-crunch.webp
+[1538/1755] Scraping: Square Hop
+  [?] Low-confidence choice (Score -450): square-hop.webp
+[1539/1755] Scraping: Squat
+  [?] Low-confidence choice (Score -450): squat.webp
+[1540/1755] Scraping: Squat Jacks
+  [?] Low-confidence choice (Score -450): squat-jacks.webp
+[1541/1755] Scraping: Squat Jerk
+  [?] Low-confidence choice (Score -450): squat-jerk.webp
+[1542/1755] Scraping: Squat Mobility
+  [?] Low-confidence choice (Score -400): squat-mobility.gif
+[1543/1755] Scraping: Squat Mobility Complex
+  [?] Low-confidence choice (Score -400): squat-mobility-complex.gif
+[1544/1755] Scraping: Squat Side Kick
+  [?] Low-confidence choice (Score -400): squat-side-kick.gif
+[1545/1755] Scraping: Squat Thrust
+  [?] Low-confidence choice (Score -450): squat-thrust.webp
+[1546/1755] Scraping: Squat Tip Toe
+  [?] Low-confidence choice (Score -450): squat-tip-toe.webp
+[1547/1755] Scraping: Squat Tuck Jump
+  [?] Low-confidence choice (Score -450): squat-tuck-jump.webp
+[1548/1755] Scraping: Squat on Bosu Ball
+  [?] Low-confidence choice (Score -400): squat-on-bosu-ball.gif
+[1549/1755] Scraping: Squat to Overhead Reach
+  [?] Low-confidence choice (Score -400): squat-to-overhead-reach.gif
+[1550/1755] Scraping: Squat to Overhead Reach With Twist
+  [?] Low-confidence choice (Score -400): squat-to-overhead-reach-with-twist.gif
+[1551/1755] Scraping: Stability Ball Rollout
+  [?] Low-confidence choice (Score -400): stability-ball-rollout.gif
+[1552/1755] Scraping: Stability Ball Single Leg Squat
+  [?] Low-confidence choice (Score -400): stability-ball-single-leg-squat.gif
+[1553/1755] Scraping: Stair Jump
+  [?] Low-confidence choice (Score -450): stair-jump.webp
+[1554/1755] Scraping: Stalder Press
+  [?] Low-confidence choice (Score -450): stalder-press.webp
+[1555/1755] Scraping: Stand Spread Leg Forward Fold
+  [?] Low-confidence choice (Score -450): stand-spread-leg-forward-fold.webp
+  [Error] Download failed for https://liftmanual.com/wp-content/uploads/2023/04/stand-spread-leg-forward-fold.webp: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))
+[1556/1755] Scraping: Standing Ab Twist
+  [?] Low-confidence choice (Score -450): standing-ab-twist.webp
+[1557/1755] Scraping: Standing Abdominal Vacuum
+  [?] Low-confidence choice (Score -450): standing-abdominal-vacuum.webp
+[1558/1755] Scraping: Standing Achilles Stretch
+  [?] Low-confidence choice (Score -400): standing-achilles-stretch.gif
+[1559/1755] Scraping: Standing Air Bike
+  [?] Low-confidence choice (Score -450): standing-air-bike.webp
+[1560/1755] Scraping: Standing Archer
+  [?] Low-confidence choice (Score -450): standing-archer.webp
+[1561/1755] Scraping: Standing Back Rotation Stretch
+  [?] Low-confidence choice (Score -450): standing-back-rotation-stretch.webp
+[1562/1755] Scraping: Standing Behind Neck Press
+  [?] Low-confidence choice (Score -450): standing-behind-neck-press.webp
+[1563/1755] Scraping: Standing Calf Raise
+  [?] Low-confidence choice (Score -450): standing-calf-raise.webp
+[1564/1755] Scraping: Standing Figure Four Pose
+  [?] Low-confidence choice (Score -450): standing-figure-four-pose.webp
+[1565/1755] Scraping: Standing Forward Bend Uttanasana
+  [?] Low-confidence choice (Score -400): standing-forward-bend-uttanasana.gif
+[1566/1755] Scraping: Standing Gastrocnemius Calf Stretch
+  [?] Low-confidence choice (Score -450): standing-gastrocnemius-calf-stretch.webp
+[1567/1755] Scraping: Standing Hamstring Stretch
+  [?] Low-confidence choice (Score -450): standing-hamstring-stretch.webp
+[1568/1755] Scraping: Standing High Leg Bent Knee Hamstring Stretch
+  [?] Low-confidence choice (Score -400): standing-high-leg-bent-knee-hamstring-stretch.gif
+[1569/1755] Scraping: Standing Hip Abduction
+  [?] Low-confidence choice (Score -450): standing-hip-abduction.webp
+[1570/1755] Scraping: Standing Hip Adduction Stretch
+  [?] Low-confidence choice (Score -400): standing-hip-adduction-stretch.gif
+[1571/1755] Scraping: Standing Hip Circle
+  [?] Low-confidence choice (Score -450): standing-hip-circle.webp
+[1572/1755] Scraping: Standing Hip Flexor Stretch
+  [?] Low-confidence choice (Score -400): standing-hip-flexor-stretch.gif
+[1573/1755] Scraping: Standing Iliotibial Stretch
+  [?] Low-confidence choice (Score -400): standing-iliotibial-stretch.gif
+[1574/1755] Scraping: Standing Knee to Chest Stretch
+  [?] Low-confidence choice (Score -400): standing-knee-to-chest-stretch.gif
+[1575/1755] Scraping: Standing Lateral Side Stretch
+  [?] Low-confidence choice (Score -400): standing-lateral-side-stretch.gif
+[1576/1755] Scraping: Standing Lateral Stretch
+  [?] Low-confidence choice (Score -450): standing-lateral-stretch.webp
+[1577/1755] Scraping: Standing Lean Back Stomach Stretch
+  [?] Low-confidence choice (Score -400): standing-lean-back-stomach-stretch.gif
+[1578/1755] Scraping: Standing Leg Circle
+  [?] Low-confidence choice (Score -450): standing-leg-circle.webp
+[1579/1755] Scraping: Standing Leg Cross Abductor Stretch
+  [?] Low-confidence choice (Score -400): standing-leg-cross-abductor-stretch.gif
+[1580/1755] Scraping: Standing Long Jump
+  [?] Low-confidence choice (Score -400): standing-long-jump.gif
+[1581/1755] Scraping: Standing Outer Hip Stretch
+  [?] Low-confidence choice (Score -400): standing-outer-hip-stretch.gif
+[1582/1755] Scraping: Standing Pelvic Tilt
+  [?] Low-confidence choice (Score -450): standing-pelvic-tilt.webp
+[1583/1755] Scraping: Standing Quadriceps Stretch
+  [?] Low-confidence choice (Score -450): standing-quadriceps-stretch.webp
+[1584/1755] Scraping: Standing Reverse Shoulder Stretch
+  [?] Low-confidence choice (Score -400): standing-reverse-shoulder-stretch.gif
+[1585/1755] Scraping: Standing Scissors
+  [?] Low-confidence choice (Score -450): standing-scissors.webp
+[1586/1755] Scraping: Standing Shin Stretch
+  [?] Low-confidence choice (Score -400): standing-shin-stretch.gif
+[1587/1755] Scraping: Standing Side Bend
+  [?] Low-confidence choice (Score -450): standing-side-bend.webp
+[1588/1755] Scraping: Standing Side Crunch
+  [?] Low-confidence choice (Score -450): standing-side-crunch.webp
+[1589/1755] Scraping: Standing Side Leg Raise
+  [?] Low-confidence choice (Score -450): standing-side-leg-raise.webp
+[1591/1755] Scraping: Standing Single Leg Curl
+  [?] Low-confidence choice (Score -450): standing-single-leg-curl.webp
+[1592/1755] Scraping: Standing T Raise
+  [?] Low-confidence choice (Score -450): standing-t-raise.webp
+[1593/1755] Scraping: Standing Toe Up Calf Stretch
+  [?] Low-confidence choice (Score -400): standing-toe-up-calf-stretch.gif
+[1594/1755] Scraping: Standing Upper Body Rotation
+  [?] Low-confidence choice (Score -450): standing-upper-body-rotation.webp
+[1595/1755] Scraping: Standing W Raise
+  [?] Low-confidence choice (Score -450): standing-w-raise.webp
+[1596/1755] Scraping: Standing Wheel Rollout
+  [?] Low-confidence choice (Score -450): standing-wheel-rollout.webp
+[1597/1755] Scraping: Standing Y Raise
+  [?] Low-confidence choice (Score -450): standing-y-raise.webp
+[1598/1755] Scraping: Star Jump
+  [?] Low-confidence choice (Score -450): star-jump.webp
+[1599/1755] Scraping: Static Lunge
+  [?] Low-confidence choice (Score -450): static-lunge.webp
+[1600/1755] Scraping: Step Up
+  [?] Low-confidence choice (Score -450): step-up.webp
+[1601/1755] Scraping: Step Up Crossover
+  [?] Low-confidence choice (Score -450): step-up-crossover.webp
+[1602/1755] Scraping: Step Up on Chair
+  [?] Low-confidence choice (Score -450): step-up-on-chair.webp
+[1603/1755] Scraping: Straddle Maltese
+  [?] Low-confidence choice (Score -450): straddle-maltese.webp
+[1604/1755] Scraping: Straddle Planche
+  [?] Low-confidence choice (Score -450): straddle-planche.webp
+[1605/1755] Scraping: Straight Angle Yoga Pose
+  [?] Low-confidence choice (Score -450): straight-angle-yoga-pose.webp
+[1606/1755] Scraping: Straight Leg Dead Bug
+  [?] Low-confidence choice (Score -450): straight-leg-dead-bug.webp
+[1607/1755] Scraping: Straight Leg Hip Bridge
+  [?] Low-confidence choice (Score -450): straight-leg-hip-bridge.webp
+[1608/1755] Scraping: Straight Leg Sit-up
+  [?] Low-confidence choice (Score -450): straight-leg-sit-up.webp
+[1609/1755] Scraping: Strongman Atlas Stones
+  [?] Low-confidence choice (Score -400): strongman-atlas-stones.gif
+[1610/1755] Scraping: Strongman Car Flip
+  [?] Low-confidence choice (Score -450): strongman-car-flip.webp
+[1611/1755] Scraping: Strongman Crucifix Hold
+  [?] Low-confidence choice (Score -400): strongman-crucifix-hold.gif
+[1612/1755] Scraping: Strongman Deadlift
+  [?] Low-confidence choice (Score -400): strongman-deadlift.gif
+[1613/1755] Scraping: Strongman Duck Walk
+  [?] Low-confidence choice (Score -400): strongman-duck-walk.gif
+[1616/1755] Scraping: Strongman Keg Toss
+  [?] Low-confidence choice (Score -450): strongman-keg-toss.webp
+[1617/1755] Scraping: Strongman Log Lift
+  [?] Low-confidence choice (Score -400): strongman-log-lift.gif
+[1618/1755] Scraping: Strongman Mas Wrestling
+  [?] Low-confidence choice (Score -400): strongman-mas-wrestling.gif
+[1619/1755] Scraping: Strongman Power Stairs
+  [?] Low-confidence choice (Score -400): strongman-power-stairs.gif
+[1620/1755] Scraping: Strongman Shield Carry
+  [?] Low-confidence choice (Score -400): strongman-shield-carry.gif
+[1621/1755] Scraping: Strongman Timber Carry
+  [?] Low-confidence choice (Score -400): strongman-timber-carry.gif
+[1622/1755] Scraping: Strongman Tire Flip
+  [?] Low-confidence choice (Score -400): strongman-tire-flip.gif
+[1623/1755] Scraping: Strongman Truck Pull
+  [?] Low-confidence choice (Score -400): strongman-truck-pull.gif
+[1624/1755] Scraping: Strongman Viking Press
+  [?] Low-confidence choice (Score -400): strongman-viking-press.gif
+[1625/1755] Scraping: Strongman Wheelbarrow
+  [?] Low-confidence choice (Score -400): strongman-wheelbarrow.gif
+[1626/1755] Scraping: Strongman Yoke Walk
+  [?] Low-confidence choice (Score -400): strongman-yoke-walk.gif
+[1627/1755] Scraping: Sumo Air Squat
+  [?] Low-confidence choice (Score -450): sumo-air-squat.webp
+[1628/1755] Scraping: Sumo Deadlift High Pull
+  [?] Low-confidence choice (Score -450): sumo-deadlift-high-pull.webp
+[1629/1755] Scraping: Sumo Squat
+  [?] Low-confidence choice (Score -450): sumo-squat.webp
+[1630/1755] Scraping: Sumo Squat Floor Touch
+  [?] Low-confidence choice (Score -450): sumo-squat-floor-touch.webp
+[1631/1755] Scraping: Sun Salutation
+  [?] Low-confidence choice (Score -400): sun-salutation-b.gif
+[1632/1755] Scraping: Superman
+  [?] Low-confidence choice (Score -450): superman-w.webp
+[1633/1755] Scraping: Superman Chest Stretch
+  [?] Low-confidence choice (Score -450): superman-chest-stretch.webp
+[1634/1755] Scraping: Superman Push Up
+  [?] Low-confidence choice (Score -450): superman-push-up.webp
+[1635/1755] Scraping: Superman Row
+  [?] Low-confidence choice (Score -450): superman-row.webp
+[1636/1755] Scraping: Supinated Grip Inverted Row
+  [?] Low-confidence choice (Score -450): supinated-grip-inverted-row.webp
+[1637/1755] Scraping: Supine Spinal Twist Yoga Pose
+  [?] Low-confidence choice (Score -400): supine-spinal-twist-yoga-pose.gif
+[1638/1755] Scraping: Supported Squat
+  [?] Low-confidence choice (Score -450): supported-squat.webp
+[1639/1755] Scraping: Suspended Push Up
+  [?] Low-confidence choice (Score -450): suspended-push-up.webp
+[1640/1755] Scraping: Suspended Reverse Crunch
+  [?] Low-confidence choice (Score -450): suspended-reverse-crunch.webp
+[1641/1755] Scraping: Suspended Row
+  [?] Low-confidence choice (Score -450): suspended-row.webp
+[1642/1755] Scraping: Suspended Split Squat
+  [?] Low-confidence choice (Score -450): suspended-split-squat.webp
+[1643/1755] Scraping: Suspender Fly
+  [?] Low-confidence choice (Score -450): suspender-fly.webp
+[1644/1755] Scraping: Suspension Chest Press
+  [?] Low-confidence choice (Score -450): suspension-chest-press.webp
+[1645/1755] Scraping: Suspension Fly
+  [?] Low-confidence choice (Score -450): suspension-fly.webp
+[1646/1755] Scraping: Svend Bench Press
+  [?] Low-confidence choice (Score -450): svend-bench-press.webp
+[1647/1755] Scraping: Swaying Palm Tree Yoga Pose
+  [?] Low-confidence choice (Score -450): swaying-palm-tree-yoga-pose.webp
+[1648/1755] Scraping: Swimmer
+  [?] Low-confidence choice (Score -400): swimmer.gif
+[1649/1755] Scraping: Swimmer Kicks
+  [?] Low-confidence choice (Score -450): swimmer-kicks.webp
+[1650/1755] Scraping: Swing 360
+  [?] Low-confidence choice (Score -450): swing-360.webp
+[1651/1755] Scraping: T Drill
+  [?] Low-confidence choice (Score -450): t-drill.webp
+[1652/1755] Scraping: Table Top Bridge
+  [?] Low-confidence choice (Score -450): table-top-bridge.webp
+[1653/1755] Scraping: The Eagle Yoga Pose
+  [?] Low-confidence choice (Score -450): the-eagle-yoga-pose.webp
+[1654/1755] Scraping: Thoracic Bridge
+  [?] Low-confidence choice (Score -450): thoracic-bridge.webp
+[1655/1755] Scraping: Three Bench Dip
+  [?] Low-confidence choice (Score -400): three-bench-dip.gif
+[1656/1755] Scraping: Thumb Stretch
+  [?] Low-confidence choice (Score -400): thumb-stretch.gif
+[1657/1755] Scraping: Tiger Curl Pose
+  [?] Low-confidence choice (Score -450): tiger-curl-pose.webp
+[1658/1755] Scraping: Tiger Tail Forearm
+  [?] Low-confidence choice (Score -450): tiger-tail-forearm.webp
+[1659/1755] Scraping: Tiger Tail Neck
+  [?] Low-confidence choice (Score -450): tiger-tail-neck.webp
+[1660/1755] Scraping: Tiger Yoga Pose
+  [?] Low-confidence choice (Score -450): tiger-yoga-pose.webp
+[1661/1755] Scraping: Tight Rope Walk
+  [?] Low-confidence choice (Score -450): tight-rope-walk.webp
+[1662/1755] Scraping: Tire Flip
+  [?] Low-confidence choice (Score -400): tire-flip.gif
+[1663/1755] Scraping: Toe Jump
+  [?] Low-confidence choice (Score -450): toe-jump.webp
+[1664/1755] Scraping: Toe Walk
+  [?] Low-confidence choice (Score -450): toe-walk.webp
+[1665/1755] Scraping: Toy Soldier Dynamic Stretch
+  [?] Low-confidence choice (Score -450): toy-soldier-dynamic-stretch.webp
+[1666/1755] Scraping: Transverse Step Up
+  [?] Low-confidence choice (Score -400): transverse-step-up.gif
+[1667/1755] Scraping: Trap Bar Bent Over Row
+  [?] Low-confidence choice (Score -450): trap-bar-bent-over-row.webp
+[1668/1755] Scraping: Trap Bar Deadlift
+  [?] Low-confidence choice (Score -450): trap-bar-deadlift.webp
+[1669/1755] Scraping: Trap Bar Farmers Carry
+  [?] Low-confidence choice (Score -400): trap-bar-farmers-carry.gif
+[1670/1755] Scraping: Trap Bar Jump Squat
+  [?] Low-confidence choice (Score -450): trap-bar-jump-squat.webp
+[1671/1755] Scraping: Trap Bar Split Stance Rdl
+  [?] Low-confidence choice (Score -450): trap-bar-split-stance-rdl.webp
+[1673/1755] Scraping: Treadmill Workouts for Beginners
+  [?] Low-confidence choice (Score -465): treadmill-workouts-for-beginners-1.jpg
+[1674/1755] Scraping: Tree Pose Vrksasana
+  [?] Low-confidence choice (Score -450): tree-pose-vrksasana.webp
+[1675/1755] Scraping: Triangle Pose Trikonasana
+  [?] Low-confidence choice (Score -450): triangle-pose-trikonasana.webp
+[1676/1755] Scraping: Triceps Dip
+  [?] Low-confidence choice (Score -450): triceps-dip.webp
+[1677/1755] Scraping: Triceps Dips Floor
+  [?] Low-confidence choice (Score -450): triceps-dips-floor.webp
+[1678/1755] Scraping: Triceps Press
+  [?] Low-confidence choice (Score -450): triceps-press.webp
+[1679/1755] Scraping: Triceps Stretch
+  [?] Low-confidence choice (Score -450): triceps-stretch.webp
+[1680/1755] Scraping: Tuck Crunch
+  [?] Low-confidence choice (Score -450): tuck-crunch.webp
+[1681/1755] Scraping: Tuck-up
+  [?] Low-confidence choice (Score -450): tuck-up.webp
+[1682/1755] Scraping: Twist Sit Up
+  [?] Low-confidence choice (Score -450): twist-sit-up.webp
+[1683/1755] Scraping: Twist Squat
+  [?] Low-confidence choice (Score -450): twist-squat.webp
+[1684/1755] Scraping: Twisted Leg Raise
+  [?] Low-confidence choice (Score -400): twisted-leg-raise.gif
+[1685/1755] Scraping: Twisting Crunch
+  [?] Low-confidence choice (Score -450): twisting-crunch.webp
+[1686/1755] Scraping: Upper Back Stretch
+  [?] Low-confidence choice (Score -450): upper-back-stretch.webp
+[1687/1755] Scraping: Upward Facing Dog
+  [?] Low-confidence choice (Score -450): upward-facing-dog.webp
+[1688/1755] Scraping: V Up
+  [?] Low-confidence choice (Score -450): v-up.webp
+[1689/1755] Scraping: V-sit on Floor
+  [?] Low-confidence choice (Score -450): v-sit-on-floor.webp
+[1690/1755] Scraping: Vertical Mountain Climber
+  [?] Low-confidence choice (Score -450): vertical-mountain-climber.webp
+[1691/1755] Scraping: Vertical Sit-up
+  [?] Low-confidence choice (Score -450): vertical-sit-up.webp
+[1692/1755] Scraping: Vinyasa
+  [?] Low-confidence choice (Score -400): vinyasa.gif
+[1693/1755] Scraping: Walking
+  [?] Low-confidence choice (Score -400): walking.gif
+[1694/1755] Scraping: Walking Lunge
+  [?] Low-confidence choice (Score -450): walking-lunge.webp
+[1695/1755] Scraping: Walking on Incline Treadmill
+  [?] Low-confidence choice (Score -450): walking-on-incline-treadmill.webp
+[1696/1755] Scraping: Walking on Treadmill
+  [?] Low-confidence choice (Score -400): walking-on-treadmill.gif
+[1697/1755] Scraping: Wall Ball
+  [?] Low-confidence choice (Score -400): wall-ball.gif
+[1698/1755] Scraping: Wall Walks
+  [?] Low-confidence choice (Score -450): wall-walks.webp
+[1699/1755] Scraping: Warrior Ii Yoga Pose
+  [?] Low-confidence choice (Score -450): warrior-ii-yoga-pose.webp
+[1700/1755] Scraping: Warrior Iii Pose
+  [?] Low-confidence choice (Score -450): warrior-iii-pose.webp
+[1701/1755] Scraping: Warrior Pose
+  [?] Low-confidence choice (Score -450): warrior-pose.webp
+[1702/1755] Scraping: Weighted Bench Dip
+  [?] Low-confidence choice (Score -450): weighted-bench-dip.webp
+[1703/1755] Scraping: Weighted Chin-up
+  [?] Low-confidence choice (Score -450): weighted-chin-up.webp
+[1704/1755] Scraping: Weighted Cossack Squats
+  [?] Low-confidence choice (Score -450): weighted-cossack-squats.webp
+[1706/1755] Scraping: Weighted Dead Bug
+  [?] Low-confidence choice (Score -450): weighted-dead-bug.webp
+[1707/1755] Scraping: Weighted Decline Sit-up
+  [?] Low-confidence choice (Score -450): weighted-decline-sit-up.webp
+[1708/1755] Scraping: Weighted Donkey Calf Raise
+  [?] Low-confidence choice (Score -450): weighted-donkey-calf-raise.webp
+[1709/1755] Scraping: Weighted Frog Pump
+  [?] Low-confidence choice (Score -450): weighted-frog-pump.webp
+[1710/1755] Scraping: Weighted Front Plank
+  [?] Low-confidence choice (Score -400): weighted-front-plank.gif
+[1711/1755] Scraping: Weighted Front Raise
+  [?] Low-confidence choice (Score -450): weighted-front-raise.webp
+[1712/1755] Scraping: Weighted Hanging Leg Hip Raise
+  [?] Low-confidence choice (Score -450): weighted-hanging-leg-hip-raise.webp
+[1713/1755] Scraping: Weighted Hip Thrusts
+  [?] Low-confidence choice (Score -400): weighted-hip-thrusts.gif
+[1714/1755] Scraping: Weighted Hyperextension
+  [?] Low-confidence choice (Score -450): weighted-hyperextension.webp
+[1715/1755] Scraping: Weighted Inverted Row
+  [?] Low-confidence choice (Score -450): weighted-inverted-row.webp
+[1716/1755] Scraping: Weighted Lying Hip Abduction
+  [?] Low-confidence choice (Score -450): weighted-lying-hip-abduction.webp
+[1717/1755] Scraping: Weighted Lying Neck Flexion
+  [?] Low-confidence choice (Score -450): weighted-lying-neck-flexion.webp
+[1718/1755] Scraping: Weighted Lying Twist
+  [?] Low-confidence choice (Score -450): weighted-lying-twist.webp
+[1719/1755] Scraping: Weighted Muscle-up
+  [?] Low-confidence choice (Score -450): weighted-muscle-up.webp
+[1720/1755] Scraping: Weighted One Leg Hip Thrust
+  [?] Low-confidence choice (Score -450): weighted-one-leg-hip-thrust.webp
+[1721/1755] Scraping: Weighted Pull Up
+  [?] Low-confidence choice (Score -450): weighted-pull-up.webp
+[1722/1755] Scraping: Weighted Russian Twist
+  [?] Low-confidence choice (Score -450): weighted-russian-twist.webp
+[1723/1755] Scraping: Weighted Seated Calf Raise
+  [?] Low-confidence choice (Score -450): weighted-seated-calf-raise.webp
+[1724/1755] Scraping: Weighted Side Crunch
+  [?] Low-confidence choice (Score -450): weighted-side-crunch.webp
+[1725/1755] Scraping: Weighted Sissy Squat
+  [?] Low-confidence choice (Score -450): weighted-sissy-squat.webp
+[1726/1755] Scraping: Weighted Squat
+  [?] Low-confidence choice (Score -450): weighted-squat.webp
+[1727/1755] Scraping: Weighted Svend Press
+  [?] Low-confidence choice (Score -450): weighted-svend-press.webp
+[1728/1755] Scraping: Weighted Tricep Dips
+  [?] Low-confidence choice (Score -400): weighted-tricep-dips.gif
+[1729/1755] Scraping: Wheel Pose Yoga Pose
+  [?] Low-confidence choice (Score -400): wheel-pose-yoga-pose.gif
+[1730/1755] Scraping: Wheel Rollout
+  [?] Low-confidence choice (Score -450): wheel-rollout.webp
+[1731/1755] Scraping: Wheel Run
+  [?] Low-confidence choice (Score -450): wheel-run.webp
+[1732/1755] Scraping: Wide Air Squat
+  [?] Low-confidence choice (Score -450): wide-air-squat.webp
+[1733/1755] Scraping: Wide Grip Pull Up
+  [?] Low-confidence choice (Score -450): wide-grip-pull-up.webp
+[1734/1755] Scraping: Wide Grip Rear Pull Up
+  [?] Low-confidence choice (Score -450): wide-grip-rear-pull-up.webp
+[1735/1755] Scraping: Wide Hand Push Up
+  [?] Low-confidence choice (Score -450): wide-hand-push-up.webp
+[1736/1755] Scraping: Wide Legged Forward Bend Prasarita Padottanasana
+  [?] Low-confidence choice (Score -450): wide-legged-forward-bend-prasarita-padottanasana.webp
+[1738/1755] Scraping: Wind Sprints
+  [?] Low-confidence choice (Score -450): wind-sprints.webp
+[1739/1755] Scraping: Workouts for Bigger Thighs
+  [?] Low-confidence choice (Score -465): workouts-for-bigger-thighs-1.jpeg
+[1740/1755] Scraping: Workouts for Bow Hunting
+  [?] Low-confidence choice (Score -465): workouts-for-bow-hunting-1.jpg
+[1741/1755] Scraping: Workouts for Drummers
+  [?] Low-confidence choice (Score -465): workouts-for-drummers.jpg
+[1742/1755] Scraping: Workouts for Hockey Goalies
+  [?] Low-confidence choice (Score -465): workouts-for-hockey-goalies.jpg
+[1743/1755] Scraping: Workouts for Linebackers
+  [?] Low-confidence choice (Score -965): workouts-for-line-backers.jpg
+[1744/1755] Scraping: Workouts for Lower Lats
+  [?] Low-confidence choice (Score -465): workouts-for-lower-lats.jpg
+[1745/1755] Scraping: Workouts for Softball Players
+  [?] Low-confidence choice (Score -465): workouts-for-softball-players.jpg
+[1746/1755] Scraping: Workouts for Speed
+  [?] Low-confidence choice (Score -490): workouts-for-speed-1.png
+[1747/1755] Scraping: Workouts for Targeting Side Fat
+  [?] Low-confidence choice (Score -465): workouts-for-targeting-side-fat-1.jpg
+[1748/1755] Scraping: Workouts for Upper Abs
+  [?] Low-confidence choice (Score -440): workouts-for-upper-abs-1.webp
+[1749/1755] Scraping: Workouts for Wider Biceps
+  [?] Low-confidence choice (Score -465): workouts-for-wider-biceps.jpg
+[1750/1755] Scraping: Worlds Greatest Stretch
+  [?] Low-confidence choice (Score -450): worlds-greatest-stretch.webp
+[1751/1755] Scraping: Wrist Circles
+  [?] Low-confidence choice (Score -450): wrist-circles.webp
+[1752/1755] Scraping: Wrist Extensor Stretch
+  [?] Low-confidence choice (Score -400): wrist-extensor-stretch.gif
+[1753/1755] Scraping: Wrist Flexor Stretch
+  [?] Low-confidence choice (Score -400): wrist-flexor-stretch.gif
+[1754/1755] Scraping: Wrist Roller
+  [?] Low-confidence choice (Score -450): wrist-roller.webp
+[1755/1755] Scraping: team@liftmanual.com
+  [Error] Request failed for mailto:team@liftmanual.com: No connection adapters were found for 'mailto:team@liftmanual.com'
+
+Done! Final Coverage: 1750/1755 (99.7%)

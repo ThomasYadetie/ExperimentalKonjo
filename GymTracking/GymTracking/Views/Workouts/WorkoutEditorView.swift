@@ -16,7 +16,8 @@ struct WorkoutEditorView: View {
     @State private var duration: String
     @State private var notes: String
     @State private var exercises: [ExerciseInput]
-    @FocusState private var focusedExerciseId: UUID?
+    @State private var previewExerciseName: String?
+    @State private var showExercisePicker = false
     
     private var allExercises: [String] { ExerciseLibrary.allExercises }
 
@@ -28,30 +29,20 @@ struct WorkoutEditorView: View {
         return counts.sorted { $0.value > $1.value }.map { $0.key }
     }
     
-    func filteredExercises(for text: String) -> [String] {
-        let trimmedText = text.trimmingCharacters(in: .whitespacesAndNewlines)
-        if trimmedText.isEmpty {
-            // Suggest frequent ones if empty
-            return Array(frequentExercises.prefix(10))
-        }
-        
-        let matchingHistory = frequentExercises.filter { $0.localizedCaseInsensitiveContains(trimmedText) }
-        let matchingStatic = allExercises.filter { $0.localizedCaseInsensitiveContains(trimmedText) }
-        
-        // Combine, prioritize history, and remove duplicates
-        let combined = matchingHistory + matchingStatic
-        var seen = Set<String>()
-        return combined.filter { seen.insert($0).inserted }
-    }
-    
     private func autoFillExercise(_ exercise: Binding<ExerciseInput>, with name: String) {
         exercise.wrappedValue.name = name
         // Find most recent instance of this exercise to auto-fill data
         if let lastInstance = exerciseHistory.first(where: { $0.name.lowercased() == name.lowercased() }) {
-            exercise.wrappedValue.sets = "\(lastInstance.sets)"
-            exercise.wrappedValue.reps = "\(lastInstance.reps)"
-            exercise.wrappedValue.weight = lastInstance.weight > 0 ? String(format: "%.1f", lastInstance.weight).replacingOccurrences(of: ".0", with: "") : ""
-            // Not filling difficulty as it might vary, but keeping it as is or default
+            let lastSets = lastInstance.exerciseSets.map { s in
+                SetInput(reps: "\(s.reps)", weight: "\(s.weight)", difficulty: s.difficulty)
+            }
+            if !lastSets.isEmpty {
+                exercise.wrappedValue.sets = lastSets
+            } else {
+                exercise.wrappedValue.sets = [SetInput(reps: "\(lastInstance.reps)", weight: "\(lastInstance.weight)", difficulty: lastInstance.difficulty)]
+            }
+        } else {
+            exercise.wrappedValue.sets = [SetInput()]
         }
     }
     init(workout: Workout? = nil) {
@@ -62,16 +53,25 @@ struct WorkoutEditorView: View {
         _duration = State(initialValue: workout.map { "\($0.duration)" } ?? "")
         _notes = State(initialValue: workout?.notes ?? "")
         
-        let initialExercises = workout?.exercises.map {
-            ExerciseInput(name: $0.name, sets: "\($0.sets)", reps: "\($0.reps)", weight: "\($0.weight)", difficulty: $0.difficulty)
-        } ?? [ExerciseInput()]
+        let initialExercises: [ExerciseInput] = workout?.exercises.map { ex -> ExerciseInput in
+            let setInputs = ex.exerciseSets.map { s in
+                SetInput(reps: "\(s.reps)", weight: "\(s.weight)", difficulty: s.difficulty)
+            }
+            // Fallback for exercises without explicit sets
+            let finalSets = setInputs.isEmpty ? [SetInput(reps: "\(ex.reps)", weight: "\(ex.weight)", difficulty: ex.difficulty)] : setInputs
+            return ExerciseInput(name: ex.name, sets: finalSets)
+        } ?? []
         _exercises = State(initialValue: initialExercises)
     }
     
     struct ExerciseInput: Identifiable {
         let id = UUID()
         var name = ""
-        var sets = ""
+        var sets: [SetInput] = []
+    }
+    
+    struct SetInput: Identifiable {
+        let id = UUID()
         var reps = ""
         var weight = ""
         var difficulty = "5"
@@ -103,7 +103,25 @@ struct WorkoutEditorView: View {
                     }
                 }
             }
+            .sheet(item: Binding(
+                get: { previewExerciseName.map { PreviewItem(name: $0) } },
+                set: { previewExerciseName = $0?.name }
+            )) { item in
+                ExercisePreviewSheet(name: item.name)
+            }
+            .sheet(isPresented: $showExercisePicker) {
+                ExercisePickerView { selectedName in
+                    var newInput = ExerciseInput()
+                    autoFillExercise(Binding(get: { newInput }, set: { newInput = $0 }), with: selectedName)
+                    exercises.append(newInput)
+                }
+            }
         }
+    }
+    
+    struct PreviewItem: Identifiable {
+        let id = UUID()
+        let name: String
     }
     
     private func workoutInfoSection(lang: String) -> some View {
@@ -139,97 +157,108 @@ struct WorkoutEditorView: View {
     }
     
     private func exercisesSection(lang: String) -> some View {
-        VStack(spacing: 14) {
+        VStack(spacing: 16) {
             HStack {
                 SectionHeader(title: "exercises_title".localized(lang), icon: "list.bullet", color: AppTheme.neonGreen)
                 Spacer()
-                Button(action: { exercises.insert(ExerciseInput(), at: 0) }) {
-                    Image(systemName: "plus.circle.fill").foregroundStyle(AppTheme.neonGreen).font(.title3)
+            }
+            
+            if !exercises.isEmpty {
+                Button(action: { showExercisePicker = true }) {
+                    HStack {
+                        Image(systemName: "plus.circle.fill")
+                        Text("Add Exercise")
+                    }
+                    .font(.subheadline.bold())
+                    .foregroundStyle(AppTheme.neonGreen)
+                    .padding()
+                    .frame(maxWidth: .infinity)
+                    .background(AppTheme.neonGreen.opacity(0.1))
+                    .clipShape(RoundedRectangle(cornerRadius: 12))
                 }
             }
-            ForEach($exercises) { $exercise in
-                exerciseRow(exercise: $exercise, lang: lang)
+            
+            if exercises.isEmpty {
+                Button(action: { showExercisePicker = true }) {
+                    VStack(spacing: 12) {
+                        Image(systemName: "plus.circle.fill")
+                            .font(.system(size: 40))
+                            .foregroundStyle(AppTheme.neonGreen)
+                        Text("Add Exercise")
+                            .font(.headline)
+                            .foregroundStyle(AppTheme.textPrimary)
+                    }
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 40)
+                    .glassCard()
+                }
+            } else {
+                ForEach($exercises) { $exercise in
+                    exerciseRow(exercise: $exercise, lang: lang)
+                }
             }
         }
     }
     
     private func exerciseRow(exercise: Binding<ExerciseInput>, lang: String) -> some View {
-        VStack(spacing: 10) {
+        VStack(spacing: 12) {
             HStack {
-                TextField("name_placeholder".localized(lang), text: exercise.name)
-                    .focused($focusedExerciseId, equals: exercise.wrappedValue.id)
-                    .textFieldStyle(.plain)
-                    .foregroundStyle(AppTheme.textPrimary)
-                    .font(.headline)
+                ExerciseMediaView(name: exercise.wrappedValue.name, size: 48, contentMode: .fit)
                 
-                if let url = exerciseInfoURL(for: exercise.wrappedValue.name) {
-                    Link(destination: url) {
-                        Image(systemName: "info.circle")
-                            .foregroundStyle(AppTheme.electricBlue)
-                    }
-                }
-                
-                let currentText = exercise.wrappedValue.name
-                if focusedExerciseId == exercise.wrappedValue.id &&
-                    !currentText.isEmpty &&
-                    !allExercises.contains(currentText) {
-                    let matching = filteredExercises(for: currentText)
-                    if !matching.isEmpty {
-                        ScrollView(.horizontal, showsIndicators: false) {
-                            HStack {
-                                ForEach(matching.prefix(5), id: \.self) { suggestion in
-                                    Button(action: {
-                                        autoFillExercise(exercise, with: suggestion)
-                                        focusedExerciseId = nil
-                                    }) {
-                                        Text(suggestion)
-                                            .font(.caption)
-                                            .padding(.horizontal, 10)
-                                            .padding(.vertical, 6)
-                                            .background(AppTheme.electricBlue.opacity(0.15))
-                                            .foregroundStyle(AppTheme.electricBlue)
-                                            .clipShape(Capsule())
-                                    }
-                                }
-                            }
+                VStack(alignment: .leading, spacing: 2) {
+                    TextField("", text: exercise.name)
+                        .font(.headline)
+                        .foregroundStyle(AppTheme.textPrimary)
+                        .textFieldStyle(.plain)
+                    
+                    HStack(spacing: 12) {
+                        Button(action: { previewExerciseName = exercise.wrappedValue.name }) {
+                            Label("Preview", systemImage: "info.circle")
+                                .font(.caption2)
+                                .foregroundStyle(AppTheme.electricBlue)
+                        }
+                        
+                        Button(action: { exercises.removeAll(where: { $0.id == exercise.wrappedValue.id }) }) {
+                            Label("Remove", systemImage: "trash")
+                                .font(.caption2)
+                                .foregroundStyle(AppTheme.hotPink)
                         }
                     }
                 }
-                
-                Menu {
-                    ForEach(filteredExercises(for: exercise.wrappedValue.name).prefix(20), id: \.self) { suggestion in
-                        Button(suggestion) {
-                            autoFillExercise(exercise, with: suggestion)
-                            focusedExerciseId = nil
-                        }
-                    }
-                } label: {
-                    Image(systemName: "chevron.down.circle.fill")
-                        .foregroundStyle(AppTheme.electricBlue)
-                        .font(.title3)
-                }
-                
-                if exercises.count > 1 {
-                    Button(action: { exercises.removeAll(where: { $0.id == exercise.wrappedValue.id }) }) {
-                        Image(systemName: "trash")
-                            .foregroundStyle(AppTheme.hotPink)
-                            .font(.caption)
-                    }
-                }
-            }
-            HStack(spacing: 8) {
-                miniInput("sets_label".localized(lang), text: exercise.sets)
-                miniInput("reps_label".localized(lang), text: exercise.reps)
-                miniInput("weight_label".localized(lang), text: exercise.weight)
-            }
-            HStack {
-                Text("difficulty_label".localized(lang)).font(.caption).foregroundStyle(AppTheme.textSecondary)
                 Spacer()
-                miniInput("1-10", text: exercise.difficulty)
-                    .frame(width: 60)
+            }
+            
+            Divider().background(Color.white.opacity(0.05))
+            
+            VStack(spacing: 10) {
+                ForEach(0..<exercise.wrappedValue.sets.count, id: \.self) { index in
+                    SetRow(
+                        index: index + 1,
+                        reps: exercise.sets[index].reps,
+                        weight: exercise.sets[index].weight,
+                        difficulty: exercise.sets[index].difficulty,
+                        onRemove: exercise.wrappedValue.sets.count > 1 ? {
+                            exercise.wrappedValue.sets.remove(at: index)
+                        } : nil
+                    )
+                }
+                
+                Button(action: {
+                    let lastSet = exercise.wrappedValue.sets.last ?? SetInput()
+                    exercise.wrappedValue.sets.append(SetInput(reps: lastSet.reps, weight: lastSet.weight, difficulty: lastSet.difficulty))
+                }) {
+                    Label("Add Set", systemImage: "plus.circle.fill")
+                        .font(.caption.bold())
+                        .foregroundStyle(AppTheme.neonGreen)
+                        .padding(.vertical, 8)
+                        .frame(maxWidth: .infinity)
+                        .background(AppTheme.neonGreen.opacity(0.1))
+                        .clipShape(RoundedRectangle(cornerRadius: 8))
+                }
+                .padding(.top, 4)
             }
         }
-        .padding(14)
+        .padding(16)
         .glassCard()
     }
     
@@ -268,7 +297,6 @@ struct WorkoutEditorView: View {
         let exerciseNames = exercises.filter { !$0.name.isEmpty }.map { $0.name }
         let detectedSplit = SplitType.detect(from: exerciseNames)
         
-        // If the user explicitly chose "Other", keep it. Otherwise, auto-detect it if possible, else fallback to selected
         let finalSplit: String
         if splitType == .other {
             finalSplit = SplitType.other.rawValue
@@ -286,20 +314,19 @@ struct WorkoutEditorView: View {
             currentWorkout.duration = Int(duration) ?? 0
             currentWorkout.notes = notes
             
-            // Update exercises in place where possible; add/remove only as needed
+            // Update exercises in place where possible
             for (index, input) in validInputs.enumerated() {
+                let ex: Exercise
                 if index < currentWorkout.exercises.count {
-                    let ex = currentWorkout.exercises[index]
+                    ex = currentWorkout.exercises[index]
                     ex.date = date
                     ex.name = input.name
-                    ex.sets = Int(input.sets) ?? 0
-                    ex.reps = Int(input.reps) ?? 0
-                    ex.weight = Double(input.weight) ?? 0
-                    ex.difficulty = normalizedDifficulty(input.difficulty)
                 } else {
-                    let ex = Exercise(date: date, name: input.name, sets: Int(input.sets) ?? 0, reps: Int(input.reps) ?? 0, weight: Double(input.weight) ?? 0, difficulty: normalizedDifficulty(input.difficulty), workout: currentWorkout)
+                    ex = Exercise(date: date, name: input.name, workout: currentWorkout)
                     currentWorkout.exercises.append(ex)
                 }
+                
+                updateExerciseSets(for: ex, with: input.sets)
             }
             while currentWorkout.exercises.count > validInputs.count {
                 let ex = currentWorkout.exercises.removeLast()
@@ -309,8 +336,9 @@ struct WorkoutEditorView: View {
             currentWorkout = Workout(date: date, type: type.rawValue, splitType: finalSplit, duration: Int(duration) ?? 0, notes: notes)
             modelContext.insert(currentWorkout)
             for input in validInputs {
-                let ex = Exercise(date: date, name: input.name, sets: Int(input.sets) ?? 0, reps: Int(input.reps) ?? 0, weight: Double(input.weight) ?? 0, difficulty: normalizedDifficulty(input.difficulty), workout: currentWorkout)
+                let ex = Exercise(date: date, name: input.name, workout: currentWorkout)
                 currentWorkout.exercises.append(ex)
+                updateExerciseSets(for: ex, with: input.sets)
             }
         }
         
@@ -318,9 +346,130 @@ struct WorkoutEditorView: View {
         dismiss()
     }
     
+    private func updateExerciseSets(for exercise: Exercise, with inputs: [SetInput]) {
+        // Update summary fields for backward compat
+        exercise.sets = inputs.count
+        if let first = inputs.first {
+            exercise.reps = Int(first.reps) ?? 0
+            exercise.weight = Double(first.weight) ?? 0
+            exercise.difficulty = normalizedDifficulty(first.difficulty)
+        }
+        
+        // Update individual sets
+        for (index, input) in inputs.enumerated() {
+            if index < exercise.exerciseSets.count {
+                let s = exercise.exerciseSets[index]
+                s.reps = Int(input.reps) ?? 0
+                s.weight = Double(input.weight) ?? 0
+                s.difficulty = normalizedDifficulty(input.difficulty)
+            } else {
+                let s = ExerciseSet(reps: Int(input.reps) ?? 0, weight: Double(input.weight) ?? 0, difficulty: normalizedDifficulty(input.difficulty), exercise: exercise)
+                exercise.exerciseSets.append(s)
+            }
+        }
+        
+        while exercise.exerciseSets.count > inputs.count {
+            let s = exercise.exerciseSets.removeLast()
+            modelContext.delete(s)
+        }
+    }
+    
     private func normalizedDifficulty(_ text: String) -> String {
         let value = Int(text) ?? 5
         let clamped = min(max(value, 1), 10)
         return "\(clamped)"
+    }
+}
+
+struct ExercisePickerView: View {
+    @Environment(\.dismiss) private var dismiss
+    @State private var searchText = ""
+    let onSelect: (String) -> Void
+    
+    private var allExercises: [String] { ExerciseLibrary.allExercises }
+    
+    private var filteredExercises: [String] {
+        if searchText.isEmpty {
+            return allExercises
+        }
+        return allExercises.filter { $0.localizedCaseInsensitiveContains(searchText) }
+    }
+    
+    var body: some View {
+        NavigationStack {
+            ZStack {
+                AppTheme.background.ignoresSafeArea()
+                
+                VStack(spacing: 0) {
+                    HStack {
+                        Image(systemName: "magnifyingglass")
+                            .foregroundStyle(AppTheme.textMuted)
+                        TextField("Search exercises...", text: $searchText)
+                            .textFieldStyle(.plain)
+                            .foregroundStyle(AppTheme.textPrimary)
+                    }
+                    .padding()
+                    .background(AppTheme.cardBackground)
+                    .clipShape(RoundedRectangle(cornerRadius: 15))
+                    .padding()
+                    
+                    List {
+                        if !searchText.isEmpty && !allExercises.contains(where: { $0.lowercased() == searchText.lowercased() }) {
+                            Button(action: {
+                                onSelect(searchText)
+                                dismiss()
+                            }) {
+                                HStack(spacing: 16) {
+                                    ZStack {
+                                        Circle().fill(AppTheme.electricBlue.opacity(0.1)).frame(width: 50, height: 50)
+                                        Image(systemName: "plus").foregroundStyle(AppTheme.electricBlue)
+                                    }
+                                    VStack(alignment: .leading) {
+                                        Text("Add Custom Exercise").font(.caption).foregroundStyle(AppTheme.textSecondary)
+                                        Text(searchText).font(.headline).foregroundStyle(AppTheme.textPrimary)
+                                    }
+                                    Spacer()
+                                }
+                            }
+                            .listRowBackground(AppTheme.cardBackground)
+                            .listRowSeparatorTint(Color.white.opacity(0.1))
+                        }
+                        
+                        ForEach(filteredExercises, id: \.self) { exercise in
+                            Button(action: {
+                                onSelect(exercise)
+                                dismiss()
+                            }) {
+                                HStack(spacing: 16) {
+                                    ExerciseMediaView(name: exercise, size: 50, contentMode: .fill)
+                                    
+                                    Text(exercise)
+                                        .font(.headline)
+                                        .foregroundStyle(AppTheme.textPrimary)
+                                    
+                                    Spacer()
+                                    
+                                    Image(systemName: "plus.circle.fill")
+                                        .foregroundStyle(AppTheme.electricBlue)
+                                        .font(.title3)
+                                }
+                            }
+                            .listRowBackground(AppTheme.cardBackground)
+                            .listRowSeparatorTint(Color.white.opacity(0.1))
+                        }
+                    }
+                    .listStyle(.plain)
+                    .scrollContentBackground(.hidden)
+                }
+            }
+            .navigationTitle("Select Exercise")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button("Cancel") { dismiss() }
+                        .foregroundStyle(AppTheme.textSecondary)
+                }
+            }
+        }
     }
 }

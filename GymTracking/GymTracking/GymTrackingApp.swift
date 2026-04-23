@@ -8,6 +8,6 @@ struct GymTrackingApp: App {
             ContentView()
                 .preferredColorScheme(.dark)
         }
-        .modelContainer(for: [Workout.self, Exercise.self, DietEntry.self, UserProfile.self, WeightEntry.self])
+        .modelContainer(for: [Workout.self, Exercise.self, ExerciseSet.self, DietEntry.self, UserProfile.self, WeightEntry.self])
     }
 }

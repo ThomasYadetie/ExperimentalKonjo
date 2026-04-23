@@ -6,7 +6,7 @@ struct PlannedExercise: Identifiable {
     let id = UUID()
     let name: String
     let sets: Int
-    let reps: String  // e.g. "8-12" or "15"
+    let reps: String       // target reps per set
     let restSeconds: Int
 }
 

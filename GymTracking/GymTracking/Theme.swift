@@ -206,7 +206,8 @@ class LocalizationManager {
             "keep_working_tip": "Keep working out to see exercise-specific progress trends.",
             "latest_label": "Latest",
             "total_reps": "Total reps",
-            "all_filter": "All"
+            "all_filter": "All",
+            "start_workout_label": "Start a workout"
         ],
         .amharic: [
             "workouts_title": "ልምምዶች",
@@ -294,7 +295,8 @@ class LocalizationManager {
             "prev_label": "ያለፈው",
             "latest_label": "የአሁኑ",
             "total_reps": "ጠቅላላ ድግግሞሽ",
-            "all_filter": "ሁሉም"
+            "all_filter": "ሁሉም",
+            "start_workout_label": "ልምምድ ጀምር"
         ]
     ]
     

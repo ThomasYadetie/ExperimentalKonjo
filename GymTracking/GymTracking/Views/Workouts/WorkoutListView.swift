@@ -31,15 +31,25 @@ struct WorkoutListView: View {
                             .foregroundStyle(AppTheme.textPrimary)
                         
                         Spacer()
-                        
-                        Button(action: { showAddWorkout = true }) {
-                            Image(systemName: "plus.circle.fill")
-                                .foregroundStyle(AppTheme.electricBlue).font(.title)
-                        }
                     }
                     .padding(.horizontal)
                     .padding(.top, 20)
-                    .padding(.bottom, 10)
+                    
+                    Button(action: { showAddWorkout = true }) {
+                        HStack {
+                            Image(systemName: "plus.circle.fill")
+                            Text("start_workout_label".localized(lang))
+                                .fontWeight(.bold)
+                        }
+                        .font(.headline)
+                        .foregroundStyle(AppTheme.electricBlue)
+                        .padding()
+                        .frame(maxWidth: .infinity)
+                        .background(AppTheme.electricBlue.opacity(0.1))
+                        .clipShape(RoundedRectangle(cornerRadius: 12))
+                    }
+                    .padding(.horizontal)
+                    .padding(.vertical, 8)
                     
                     // Split Filter
                     splitFilter(lang: lang).padding(.horizontal).padding(.top, 8).padding(.bottom, 4)
@@ -69,7 +79,9 @@ struct WorkoutListView: View {
             }
             try modelContext.save()
         } catch {
+            #if DEBUG
             print("Failed to delete all workouts: \(error)")
+            #endif
         }
     }
     
@@ -157,9 +169,7 @@ struct FilteredWorkoutList: View {
                     Text("day_label".localized(lang)).font(.caption).foregroundStyle(AppTheme.textMuted)
                 }
                 HStack(spacing: 12) {
-                    // Safety check: accessing relationship count during deletion can crash if model is invalidated
-                    let exerciseCount = (try? workout.exercises.count) ?? 0
-                    Label("\(exerciseCount) \("exercises_title".localized(lang))", systemImage: "list.bullet")
+                    Label("\(workout.exercises.count) \("exercises_title".localized(lang))", systemImage: "list.bullet")
                     if workout.duration > 0 { Label("\(workout.duration) min", systemImage: "clock") }
                 }
                 .font(.caption).foregroundStyle(AppTheme.textSecondary)

@@ -168,7 +168,13 @@ struct DashboardView: View {
         p.height = Double(editHeight) ?? 0
         p.dailyCalorieGoal = Int(editCalorieGoal) ?? 2000
         p.dailyProteinGoal = Double(editProteinGoal) ?? 150
-        try? modelContext.save()
+        do {
+            try modelContext.save()
+        } catch {
+            #if DEBUG
+            print("[DashboardView] Failed to save profile: \(error)")
+            #endif
+        }
         isEditingProfile = false
     }
 
@@ -232,7 +238,13 @@ struct DashboardView: View {
                                 ForEach(Language.allCases, id: \.self) { l in
                                     Button(action: { 
                                         p.preferredLanguage = l.rawValue
-                                        try? modelContext.save()
+                                        do {
+                                            try modelContext.save()
+                                        } catch {
+                                            #if DEBUG
+                                            print("[DashboardView] Failed to save language: \(error)")
+                                            #endif
+                                        }
                                         refreshBoundedData()
                                     }) {
                                         Text(l.displayName)

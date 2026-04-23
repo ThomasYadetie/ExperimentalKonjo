@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		B00001010000000000000002 /* exercise_media in Resources */ = {isa = PBXBuildFile; fileRef = B00001010000000000000001 /* exercise_media */; };
 		A10001010000000000000001 /* GymTrackingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000001 /* GymTrackingApp.swift */; };
 		A10001010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000002 /* ContentView.swift */; };
 		A10001010000000000000003 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000003 /* Theme.swift */; };
@@ -23,7 +24,8 @@
 		A1000101000000000000000E /* AddDietEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000101000000000000000E /* AddDietEntryView.swift */; };
 		A1000101000000000000000F /* DietDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000101000000000000000F /* DietDetailView.swift */; };
 		A10001010000000000000010 /* ImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000010 /* ImportView.swift */; };
-		A10001010000000000000011 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000011 /* ProfileView.swift */; };
+		A10001010000000000000018 /* CSVDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000018 /* CSVDocument.swift */; };
+		A10001010000000000000019 /* ProfileService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000019 /* ProfileService.swift */; };
 		A10001010000000000000012 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000012 /* Components.swift */; };
 		A10001010000000000000013 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000013 /* Assets.xcassets */; };
 		A10001010000000000000014 /* ProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001010000000000000014 /* ProgressView.swift */; };
@@ -33,6 +35,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		B00001010000000000000001 /* exercise_media */ = {isa = PBXFileReference; lastKnownFileType = folder; path = exercise_media; sourceTree = "<group>"; };
 		A20001010000000000000001 /* GymTrackingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymTrackingApp.swift; sourceTree = "<group>"; };
 		A20001010000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A20001010000000000000003 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
@@ -49,7 +52,8 @@
 		A2000101000000000000000E /* AddDietEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddDietEntryView.swift; sourceTree = "<group>"; };
 		A2000101000000000000000F /* DietDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DietDetailView.swift; sourceTree = "<group>"; };
 		A20001010000000000000010 /* ImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportView.swift; sourceTree = "<group>"; };
-		A20001010000000000000011 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		A20001010000000000000018 /* CSVDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVDocument.swift; sourceTree = "<group>"; };
+		A20001010000000000000019 /* ProfileService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileService.swift; sourceTree = "<group>"; };
 		A20001010000000000000012 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
 		A20001010000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A20001010000000000000014 /* ProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressView.swift; sourceTree = "<group>"; };
@@ -102,6 +106,7 @@
 		A40001010000000000000004 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				B00001010000000000000001 /* exercise_media */,
 				A20001010000000000000004 /* WorkoutModels.swift */,
 				A20001010000000000000005 /* DietModels.swift */,
 				A20001010000000000000006 /* UserProfile.swift */,
@@ -116,6 +121,8 @@
 			children = (
 				A20001010000000000000007 /* CSVParser.swift */,
 				A20001010000000000000008 /* CSVImporter.swift */,
+				A20001010000000000000018 /* CSVDocument.swift */,
+				A20001010000000000000019 /* ProfileService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -130,7 +137,6 @@
 				A4000101000000000000000D /* Progress */,
 				A40001010000000000000009 /* Diet */,
 				A4000101000000000000000A /* Import */,
-				A4000101000000000000000B /* Profile */,
 				A4000101000000000000000C /* Components */,
 			);
 			path = Views;
@@ -172,14 +178,7 @@
 			path = Import;
 			sourceTree = "<group>";
 		};
-		A4000101000000000000000B /* Profile */ = {
-			isa = PBXGroup;
-			children = (
-				A20001010000000000000011 /* ProfileView.swift */,
-			);
-			path = Profile;
-			sourceTree = "<group>";
-		};
+
 		A4000101000000000000000C /* Components */ = {
 			isa = PBXGroup;
 			children = (
@@ -262,6 +261,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B00001010000000000000002 /* exercise_media in Resources */,
 				A10001010000000000000013 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -289,7 +289,8 @@
 				A1000101000000000000000E /* AddDietEntryView.swift in Sources */,
 				A1000101000000000000000F /* DietDetailView.swift in Sources */,
 				A10001010000000000000010 /* ImportView.swift in Sources */,
-				A10001010000000000000011 /* ProfileView.swift in Sources */,
+				A10001010000000000000018 /* CSVDocument.swift in Sources */,
+				A10001010000000000000019 /* ProfileService.swift in Sources */,
 				A10001010000000000000012 /* Components.swift in Sources */,
 				A10001010000000000000014 /* ProgressView.swift in Sources */,
 				A10001010000000000000015 /* WeightModels.swift in Sources */,
@@ -457,9 +458,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 57852M3HJ6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
@@ -476,6 +479,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.thomasyadetie.gymtracking;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
